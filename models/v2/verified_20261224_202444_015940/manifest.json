@@ -1,0 +1,34 @@
+{
+  "reference": "reports/v2/final_holdout/20261224_202118_329635",
+  "python": "3.14.0",
+  "sklearn": "1.9.1",
+  "numpy": "2.5.3",
+  "pandas": "3.0.6",
+  "joblib": "1.6.0",
+  "runs": [
+    {
+      "days": 1,
+      "train": 8415,
+      "last_train_target": "2025-08-14",
+      "verified": 1906
+    },
+    {
+      "days": 3,
+      "train": 7733,
+      "last_train_target": "2025-08-14",
+      "verified": 1565
+    },
+    {
+      "days": 5,
+      "train": 7454,
+      "last_train_target": "2025-08-14",
+      "verified": 1307
+    },
+    {
+      "days": 7,
+      "train": 7899,
+      "last_train_target": "2025-08-14",
+      "verified": 1091
+    }
+  ]
+}
