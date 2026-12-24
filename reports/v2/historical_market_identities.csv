@@ -1,0 +1,365 @@
+state,district,market,variety,records
+Andhra Pradesh,Chittor,Bangarupalem,Badami,17
+Andhra Pradesh,Chittor,Chittoor,Badami,34
+Andhra Pradesh,Chittor,Chittoor,Neelam,19
+Andhra Pradesh,Chittor,Chittoor,Totapuri,59
+Andhra Pradesh,Chittor,Puttur,Badami,1
+Andhra Pradesh,Chittor,Puttur,Other,41
+Andhra Pradesh,Chittor,Puttur,Totapuri,43
+Andhra Pradesh,Chittor,Tirupati,Badami,30
+Andhra Pradesh,Chittor,Tirupati,Other,30
+Andhra Pradesh,Chittor,Tirupati,Totapuri,1
+Andhra Pradesh,East Godavari,Rajahmundry,Other,64
+Andhra Pradesh,East Godavari,Rajahmundry,Raspuri,63
+Andhra Pradesh,East Godavari,Rajahmundry,Safeda,66
+Gujarat,Anand,Khambhat(Veg Yard Khambhat),Badami,5
+Gujarat,Banaskanth,Deesa(Deesa Veg Yard),Other,78
+Gujarat,Bharuch,Ankleshwar,Badami,3
+Gujarat,Bharuch,Ankleshwar,Keshar,33
+Gujarat,Bharuch,Ankleshwar,Langra,22
+Gujarat,Bharuch,Ankleshwar,Raspuri,8
+Gujarat,Bharuch,Bharuch,Badami,68
+Gujarat,Bharuch,Bharuch,Hapus(Alphaso),33
+Gujarat,Bharuch,Bharuch,Keshar,29
+Gujarat,Bharuch,Bharuch,Langra,61
+Gujarat,Bharuch,Bharuch,Totapuri,90
+Gujarat,Gandhinagar,Mansa(Manas Veg Yard),Other,32
+Gujarat,Gir Somnath,Talalagir,Keshar,121
+Gujarat,Gir Somnath,Talalagir,Other,2
+Gujarat,Kachchh,K.Mandvi,Keshar,14
+Gujarat,Kheda,Nadiyad(Piplag),Other,76
+Gujarat,Mehsana,Mehsana(Mehsana Veg),Other,39
+Gujarat,Navsari,Navsari,Badami,46
+Gujarat,Porbandar,Porbandar,Keshar,72
+Gujarat,Rajkot,Gondal(Veg.market Gondal),Keshar,85
+Gujarat,Surat,Mahuva(Anaval),Keshar,30
+Gujarat,Surat,Mahuva(Anaval),Other,32
+Gujarat,Surat,Mahuva(Anaval),Raspuri,32
+Gujarat,Surat,Mahuva(Anaval),Totapuri,25
+Gujarat,Surat,Songadh,Other,2
+Gujarat,Surendranagar,Vadhvan,Badami,41
+Gujarat,Surendranagar,Vadhvan,Keshar,10
+Gujarat,Surendranagar,Vadhvan,Raspuri,4
+Gujarat,Vadodara(Baroda),Vadodara(Sayajipura),Other,316
+Gujarat,Valsad,Pardi,Keshar,30
+Gujarat,Valsad,Pardi,Other,30
+Gujarat,Valsad,Pardi,Raspuri,14
+Gujarat,Valsad,Pardi(Motavagachiya),Keshar,29
+Gujarat,Valsad,Pardi(Motavagachiya),Other,29
+Gujarat,Valsad,Pardi(Motavagachiya),Raspuri,13
+Gujarat,Valsad,Pardi(Rohinee),Keshar,29
+Gujarat,Valsad,Pardi(Rohinee),Other,29
+Gujarat,Valsad,Pardi(Rohinee),Raspuri,13
+Gujarat,Valsad,Pardi(Ugvada),Keshar,29
+Gujarat,Valsad,Pardi(Ugvada),Other,28
+Gujarat,Valsad,Pardi(Ugvada),Raspuri,12
+Gujarat,Valsad,Pardi(Vapi),Keshar,28
+Gujarat,Valsad,Pardi(Vapi),Other,28
+Gujarat,Valsad,Pardi(Vapi),Raspuri,12
+Gujarat,Valsad,Valsad,Hapus(Alphaso),32
+Gujarat,Valsad,Valsad,Keshar,36
+Gujarat,Valsad,Valsad,Langra,10
+Gujarat,Valsad,Valsad,Other,33
+Kerala,Alappuzha,Harippad,Other,96
+Kerala,Ernakulam,Piravam,Other,220
+Kerala,Idukki,Adimali,Other,85
+Kerala,Idukki,Kattappana,Other,184
+Kerala,Idukki,Munnar,Other,38
+Kerala,Idukki,Thodupuzha,Other,111
+Kerala,Kollam,Chathanoor,Other,13
+Kerala,Kollam,Kollam,Other,256
+Kerala,Kollam,Kottarakkara,Other,170
+Kerala,Kollam,Nedumpaikulam VFPCK,Amrapali,11
+Kerala,Kollam,Punalur,Other,96
+Kerala,Kollam,Punalur VFPCK,Other,18
+Kerala,Kollam,Veliyam VFPCK,Other,63
+Kerala,Kottayam,AYMANAM VFPCK,Other,1
+Kerala,Kottayam,Mutholy VFPCK,Amrapali,1
+Kerala,Kottayam,Mutholy VFPCK,Other,1
+Kerala,Kottayam,Thalayolaparambu,Other,272
+Kerala,Kottayam,VAKATHANAM VFPCK,Other,2
+Kerala,Kozhikode(Calicut),Mukkom,Other,1
+Kerala,Malappuram,Kottakkal,Amrapali,199
+Kerala,Malappuram,Manjeri,Other,143
+Kerala,Malappuram,Perinthalmanna,Other,7
+Kerala,Palakad,Koduvayoor,Other,342
+Kerala,Palakad,Kollengode,Other,289
+Kerala,Palakad,PERUMATTY VFPCK,Neelam,1
+Kerala,Palakad,PERUMATTY VFPCK,Other,5
+Kerala,Palakad,Palakkad,Other,65
+Kerala,Palakad,Pattambi,Other,313
+Kerala,Palakad,vadakarapathy,Badami,71
+Kerala,Pathanamthitta,Mezhuveli VFPCK,Other,11
+Kerala,Thirssur,Irinjalakkuda,Other,3
+Kerala,Thirssur,KODASSERY VFPCK,Other,1
+Kerala,Thirssur,Pariyaram VFPCK,Badami,3
+Kerala,Thirssur,VELOORKKARA VFPCK,Other,1
+Kerala,Thiruvananthapuram,Balarampuram,Amrapali,171
+Madhya Pradesh,Bhopal,Bhopal(F&V),Other,73
+Madhya Pradesh,Gwalior,Lashkar(F&V),Dusheri,23
+Madhya Pradesh,Gwalior,Lashkar(F&V),Other,28
+Madhya Pradesh,Harda,Timarni(F&V),Dusheri,15
+Madhya Pradesh,Hoshangabad,Hoshangabad(F&V),Other,15
+Madhya Pradesh,Indore,Indore(F&V),Other,121
+Madhya Pradesh,Jhabua,Petlawad(F&V),Badami,1
+Madhya Pradesh,Rewa,Rewa(F&V),Badami,3
+Madhya Pradesh,Rewa,Rewa(F&V),Dusheri,19
+Madhya Pradesh,Sagar,Sagar(F&V),Badami,1
+Madhya Pradesh,Sagar,Sagar(F&V),Other,81
+Madhya Pradesh,Sheopur,Sheopurkalan(F&V),Badami,15
+Madhya Pradesh,Sheopur,Sheopurkalan(F&V),Chausa,6
+Madhya Pradesh,Sheopur,Sheopurkalan(F&V),Dusheri,35
+Madhya Pradesh,Sheopur,Sheopurkalan(F&V),Other,14
+Madhya Pradesh,Singroli,Singroli(F&V),Other,8
+Punjab,Amritsar,Amritsar(Amritsar Mewa Mandi),Other,77
+Punjab,Barnala,Barnala,Other,29
+Punjab,Bhatinda,Bathinda,Other,59
+Punjab,Bhatinda,Bhagta Bhai Ka,Other,25
+Punjab,Bhatinda,Maur,Other,2
+Punjab,Bhatinda,Raman,Other,84
+Punjab,Bhatinda,Rampuraphul(Nabha Mandi),Other,67
+Punjab,Bhatinda,Talwandi Sabo,Other,30
+Punjab,Faridkot,Faridkot,Dusheri,8
+Punjab,Fatehgarh,Bassi Pathana,Other,2
+Punjab,Fatehgarh,Bassi Pathana,Safeda,15
+Punjab,Fatehgarh,Sirhind,Other,41
+Punjab,Fazilka,Abohar,Other,40
+Punjab,Fazilka,Fazilka,Other,124
+Punjab,Fazilka,Jalalabad,Other,128
+Punjab,Ferozpur,Firozepur City,Other,95
+Punjab,Ferozpur,Guru Har Sahai,Dusheri,15
+Punjab,Ferozpur,Guru Har Sahai,Other,13
+Punjab,Ferozpur,Zira,Other,90
+Punjab,Gurdaspur,Batala,Other,5
+Punjab,Gurdaspur,Dinanagar,Dusheri,30
+Punjab,Gurdaspur,Dinanagar,Totapuri,7
+Punjab,Gurdaspur,Gurdaspur,Other,86
+Punjab,Hoshiarpur,Dasuya,Other,3
+Punjab,Hoshiarpur,Garh Shankar,Other,109
+Punjab,Hoshiarpur,Garh Shankar(Mahalpur),Dusheri,14
+Punjab,Hoshiarpur,Garh Shankar(Mahalpur),Safeda,25
+Punjab,Hoshiarpur,Mukerian(Talwara),Dusheri,15
+Punjab,Hoshiarpur,Mukerian(Talwara),Other,21
+Punjab,Hoshiarpur,Mukerian(Talwara),Safeda,8
+Punjab,Hoshiarpur,Tanda Urmur,Other,42
+Punjab,Jalandhar,Bhogpur,Other,1
+Punjab,Jalandhar,Jalandhar City(Jalandhar),Other,135
+Punjab,Jalandhar,Nakodar,Other,2
+Punjab,Ludhiana,Jagraon,Other,56
+Punjab,Ludhiana,Khanna,Other,66
+Punjab,Ludhiana,Ludhiana,Other,133
+Punjab,Mansa,Budalada,Other,75
+Punjab,Mansa,Mansa,Other,109
+Punjab,Moga,Baghapurana,Badami,9
+Punjab,Moga,Moga,Other,20
+Punjab,Mohali,Banur,Other,87
+Punjab,Mohali,Kharar,Other,83
+Punjab,Mohali,Kurali,Other,34
+Punjab,Muktsar,Bariwala,Dusheri,20
+Punjab,Muktsar,Bariwala,Other,4
+Punjab,Muktsar,Bariwala,Safeda,5
+Punjab,Muktsar,Giddarbaha,Other,5
+Punjab,Muktsar,Malout,Other,104
+Punjab,Muktsar,Muktsar,Dusheri,59
+Punjab,Nawanshahr,Banga,Other,13
+Punjab,Nawanshahr,Nawan Shahar(Subzi Mandi),Dusheri,2
+Punjab,Nawanshahr,Nawan Shahar(Subzi Mandi),Other,130
+Punjab,Pathankot,Pathankot,Other,38
+Punjab,Patiala,Dudhansadhan,Other,8
+Punjab,Patiala,Nabha,Other,112
+Punjab,Patiala,Patiala,Other,71
+Punjab,Patiala,Patran,Other,124
+Punjab,Patiala,Rajpura,Other,176
+Punjab,Patiala,Samana,Dusheri,50
+Punjab,Patiala,Samana,Langra,1
+Punjab,Ropar (Rupnagar),Chamkaur Sahib,Other,94
+Punjab,Ropar (Rupnagar),Morinda,Dusheri,37
+Punjab,Ropar (Rupnagar),Morinda,Safeda,3
+Punjab,Ropar (Rupnagar),Ropar,Dusheri,39
+Punjab,Ropar (Rupnagar),Ropar,Keshar,5
+Punjab,Ropar (Rupnagar),Ropar,Langra,34
+Punjab,Ropar (Rupnagar),Ropar,Other,27
+Punjab,Ropar (Rupnagar),Ropar,Safeda,77
+Punjab,Ropar (Rupnagar),Ropar,Totapuri,46
+Punjab,Sangrur,Ahmedgarh,Badami,6
+Punjab,Sangrur,Bhawanigarh,Other,124
+Punjab,Sangrur,Dhuri,Other,54
+Punjab,Sangrur,Dhuri,Safeda,32
+Punjab,Sangrur,Lehra Gaga,Other,86
+Punjab,Sangrur,Malerkotla,Badami,8
+Punjab,Sangrur,Sangrur,Other,1
+Punjab,Sangrur,Sunam,Dusheri,2
+Punjab,Sangrur,Sunam,Other,50
+Punjab,Tarntaran,Patti,Other,5
+Punjab,kapurthala,Phagwara,Other,92
+Rajasthan,Ajmer,Ajmer(F&V),Other,169
+Rajasthan,Alwar,Alwar (F&V),Other,120
+Rajasthan,Bikaner,Bikaner (F&V),Other,86
+Rajasthan,Bikaner,Nokha,Other,2
+Rajasthan,Ganganagar,Sriganganagar (F&V),Other,183
+Rajasthan,Jaipur,Jaipur (F&V),Badami,75
+Rajasthan,Jaipur Rural,Chomu (F&V),Other,9
+Rajasthan,Jalore,Jalore,Badami,1
+Rajasthan,Jalore,Jalore,Other,3
+Rajasthan,Jodhpur,Jodhpur (F&V),Badami,94
+Rajasthan,Jodhpur,Jodhpur (F&V),Hapus(Alphaso),48
+Rajasthan,Jodhpur,Jodhpur (F&V),Keshar,48
+Rajasthan,Jodhpur,Jodhpur (F&V),Langra,92
+Rajasthan,Jodhpur,Jodhpur (F&V),Other,2
+Rajasthan,Kota,Kota (F&V),Other,116
+Rajasthan,Udaipur,Udaipur (F&V),Other,106
+Uttar Pradesh,Agra,Agra,Chausa,17
+Uttar Pradesh,Agra,Agra,Dusheri,18
+Uttar Pradesh,Agra,Agra,Langra,12
+Uttar Pradesh,Agra,Agra,Safeda,32
+Uttar Pradesh,Agra,Fatehpur Sikri,Dusheri,2
+Uttar Pradesh,Aligarh,Aligarh,Dusheri,55
+Uttar Pradesh,Aligarh,Atrauli,Other,15
+Uttar Pradesh,Aligarh,Khair,Dusheri,35
+Uttar Pradesh,Ambedkarnagar,Akbarpur,Chausa,7
+Uttar Pradesh,Ambedkarnagar,Akbarpur,Dusheri,21
+Uttar Pradesh,Amethi,Jafarganj,Dusheri,2
+Uttar Pradesh,Amethi,Jafarganj,Langra,1
+Uttar Pradesh,Amroha,Amroha,Other,36
+Uttar Pradesh,Amroha,Dhanaura,Badami,4
+Uttar Pradesh,Amroha,Hasanpur,Badami,64
+Uttar Pradesh,Ayodhya,Rudauli,Chausa,14
+Uttar Pradesh,Ayodhya,Rudauli,Dusheri,30
+Uttar Pradesh,Ayodhya,Rudauli,Safeda,2
+Uttar Pradesh,Azamgarh,Azamgarh,Dusheri,1
+Uttar Pradesh,Badaun,Shahaswan,Other,42
+Uttar Pradesh,Badaun,Wazirganj,Dusheri,38
+Uttar Pradesh,Bahraich,Bahraich,Badami,20
+Uttar Pradesh,Bahraich,Bahraich,Dusheri,70
+Uttar Pradesh,Bahraich,Naanpara,Dusheri,51
+Uttar Pradesh,Banda,Banda,Chausa,6
+Uttar Pradesh,Barabanki,Barabanki,Dusheri,28
+Uttar Pradesh,Barabanki,Safdarganj,Chausa,11
+Uttar Pradesh,Barabanki,Safdarganj,Dusheri,19
+Uttar Pradesh,Bijnor,Bijnaur,Dusheri,31
+Uttar Pradesh,Bulandshahar,Anoop Shahar,Dusheri,44
+Uttar Pradesh,Bulandshahar,Buland Shahr,Chausa,7
+Uttar Pradesh,Bulandshahar,Buland Shahr,Dusheri,28
+Uttar Pradesh,Bulandshahar,Jahangirabad,Dusheri,10
+Uttar Pradesh,Bulandshahar,Khurja,Dusheri,28
+Uttar Pradesh,Bulandshahar,Sikanderabad,Chausa,22
+Uttar Pradesh,Bulandshahar,Siyana,Dusheri,82
+Uttar Pradesh,Deoria,Devariya,Dusheri,35
+Uttar Pradesh,Etah,Aliganj,Badami,1
+Uttar Pradesh,Etah,Etah,Dusheri,46
+Uttar Pradesh,Farukhabad,Farukhabad,Dusheri,53
+Uttar Pradesh,Farukhabad,Kamlaganj,Dusheri,15
+Uttar Pradesh,Farukhabad,Kayamganj,Dusheri,28
+Uttar Pradesh,Farukhabad,Mohamadabad,Dusheri,35
+Uttar Pradesh,Fatehpur,Khaga,Chausa,10
+Uttar Pradesh,Fatehpur,Khaga,Dusheri,33
+Uttar Pradesh,Fatehpur,Khaga,Fazli,12
+Uttar Pradesh,Firozabad,Shikohabad,Chausa,6
+Uttar Pradesh,Firozabad,Tundla,Dusheri,9
+Uttar Pradesh,Gautam Budh Nagar,Dadri,Chausa,42
+Uttar Pradesh,Gautam Budh Nagar,Dadri,Dusheri,25
+Uttar Pradesh,Gautam Budh Nagar,Dadri,Safeda,41
+Uttar Pradesh,Ghaziabad,Ghaziabad,Chausa,52
+Uttar Pradesh,Ghaziabad,Ghaziabad,Dusheri,25
+Uttar Pradesh,Ghaziabad,Ghaziabad,Safeda,48
+Uttar Pradesh,Ghaziabad,Muradnagar,Chausa,9
+Uttar Pradesh,Ghaziabad,Muradnagar,Dusheri,30
+Uttar Pradesh,Ghaziabad,Muradnagar,Safeda,2
+Uttar Pradesh,Ghaziabad,Noida,Chausa,3
+Uttar Pradesh,Ghazipur,Gazipur,Dusheri,40
+Uttar Pradesh,Gonda,Gonda,Badami,26
+Uttar Pradesh,Gonda,Gonda,Chausa,29
+Uttar Pradesh,Gonda,Gonda,Dusheri,50
+Uttar Pradesh,Gonda,Gonda,Safeda,16
+Uttar Pradesh,Gonda,Nawabganj,Chausa,8
+Uttar Pradesh,Gonda,Nawabganj,Dusheri,57
+Uttar Pradesh,Gorakhpur,Gorakhpur,Dusheri,85
+Uttar Pradesh,Hamirpur,Bharuasumerpur,Chausa,1
+Uttar Pradesh,Hamirpur,Bharuasumerpur,Dusheri,11
+Uttar Pradesh,Hamirpur,Bharuasumerpur,Langra,1
+Uttar Pradesh,Hamirpur,Bharuasumerpur,Safeda,1
+Uttar Pradesh,Hardoi,Sandila,Chausa,8
+Uttar Pradesh,Hardoi,Sandila,Dusheri,48
+Uttar Pradesh,Hathras,Haathras,Chausa,35
+Uttar Pradesh,Jalaun (Orai),Jalaun,Badami,25
+Uttar Pradesh,Jalaun (Orai),Jalaun,Chausa,7
+Uttar Pradesh,Jalaun (Orai),Jalaun,Dusheri,76
+Uttar Pradesh,Jalaun (Orai),Jalaun,Neelam,3
+Uttar Pradesh,Jalaun (Orai),Jalaun,Safeda,9
+Uttar Pradesh,Jalaun (Orai),Orai,Dusheri,40
+Uttar Pradesh,Jalaun (Orai),Orai,Other,25
+Uttar Pradesh,Jaunpur,Jaunpur,Dusheri,46
+Uttar Pradesh,Jaunpur,Shahganj,Other,21
+Uttar Pradesh,Jhansi,Jhansi,Badami,15
+Uttar Pradesh,Jhansi,Jhansi,Chausa,3
+Uttar Pradesh,Jhansi,Jhansi,Dusheri,5
+Uttar Pradesh,Kannuj,Chhibramau,Dusheri,23
+Uttar Pradesh,Kannuj,Chhibramau,Safeda,15
+Uttar Pradesh,Kanpur,Varipaal,Dusheri,22
+Uttar Pradesh,Kanpur,Varipaal,Langra,36
+Uttar Pradesh,Kanpur,Varipaal,Safeda,2
+Uttar Pradesh,Kanpur Dehat,Pukharayan,Dusheri,51
+Uttar Pradesh,Khiri (Lakhimpur),Maigalganj,Dusheri,29
+Uttar Pradesh,Lucknow,Lucknow,Dusheri,52
+Uttar Pradesh,Maharajganj,Nautnava,Dusheri,56
+Uttar Pradesh,Mahoba,Mahoba,Dusheri,2
+Uttar Pradesh,Mainpuri,Ghiraur,Dusheri,34
+Uttar Pradesh,Mainpuri,Ghiraur,Safeda,20
+Uttar Pradesh,Mainpuri,Mainpuri,Dusheri,44
+Uttar Pradesh,Mainpuri,Mainpuri,Safeda,29
+Uttar Pradesh,Mathura,Mathura,Chausa,10
+Uttar Pradesh,Mathura,Mathura,Dusheri,21
+Uttar Pradesh,Mathura,Mathura,Langra,17
+Uttar Pradesh,Mathura,Mathura,Safeda,24
+Uttar Pradesh,Mau(Maunathbhanjan),Kopaganj,Dusheri,1
+Uttar Pradesh,Meerut,Sardhana,Dusheri,18
+Uttar Pradesh,Meerut,Sardhana,Other,15
+Uttar Pradesh,Mirzapur,Ahirora,Chausa,3
+Uttar Pradesh,Mirzapur,Ahirora,Dusheri,6
+Uttar Pradesh,Mirzapur,Ahirora,Langra,18
+Uttar Pradesh,Muzaffarnagar,Khatauli,Dusheri,2
+Uttar Pradesh,Muzaffarnagar,Khatauli,Safeda,1
+Uttar Pradesh,Muzaffarnagar,Shahpur,Chausa,17
+Uttar Pradesh,Muzaffarnagar,Shahpur,Dusheri,14
+Uttar Pradesh,Muzaffarnagar,Shahpur,Other,1
+Uttar Pradesh,Prayagraj,Allahabad,Badami,32
+Uttar Pradesh,Prayagraj,Allahabad,Chausa,20
+Uttar Pradesh,Prayagraj,Allahabad,Dusheri,1
+Uttar Pradesh,Prayagraj,Allahabad,Fazli,2
+Uttar Pradesh,Prayagraj,Allahabad,Langra,14
+Uttar Pradesh,Prayagraj,Allahabad,Safeda,7
+Uttar Pradesh,Raebarelli,Lalganj,Dusheri,37
+Uttar Pradesh,Raebarelli,Raibareilly,Dusheri,49
+Uttar Pradesh,Rampur,Vilaspur,Chausa,47
+Uttar Pradesh,Rampur,Vilaspur,Dusheri,38
+Uttar Pradesh,Saharanpur,Deoband,Chausa,4
+Uttar Pradesh,Saharanpur,Rampurmaniharan,Chausa,9
+Uttar Pradesh,Saharanpur,Rampurmaniharan,Dusheri,5
+Uttar Pradesh,Saharanpur,Rampurmaniharan,Langra,5
+Uttar Pradesh,Saharanpur,Saharanpur,Chausa,18
+Uttar Pradesh,Saharanpur,Saharanpur,Langra,1
+Uttar Pradesh,Sambhal,Chandausi,Dusheri,4
+Uttar Pradesh,Sambhal,Muradabad,Dusheri,19
+Uttar Pradesh,Sant Kabir Nagar,Khalilabad,Other,15
+Uttar Pradesh,Shahjahanpur,Puwaha,Dusheri,31
+Uttar Pradesh,Shahjahanpur,Shahjahanpur,Dusheri,8
+Uttar Pradesh,Shamli,Kairana,Dusheri,55
+Uttar Pradesh,Shamli,Shamli,Chausa,19
+Uttar Pradesh,Shamli,Shamli,Dusheri,34
+Uttar Pradesh,Shamli,Thanabhavan,Chausa,5
+Uttar Pradesh,Shamli,Thanabhavan,Dusheri,20
+Uttar Pradesh,Shamli,Thanabhavan,Langra,4
+Uttar Pradesh,Shravasti,Bhinga,Dusheri,31
+Uttar Pradesh,Shravasti,Bhinga,Fazli,4
+Uttar Pradesh,Siddharth Nagar,Sahiyapur,Badami,3
+Uttar Pradesh,Sitapur,Hargaon (Laharpur),Dusheri,65
+Uttar Pradesh,Sitapur,Sitapur,Dusheri,1
+Uttar Pradesh,Sitapur,Viswan,Chausa,8
+Uttar Pradesh,Sitapur,Viswan,Dusheri,29
+Uttar Pradesh,Sonbhadra,Dudhi,Dusheri,28
+Uttar Pradesh,Unnao,Purwa,Dusheri,28
+Uttar Pradesh,Unnao,Purwa,Safeda,12
+Uttar Pradesh,Unnao,Unnao,Dusheri,39
+Uttar Pradesh,Unnao,Unnao,Safeda,22
+West Bengal,Kolkata,Mechua,Other,372
+West Bengal,Malda,Gajol,Other,38

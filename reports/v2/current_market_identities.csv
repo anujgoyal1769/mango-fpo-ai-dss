@@ -1,0 +1,544 @@
+state,district,market,variety,records
+Andhra Pradesh,Anakapally,Payakaraopeta APMC,Other,7
+Andhra Pradesh,Chittor,Bangarupalyam APMC,Badami,14
+Andhra Pradesh,Chittor,Bangarupalyam APMC,Neelam,8
+Andhra Pradesh,Chittor,Chittoor APMC,Neelam,17
+Andhra Pradesh,Chittor,Chittoor APMC,Totapuri,13
+Andhra Pradesh,East Godavari,Rajahmundry APMC,Other,3
+Andhra Pradesh,East Godavari,Rajahmundry APMC,Safeda,3
+Andhra Pradesh,Tirupathi,Puttur APMC,Other,5
+Andhra Pradesh,Tirupathi,Railway Koduru APMC,Neelam,1
+Andhra Pradesh,Tirupathi,Thiruchanur APMC,Badami,5
+Andhra Pradesh,Tirupathi,Thiruchanur APMC,Other,9
+Andhra Pradesh,Tirupathi,Thiruchanur APMC,Totapuri,8
+Andhra Pradesh,YSR Kadapa,Rajampet APMC,Neelam,4
+Bihar,Chhapra,Chhapra APMC,Dusheri,2
+Bihar,East Champaran/ Motihari,Motihari APMC,Other,12
+Chandigarh,Chandigarh,Chandigarh (Grain/F&V) APMC,Other,19
+Chhattisgarh,Bilaspur,Tiphra APMC,Dusheri,9
+Chhattisgarh,Durg,Durg APMC,Dusheri,16
+Chhattisgarh,Rajnandgaon,Rajnandgaon APMC,Badami,2
+Delhi (NCT),Delhi,APMC Azadpur,Chausa,3
+Delhi (NCT),Delhi,APMC Azadpur,Dinga,18
+Delhi (NCT),Delhi,APMC Azadpur,Dusheri,18
+Delhi (NCT),Delhi,APMC Azadpur,Fazli,18
+Delhi (NCT),Delhi,APMC Azadpur,Hapus(Alphaso),17
+Delhi (NCT),Delhi,APMC Azadpur,Keshar,17
+Delhi (NCT),Delhi,APMC Azadpur,Langra,18
+Delhi (NCT),Delhi,APMC Azadpur,Safeda,18
+Delhi (NCT),Delhi,APMC Azadpur,Saroli,18
+Delhi (NCT),Delhi,APMC Azadpur,Surkha,18
+Delhi (NCT),Delhi,APMC Azadpur,Totapuri,18
+Delhi (NCT),Delhi,APMC Keshopur,Other,14
+Goa,North Goa,Mapusa APMC,Neelam,14
+Goa,North Goa,Mapusa APMC,Other,2
+Goa,North Goa,Mapusa APMC,Totapuri,2
+Gujarat,Banaskanth,Deesa(Deesa Veg Yard) APMC,Other,7
+Gujarat,Bharuch,Bharuch APMC,Dusheri,2
+Gujarat,Bharuch,Bharuch APMC,Langra,11
+Gujarat,Bharuch,Bharuch APMC,Totapuri,9
+Gujarat,Mehsana,Mehsana(Mehsana Veg) APMC,Badami,17
+Gujarat,Mehsana,Mehsana(Mehsana Veg) APMC,Keshar,3
+Gujarat,Mehsana,Mehsana(Mehsana Veg) APMC,Other,3
+Gujarat,Surendranagar,Vadhvan APMC,Badami,1
+Gujarat,Surendranagar,Vadhvan APMC,Keshar,4
+Haryana,Ambala,Barara APMC,Other,1
+Haryana,Ambala,Naraingarh APMC,Mango,19
+Haryana,Ambala,Shahzadpur APMC,Langra,11
+Haryana,Bhiwani,Bhiwani APMC,Dusheri,3
+Haryana,Faridabad,Ballabhgarh APMC,Other,13
+Haryana,Faridabad,Faridabad APMC,Other,13
+Haryana,Fatehabad,Fatehabad APMC,Other,12
+Haryana,Gurgaon,Gurgaon APMC,Other,17
+Haryana,Gurgaon,Pataudi APMC,Other,8
+Haryana,Gurgaon,Sohna APMC,Other,6
+Haryana,Hissar,Barwala(Hisar) APMC,Other,19
+Haryana,Hissar,Hansi APMC,Other,21
+Haryana,Hissar,Uklana APMC,Other,16
+Haryana,Jhajar,Bahadurgarh APMC,Other,2
+Haryana,Jhajar,Jhajjar APMC,Other,12
+Haryana,Jind,Narwana APMC,Other,17
+Haryana,Jind,Safidon APMC,Other,15
+Haryana,Kaithal,Pundri APMC,Other,1
+Haryana,Karnal,Tarori APMC,Chausa,15
+Haryana,Karnal,Tarori APMC,Other,3
+Haryana,Kurukshetra,Ladwa APMC,Dusheri,14
+Haryana,Kurukshetra,Ladwa APMC,Other,4
+Haryana,Kurukshetra,Shahabad APMC,Other,20
+Haryana,Kurukshetra,Thanesar APMC,Other,14
+Haryana,Mahendragarh-Narnaul,Mohindergarh APMC,Other,8
+Haryana,Mahendragarh-Narnaul,Narnaul APMC,Mango,20
+Haryana,Mewat,FerozpurZirkha(Nagina) APMC,Other,2
+Haryana,Mewat,Punhana APMC,Other,9
+Haryana,Mewat,Tauru APMC,Other,8
+Haryana,Panipat,Panipat APMC,Other,18
+Haryana,Panipat,Samalkha APMC,Other,18
+Haryana,Rewari,Kosli APMC,Other,14
+Haryana,Rohtak,Meham APMC,Other,17
+Haryana,Rohtak,Rohtak APMC,Other,16
+Haryana,Rohtak,Sampla APMC,Other,13
+Haryana,Sirsa,Sirsa APMC,Other,10
+Haryana,Sirsa,kalanwali APMC,Other,3
+Haryana,Sonipat,Ganaur APMC,Other,16
+Haryana,Sonipat,Gohana APMC,Other,17
+Haryana,Sonipat,Sonepat APMC,Dusheri,9
+Haryana,Sonipat,Sonepat APMC,Langra,3
+Haryana,Sonipat,Sonepat APMC,Other,10
+Haryana,Sonipat,Sonepat APMC,Safeda,6
+Haryana,Sonipat,Sonepat(Kharkhoda) APMC,Other,15
+Haryana,Yamuna Nagar,Chhachrauli APMC,Other,8
+Haryana,Yamuna Nagar,Jagadhri APMC,Other,19
+Haryana,Yamuna Nagar,Radaur APMC,Other,10
+Haryana,Yamuna Nagar,Sadhaura APMC,Other,4
+Himachal Pradesh,Bilaspur,PMY Bilaspur,Other,17
+Himachal Pradesh,Chamba,PMY Chamba,Dusheri,17
+Himachal Pradesh,Chamba,PMY Chamba,Totapuri,1
+Himachal Pradesh,Hamirpur,PMY Hamirpur,Other,19
+Himachal Pradesh,Hamirpur,SMY Nadaun,Other,19
+Himachal Pradesh,Kangra,PMY Kangra,Dusheri,3
+Himachal Pradesh,Kangra,PMY Kangra,Other,16
+Himachal Pradesh,Kangra,PMY Kangra,Safeda,1
+Himachal Pradesh,Kangra,SMY Baijnath,Chausa,1
+Himachal Pradesh,Kangra,SMY Baijnath,Dusheri,9
+Himachal Pradesh,Kangra,SMY Baijnath,Other,1
+Himachal Pradesh,Kangra,SMY Baijnath,Safeda,4
+Himachal Pradesh,Kangra,SMY Jaisinghpur,Dusheri,5
+Himachal Pradesh,Kangra,SMY Jaisinghpur,Other,16
+Himachal Pradesh,Kangra,SMY Jaisinghpur,Totapuri,2
+Himachal Pradesh,Kangra,SMY Jassur,Dusheri,1
+Himachal Pradesh,Kangra,SMY Jassur,Other,6
+Himachal Pradesh,Kangra,SMY Jwalaji,Badami,2
+Himachal Pradesh,Kangra,SMY Nagrota Bagwan,Other,16
+Himachal Pradesh,Kangra,SMY Palampur,Dusheri,3
+Himachal Pradesh,Kangra,SMY Palampur,Other,20
+Himachal Pradesh,Kangra,SMY Palampur,Safeda,2
+Himachal Pradesh,Kangra,SMY Palampur,Totapuri,1
+Himachal Pradesh,Kullu,PMY Kullu,Other,16
+Himachal Pradesh,Kullu,SMY Bhuntar,Other,17
+Himachal Pradesh,Mandi,PMY Kangni Mandi,Dusheri,4
+Himachal Pradesh,Mandi,PMY Kangni Mandi,Other,12
+Himachal Pradesh,Mandi,SMY Dhanotu,Other,16
+Himachal Pradesh,Shimla,PMY Dhalli Shimla,Other,6
+Himachal Pradesh,Shimla,SMY Rampur,Other,8
+Himachal Pradesh,Shimla,SMY Rohroo,Other,18
+Himachal Pradesh,Sirmore,PMY Paonta Sahib,Dusheri,1
+Himachal Pradesh,Sirmore,PMY Paonta Sahib,Safeda,1
+Himachal Pradesh,Sirmore,SMY Nahan,Dusheri,1
+Himachal Pradesh,Solan,PMY Kather Solan,Other,17
+Himachal Pradesh,Solan,SMY Nalagarh,Other,18
+Himachal Pradesh,Una,PMY Una,Dusheri,19
+Himachal Pradesh,Una,PMY Una,Other,14
+Himachal Pradesh,Una,PMY Una,Safeda,6
+Himachal Pradesh,Una,SMY Santoshgarh,Dusheri,6
+Himachal Pradesh,Una,SMY Takarla,Other,17
+Jammu and Kashmir,Anantnag,Batengoo Anantnag (F&V),Other,1
+Jammu and Kashmir,Jammu,MAC F&V Market Narwal Jammu,Chausa,5
+Jammu and Kashmir,Jammu,MAC F&V Market Narwal Jammu,Dusheri,2
+Jammu and Kashmir,Jammu,MAC F&V Market Narwal Jammu,Langra,4
+Jammu and Kashmir,Jammu,MAC F&V Market Narwal Jammu,Totapuri,2
+Jammu and Kashmir,Jammu,Narwal Jammu (F&V),Chausa,9
+Jammu and Kashmir,Jammu,Narwal Jammu (F&V),Dusheri,10
+Jammu and Kashmir,Jammu,Narwal Jammu (F&V),Langra,9
+Jammu and Kashmir,Jammu,Narwal Jammu (F&V),Safeda,5
+Jammu and Kashmir,Jammu,Narwal Jammu (F&V),Totapuri,10
+Jammu and Kashmir,Kathua,Kathua (F&V),Dusheri,15
+Jammu and Kashmir,Kathua,Kathua (F&V),Safeda,2
+Jammu and Kashmir,Kathua,Kathua (F&V),Totapuri,11
+Jammu and Kashmir,Rajouri,Rajouri (Phaliana) (F&V),Chausa,8
+Jammu and Kashmir,Rajouri,Rajouri (Phaliana) (F&V),Dusheri,2
+Jammu and Kashmir,Rajouri,Rajouri (Phaliana) (F&V),Safeda,1
+Jammu and Kashmir,Rajouri,Rajouri (Phaliana) (F&V),Totapuri,8
+Jammu and Kashmir,Srinagar,Parimpore Srinagar (F&V),Dusheri,5
+Jammu and Kashmir,Srinagar,Parimpore Srinagar (F&V),Safeda,5
+Jammu and Kashmir,Srinagar,Parimpore Srinagar (F&V),Totapuri,5
+Karnataka,Bengaluru,"Binny Mill (F&V), Bengaluru APMC",Badami,5
+Karnataka,Bengaluru,"Binny Mill (F&V), Bengaluru APMC",Neelam,11
+Karnataka,Bengaluru,"Binny Mill (F&V), Bengaluru APMC",Totapuri,9
+Karnataka,Bengaluru,Binny Mill (FF&V) Bengaluru APMC,Neelam,5
+Karnataka,Bengaluru,Binny Mill (FF&V) Bengaluru APMC,Totapuri,5
+Karnataka,Davangere,Davangere APMC,Mango,14
+Karnataka,Kalaburagi,Kalaburagi APMC,Mango,2
+Karnataka,Kolar,Mulbagal APMC,Totapuri,2
+Karnataka,Mysuru,Mysuru APMC,Other,6
+Kerala,Idukki,Kattappana Market,Other,27
+Kerala,Idukki,Munnar Market,Other,1
+Kerala,Idukki,Thodupuzha Market,Other,2
+Kerala,Malappuram,Kottakkal Market,Neelam,2
+Kerala,Malappuram,Kottakkal Market,Other,2
+Kerala,Malappuram,Manjeri Market,Other,7
+Kerala,Palakad,Palakkad Market,Other,4
+Kerala,Palakad,vadakarapathy Market,Other,3
+Madhya Pradesh,Bhopal,Bhopal(F&V) APMC,Other,1
+Madhya Pradesh,Burhanpur,Burhanpur(F&V) APMC,Badami,8
+Madhya Pradesh,Gwalior,Lashkar(F&V) APMC,Dusheri,1
+Madhya Pradesh,Gwalior,Lashkar(F&V) APMC,Other,2
+Madhya Pradesh,Harda,Harda(F&V) APMC,Badami,1
+Madhya Pradesh,Harda,Harda(F&V) APMC,Neelam,10
+Madhya Pradesh,Harda,Harda(F&V) APMC,Totapuri,3
+Madhya Pradesh,Indore,Indore(F&V) APMC,Other,18
+Madhya Pradesh,Katni,Katni(F&V) APMC,Other,1
+Madhya Pradesh,Morena,Morena APMC,Other,9
+Madhya Pradesh,Morena,Morena(F&V) APMC,Dusheri,1
+Madhya Pradesh,Rewa,Rewa(F&V) APMC,Dusheri,3
+Madhya Pradesh,Sagar,Sagar(F&V) APMC,Other,8
+Madhya Pradesh,Satna,Satna(F&V) APMC,Dusheri,5
+Madhya Pradesh,Sehore,Sehore(F&V) APMC,Badami,12
+Madhya Pradesh,Sehore,Sehore(F&V) APMC,Neelam,1
+Madhya Pradesh,Sehore,Sehore(F&V) APMC,Safeda,1
+Madhya Pradesh,Sheopur,Sheopurkalan(F&V) APMC,Dusheri,4
+Madhya Pradesh,Sheopur,Sheopurkalan(F&V) APMC,Other,8
+Madhya Pradesh,Shivpuri,Karera(F&V) APMC,Dusheri,1
+Madhya Pradesh,Ujjain,Ujjain(F&V) APMC,Badami,3
+Maharashtra,Ahilyanagar,Ahilyanagar APMC,Totapuri,7
+Maharashtra,Ahilyanagar,Rahata APMC,Other,1
+Maharashtra,Ahilyanagar,Shrirampur APMC,Other,17
+Maharashtra,Amarawati,Amrawati(Frui & Veg. Market) APMC,Totapuri,16
+Maharashtra,Chandrapur,Chandrapur(Ganjwad) APMC,Other,10
+Maharashtra,Chattrapati Sambhajinagar,Chattrapati Sambhajinagar APMC,Other,18
+Maharashtra,Jalgaon,Bhusaval APMC,Other,4
+Maharashtra,Jalgaon,Jalgaon APMC,Other,7
+Maharashtra,Mumbai,Mumbai- Fruit Market APMC,Other,15
+Maharashtra,Nagpur,HINGNA - APMC,Other,3
+Maharashtra,Nagpur,Kamthi APMC,Other,1
+Maharashtra,Nagpur,Nagpur APMC,Other,21
+Maharashtra,Nagpur,Nagpur APMC,Totapuri,9
+Maharashtra,Nashik,Nasik APMC,Other,12
+Maharashtra,Nashik,Nasik APMC,Totapuri,4
+Maharashtra,Palghar,Kalyan APMC,Totapuri,4
+Maharashtra,Pune,Pune(Moshi) APMC,Other,18
+Maharashtra,Sangli,"Sangli(Phale, Bhajipala Market) APMC",Totapuri,18
+Maharashtra,Solapur,Akluj APMC,Other,13
+Maharashtra,Solapur,SHRI.SIDDHESHWAR APMC,Other,16
+Odisha,Angul,Pallahara APMC,Other,1
+Odisha,Angul,Talcher APMC,Other,1
+Odisha,Gajapati,Kasinagar APMC,Badami,16
+Odisha,Gajapati,Parlakhemundi APMC,Badami,1
+Odisha,Mayurbhanja,Narasinghpur APMC,Amrapali,22
+Odisha,Mayurbhanja,Narasinghpur APMC,Langra,22
+Odisha,Sundergarh,Bonai APMC,Other,2
+Punjab,Bhatinda,Bathinda APMC,Other,13
+Punjab,Bhatinda,Bhagta Bhai Ka APMC,Other,11
+Punjab,Bhatinda,Raman APMC,Other,3
+Punjab,Bhatinda,Rampuraphul(Nabha Mandi) APMC,Other,9
+Punjab,Bhatinda,Talwandi Sabo APMC,Other,3
+Punjab,Fatehgarh,Bassi Pathana APMC,Chausa,2
+Punjab,Fatehgarh,Bassi Pathana APMC,Other,2
+Punjab,Fatehgarh,Bassi Pathana APMC,Safeda,1
+Punjab,Fatehgarh,Sirhind APMC,Dusheri,2
+Punjab,Fatehgarh,Sirhind APMC,Langra,1
+Punjab,Fatehgarh,Sirhind APMC,Safeda,1
+Punjab,Fazilka,Fazilka APMC,Other,16
+Punjab,Fazilka,Jalalabad APMC,Other,16
+Punjab,Ferozpur,Ferozepur Cantt. APMC,Other,4
+Punjab,Ferozpur,Firozepur City APMC,Dusheri,1
+Punjab,Ferozpur,Firozepur City APMC,Other,1
+Punjab,Ferozpur,Zira APMC,Chausa,13
+Punjab,Gurdaspur,Dinanagar APMC,Dusheri,6
+Punjab,Gurdaspur,Dinanagar APMC,Other,3
+Punjab,Gurdaspur,Gurdaspur APMC,Other,12
+Punjab,Gurdaspur,Quadian APMC,Other,15
+Punjab,Gurdaspur,Quadian APMC,Safeda,2
+Punjab,Hoshiarpur,Dasuya APMC,Other,1
+Punjab,Hoshiarpur,Garh Shankar APMC,Dusheri,1
+Punjab,Hoshiarpur,Garh Shankar APMC,Other,15
+Punjab,Hoshiarpur,Garh Shankar(Mahalpur) APMC,Dusheri,11
+Punjab,Hoshiarpur,Mukerian APMC,Dusheri,9
+Punjab,Hoshiarpur,Mukerian(Talwara) APMC,Dusheri,4
+Punjab,Hoshiarpur,Tanda Urmur APMC,Other,12
+Punjab,Hoshiarpur,Tanda Urmur APMC,Safeda,3
+Punjab,Hoshiarpur,Tanda Urmur APMC,Totapuri,18
+Punjab,Jalandhar,Adampur APMC,Dusheri,2
+Punjab,Jalandhar,Jalandhar City(Jalandhar) APMC,Other,17
+Punjab,Ludhiana,Doraha APMC,Badami,7
+Punjab,Ludhiana,Jagraon APMC,Dusheri,1
+Punjab,Ludhiana,Khanna APMC,Dusheri,7
+Punjab,Ludhiana,Khanna APMC,Other,1
+Punjab,Ludhiana,Khanna APMC,Safeda,12
+Punjab,Ludhiana,Ludhiana APMC,Other,21
+Punjab,Ludhiana,Raikot APMC,Chausa,11
+Punjab,Ludhiana,Raikot APMC,Dusheri,1
+Punjab,Mansa,Budalada APMC,Other,1
+Punjab,Mansa,Mansa APMC,Other,8
+Punjab,Moga,Baghapurana APMC,Dusheri,8
+Punjab,Mohali,Banur APMC,Other,6
+Punjab,Mohali,Kharar APMC,Other,14
+Punjab,Muktsar,Muktsar APMC,Other,4
+Punjab,Nawanshahr,Banga APMC,Other,1
+Punjab,Nawanshahr,Nawan Shahar(Subzi Mandi) APMC,Dusheri,6
+Punjab,Nawanshahr,Nawan Shahar(Subzi Mandi) APMC,Other,12
+Punjab,Patiala,Dudhansadhan APMC,Other,1
+Punjab,Patiala,Nabha APMC,Other,14
+Punjab,Patiala,Patiala APMC,Other,12
+Punjab,Patiala,Patran APMC,Other,14
+Punjab,Patiala,Rajpura APMC,Chausa,4
+Punjab,Patiala,Rajpura APMC,Dusheri,13
+Punjab,Patiala,Rajpura APMC,Langra,3
+Punjab,Patiala,Rajpura APMC,Safeda,7
+Punjab,Ropar (Rupnagar),Chamkaur Sahib APMC,Other,7
+Punjab,Ropar (Rupnagar),Morinda APMC,Dusheri,2
+Punjab,Ropar (Rupnagar),Morinda APMC,Other,3
+Punjab,Ropar (Rupnagar),Ropar APMC,Dusheri,13
+Punjab,Ropar (Rupnagar),Ropar APMC,Langra,13
+Punjab,Ropar (Rupnagar),Ropar APMC,Safeda,13
+Punjab,Ropar (Rupnagar),Ropar APMC,Totapuri,9
+Punjab,Sangrur,Ahmedgarh APMC,Badami,2
+Punjab,Sangrur,Bhawanigarh APMC,Other,9
+Punjab,Sangrur,Dhuri APMC,Dusheri,11
+Punjab,Sangrur,Dhuri APMC,Safeda,3
+Punjab,Sangrur,Lehra Gaga APMC,Other,5
+Punjab,Sangrur,Malerkotla APMC,Other,1
+Punjab,Sangrur,Sangrur APMC,Dusheri,2
+Punjab,Sangrur,Sunam APMC,Other,2
+Punjab,Tarntaran,Patti APMC,Other,15
+Rajasthan,Ajmer,Ajmer(F&V) APMC,Other,7
+Rajasthan,Bikaner,Bikaner (F&V) APMC,Other,1
+Rajasthan,Chittorgarh,Chittorgarh APMC,Other,1
+Rajasthan,Ganganagar,Sriganganagar (F&V) APMC,Amrapali,16
+Rajasthan,Ganganagar,Sriganganagar (F&V) APMC,Dusheri,5
+Rajasthan,Jaipur,Jaipur (F&V) APMC,Other,12
+Rajasthan,Jodhpur,Jodhpur (F&V) APMC,Badami,13
+Rajasthan,Jodhpur,Jodhpur (F&V) APMC,Langra,12
+Rajasthan,Jodhpur,Jodhpur (F&V) APMC,Other,1
+Rajasthan,Kota,Kota (F&V) APMC,Other,6
+Rajasthan,Udaipur,Udaipur (F&V) APMC,Other,14
+Tamil Nadu,Chengalpattu,Guduvancheri(Uzhavar Sandhai ),Neelam,6
+Tamil Nadu,Chengalpattu,Guduvancheri(Uzhavar Sandhai ),Other,12
+Tamil Nadu,Chengalpattu,Jameenrayapettai(Uzhavar Sandhai ),Neelam,9
+Tamil Nadu,Chengalpattu,Jameenrayapettai(Uzhavar Sandhai ),Other,13
+Tamil Nadu,Chengalpattu,Medavakkam(Uzhavar Sandhai ),Safeda,20
+Tamil Nadu,Chengalpattu,Nanganallur(Uzhavar Sandhai ),Neelam,19
+Tamil Nadu,Chengalpattu,Nanganallur(Uzhavar Sandhai ),Other,2
+Tamil Nadu,Chengalpattu,Nanganallur(Uzhavar Sandhai ),Safeda,2
+Tamil Nadu,Chengalpattu,Pallavaram(Uzhavar Sandhai ),Neelam,4
+Tamil Nadu,Chengalpattu,Pallavaram(Uzhavar Sandhai ),Other,12
+Tamil Nadu,Coimbatore,Kurichi(Uzhavar Sandhai ),Neelam,20
+Tamil Nadu,Coimbatore,Kurichi(Uzhavar Sandhai ),Other,5
+Tamil Nadu,Coimbatore,Mettupalayam(Uzhavar Sandhai ),Safeda,25
+Tamil Nadu,Coimbatore,Pollachi(Uzhavar Sandhai ),Safeda,13
+Tamil Nadu,Coimbatore,RSPuram(Uzhavar Sandhai ),Neelam,25
+Tamil Nadu,Coimbatore,Singanallur(Uzhavar Sandhai ),Other,1
+Tamil Nadu,Coimbatore,Singanallur(Uzhavar Sandhai ),Safeda,22
+Tamil Nadu,Coimbatore,Sundarapuram(Uzhavar Sandhai ),Neelam,20
+Tamil Nadu,Coimbatore,Sundarapuram(Uzhavar Sandhai ),Other,5
+Tamil Nadu,Coimbatore,Udumalpet APMC,Neelam,1
+Tamil Nadu,Coimbatore,Udumalpet APMC,Other,1
+Tamil Nadu,Coimbatore,Vadavalli(Uzhavar Sandhai ),Safeda,25
+Tamil Nadu,Cuddalore,Cuddalore(Uzhavar Sandhai ),Safeda,24
+Tamil Nadu,Cuddalore,Panruti(Uzhavar Sandhai ),Safeda,5
+Tamil Nadu,Cuddalore,Vadalur(Uzhavar Sandhai ),Neelam,11
+Tamil Nadu,Dharmapuri,AJattihalli(Uzhavar Sandhai ),Neelam,14
+Tamil Nadu,Dharmapuri,AJattihalli(Uzhavar Sandhai ),Safeda,5
+Tamil Nadu,Dharmapuri,Dharmapuri(Uzhavar Sandhai ),Safeda,25
+Tamil Nadu,Dharmapuri,Harur(Uzhavar Sandhai ),Other,18
+Tamil Nadu,Dharmapuri,Karimangalam(Uzhavar Sandhai),Safeda,22
+Tamil Nadu,Dharmapuri,Palacode(Uzhavar Sandhai ),Neelam,13
+Tamil Nadu,Dharmapuri,Palacode(Uzhavar Sandhai ),Safeda,8
+Tamil Nadu,Dharmapuri,Pennagaram(Uzhavar Sandhai ),Safeda,25
+Tamil Nadu,Dindigul,Chinnalapatti(Uzhavar Sandhai ),Malgoa,1
+Tamil Nadu,Dindigul,Chinnalapatti(Uzhavar Sandhai ),Neelam,11
+Tamil Nadu,Dindigul,Chinnalapatti(Uzhavar Sandhai ),Safeda,13
+Tamil Nadu,Dindigul,Dindigul(Uzhavar Sandhai ),Safeda,24
+Tamil Nadu,Dindigul,Palani(Uzhavar Sandhai ),Neelam,19
+Tamil Nadu,Dindigul,Palani(Uzhavar Sandhai ),Other,1
+Tamil Nadu,Erode,Periyar Nagar(Uzhavar Sandhai ),Neelam,15
+Tamil Nadu,Erode,Periyar Nagar(Uzhavar Sandhai ),Other,1
+Tamil Nadu,Erode,Periyar Nagar(Uzhavar Sandhai ),Safeda,9
+Tamil Nadu,Erode,Perundurai(Uzhavar Sandhai ),Neelam,1
+Tamil Nadu,Erode,Perundurai(Uzhavar Sandhai ),Other,1
+Tamil Nadu,Erode,Perundurai(Uzhavar Sandhai ),Safeda,19
+Tamil Nadu,Erode,Sampath Nagar(Uzhavar Sandhai ),Safeda,24
+Tamil Nadu,Kallakuruchi,Kallakurichi(Uzhavar Sandhai ),Neelam,2
+Tamil Nadu,Kallakuruchi,Kallakurichi(Uzhavar Sandhai ),Other,23
+Tamil Nadu,Kallakuruchi,Sankarapuram(Uzhavar Sandhai ),Neelam,19
+Tamil Nadu,Kallakuruchi,Sankarapuram(Uzhavar Sandhai ),Safeda,6
+Tamil Nadu,Kancheepuram,Kancheepuram(Uzhavar Sandhai ),Safeda,18
+Tamil Nadu,Kancheepuram,Kundrathur(Uzhavar Sandhai ),Safeda,1
+Tamil Nadu,Kancheepuram,Padappai(Uzhavar Sandhai ),Safeda,17
+Tamil Nadu,Kancheepuram,Sunguvarchatram(Uzhavar Sandhai ),Safeda,2
+Tamil Nadu,Karur,Gandhigramam(Uzhavar Sandhai),Neelam,20
+Tamil Nadu,Karur,Gandhigramam(Uzhavar Sandhai),Other,4
+Tamil Nadu,Karur,Karur(Uzhavar Sandhai ),Neelam,23
+Tamil Nadu,Karur,Kulithalai(Uzhavar Sandhai ),Neelam,21
+Tamil Nadu,Karur,Kulithalai(Uzhavar Sandhai ),Other,2
+Tamil Nadu,Karur,Pallapatti (Uzhavar Sandhai ),Other,18
+Tamil Nadu,Karur,Pallapatti (Uzhavar Sandhai ),Safeda,6
+Tamil Nadu,Krishnagiri,Hosur(Uzhavar Sandhai ),Other,3
+Tamil Nadu,Krishnagiri,Krishnagiri(Uzhavar Sandhai ),Neelam,12
+Tamil Nadu,Krishnagiri,Krishnagiri(Uzhavar Sandhai ),Safeda,12
+Tamil Nadu,Madurai,Anaiyur(Uzhavar Sandhai ),Other,1
+Tamil Nadu,Madurai,Anaiyur(Uzhavar Sandhai ),Safeda,23
+Tamil Nadu,Madurai,Anna nagar(Uzhavar Sandhai ),Neelam,3
+Tamil Nadu,Madurai,Anna nagar(Uzhavar Sandhai ),Other,20
+Tamil Nadu,Madurai,Anna nagar(Uzhavar Sandhai ),Safeda,9
+Tamil Nadu,Madurai,Chokkikulam(Uzhavar Sandhai ),Safeda,24
+Tamil Nadu,Madurai,Melur(Uzhavar Sandhai ),Safeda,22
+Tamil Nadu,Madurai,Thirumangalam(Uzhavar Sandhai ),Safeda,23
+Tamil Nadu,Nagapattinam,Nagapattinam(Uzhavar Sandhai ),Other,24
+Tamil Nadu,Nagercoil (Kannyiakumari),Myladi(Uzhavar Sandhai ),Safeda,20
+Tamil Nadu,Nagercoil (Kannyiakumari),Vadaseri APMC,Safeda,24
+Tamil Nadu,Namakkal,Kumarapalayam(Uzhavar Sandhai ),Other,3
+Tamil Nadu,Namakkal,Kumarapalayam(Uzhavar Sandhai ),Safeda,16
+Tamil Nadu,Namakkal,Mohanur(Uzhavar Sandhai ),Neelam,3
+Tamil Nadu,Namakkal,Mohanur(Uzhavar Sandhai ),Other,5
+Tamil Nadu,Namakkal,Namakkal(Uzhavar Sandhai ),Neelam,21
+Tamil Nadu,Namakkal,Namakkal(Uzhavar Sandhai ),Other,3
+Tamil Nadu,Namakkal,Paramathivelur(Uzhavar Sandhai ),Neelam,1
+Tamil Nadu,Namakkal,Rasipuram(Uzhavar Sandhai ),Other,24
+Tamil Nadu,Namakkal,Tiruchengode APMC,Other,7
+Tamil Nadu,Perambalur,Perambalur(Uzhavar Sandhai ),Neelam,2
+Tamil Nadu,Perambalur,Perambalur(Uzhavar Sandhai ),Other,22
+Tamil Nadu,Perambalur,Perambalur(Uzhavar Sandhai ),Safeda,1
+Tamil Nadu,Pudukkottai,Aranthangi(Uzhavar Sandhai ),Safeda,1
+Tamil Nadu,Pudukkottai,Gandarvakottai(Uzhavar Sandhai ),Other,9
+Tamil Nadu,Pudukkottai,Gandarvakottai(Uzhavar Sandhai ),Safeda,4
+Tamil Nadu,Pudukkottai,Pudukottai(Uzhavar Sandhai ),Neelam,6
+Tamil Nadu,Pudukkottai,Pudukottai(Uzhavar Sandhai ),Other,17
+Tamil Nadu,Pudukkottai,Pudukottai(Uzhavar Sandhai ),Safeda,1
+Tamil Nadu,Ranipet,Arcot(Uzhavar Sandhai ),Malgoa,2
+Tamil Nadu,Ranipet,Arcot(Uzhavar Sandhai ),Neelam,22
+Tamil Nadu,Ranipet,Arcot(Uzhavar Sandhai ),Other,1
+Tamil Nadu,Ranipet,Ranipettai(Uzhavar Sandhai ),Neelam,7
+Tamil Nadu,Ranipet,Ranipettai(Uzhavar Sandhai ),Safeda,14
+Tamil Nadu,Salem,Ammapet(Uzhavar Sandhai ),Neelam,22
+Tamil Nadu,Salem,Ammapet(Uzhavar Sandhai ),Other,2
+Tamil Nadu,Salem,Athur(Uzhavar Sandhai ),Safeda,24
+Tamil Nadu,Salem,Edapadi (Uzhavar Sandhai ),Neelam,15
+Tamil Nadu,Salem,Elampillai(Uzhavar Sandhai ),Neelam,15
+Tamil Nadu,Salem,Elampillai(Uzhavar Sandhai ),Safeda,1
+Tamil Nadu,Salem,Hasthampatti(Uzhavar Sandhai ),Neelam,18
+Tamil Nadu,Salem,Hasthampatti(Uzhavar Sandhai ),Other,6
+Tamil Nadu,Salem,Mettur(Uzhavar Sandhai ),Neelam,16
+Tamil Nadu,Salem,Sooramangalam(Uzhavar Sandhai ),Neelam,22
+Tamil Nadu,Salem,Sooramangalam(Uzhavar Sandhai ),Other,1
+Tamil Nadu,Salem,Thammampatti (Uzhavar Sandhai ),Safeda,25
+Tamil Nadu,Salem,Thathakapatti(Uzhavar Sandhai ),Neelam,6
+Tamil Nadu,Salem,Thathakapatti(Uzhavar Sandhai ),Other,2
+Tamil Nadu,Salem,Thathakapatti(Uzhavar Sandhai ),Safeda,16
+Tamil Nadu,Salem,Vazhapadi(Uzhavar Sandhai),Neelam,16
+Tamil Nadu,Salem,Vazhapadi(Uzhavar Sandhai),Other,7
+Tamil Nadu,Sivaganga,Singampunari(Uzhavar Sandhai ),Other,24
+Tamil Nadu,Sivaganga,Sivagangai (Uzhavar Sandhai ),Safeda,24
+Tamil Nadu,Tenkasi,Sankarankoil(Uzhavar Sandhai ),Safeda,23
+Tamil Nadu,Tenkasi,Tenkasi(Uzhavar Sandhai ),Neelam,22
+Tamil Nadu,Tenkasi,Tenkasi(Uzhavar Sandhai ),Other,2
+Tamil Nadu,Thanjavur,Kumbakonam (Uzhavar Sandhai ),Safeda,25
+Tamil Nadu,Thanjavur,Papanasam(Uzhavar Sandhai ),Safeda,1
+Tamil Nadu,Thanjavur,Thanjavur(Uzhavar Sandhai ),Other,11
+Tamil Nadu,Thanjavur,Thanjavur(Uzhavar Sandhai ),Safeda,12
+Tamil Nadu,The Nilgiris,Udhagamandalam(Uzhavar Sandhai ),Safeda,25
+Tamil Nadu,Theni,Bodinayakanur(Uzhavar Sandhai ),Safeda,23
+Tamil Nadu,Theni,Chinnamanur(Uzhavar Sandhai ),Other,7
+Tamil Nadu,Theni,Chinnamanur(Uzhavar Sandhai ),Safeda,2
+Tamil Nadu,Theni,Devaram(Uzhavar Sandhai ),Safeda,25
+Tamil Nadu,Theni,Kambam(Uzhavar Sandhai ),Neelam,2
+Tamil Nadu,Theni,Kambam(Uzhavar Sandhai ),Other,7
+Tamil Nadu,Theni,Kambam(Uzhavar Sandhai ),Safeda,15
+Tamil Nadu,Theni,Theni(Uzhavar Sandhai ),Neelam,25
+Tamil Nadu,Thiruchirappalli,KKNagar(Uzhavar Sandhai ),Neelam,4
+Tamil Nadu,Thiruchirappalli,KKNagar(Uzhavar Sandhai ),Other,9
+Tamil Nadu,Thiruchirappalli,KKNagar(Uzhavar Sandhai ),Safeda,11
+Tamil Nadu,Thiruchirappalli,Lalgudi(Uzhavar Sandhai ),Safeda,8
+Tamil Nadu,Thiruchirappalli,Musiri(Uzhavar Sandhai ),Safeda,25
+Tamil Nadu,Thiruchirappalli,Thuraiyur APMC,Other,2
+Tamil Nadu,Thiruchirappalli,Thuraiyur APMC,Safeda,20
+Tamil Nadu,Thirunelveli,NGO Colony(Uzhavar Sandhai ),Safeda,5
+Tamil Nadu,Thirunelveli,Palayamkottai(Uzhavar Sandhai ),Safeda,23
+Tamil Nadu,Thirupathur,Natrampalli(Uzhavar Sandhai ),Safeda,24
+Tamil Nadu,Thirupathur,Vaniyampadi(Uzhavar Sandhai ),Safeda,19
+Tamil Nadu,Thirupur,Dharapuram(Uzhavar Sandhai ),Safeda,23
+Tamil Nadu,Thirupur,Tiruppur (North) (Uzhavar Sandhai ),Other,13
+Tamil Nadu,Thirupur,Tiruppur (South) (Uzhavar Sandhai ),Neelam,3
+Tamil Nadu,Thirupur,Tiruppur (South) (Uzhavar Sandhai ),Other,11
+Tamil Nadu,Thirupur,Tiruppur (South) (Uzhavar Sandhai ),Safeda,8
+Tamil Nadu,Thiruvannamalai,Arani(Uzhavar Sandhai ),Safeda,24
+Tamil Nadu,Thiruvannamalai,Chengam(Uzhavar Sandhai ),Safeda,23
+Tamil Nadu,Thiruvannamalai,Keelpennathur(Uzhavar Sandhai ),Other,17
+Tamil Nadu,Thiruvannamalai,Polur(Uzhavar Sandhai ),Safeda,24
+Tamil Nadu,Thiruvannamalai,Tamarainagar(Uzhavar Sandhai ),Safeda,25
+Tamil Nadu,Thiruvannamalai,Tiruvannamalai(Uzhavar Sandhai ),Other,2
+Tamil Nadu,Thiruvannamalai,Tiruvannamalai(Uzhavar Sandhai ),Safeda,23
+Tamil Nadu,Thiruvarur,Mannargudi I(Uzhavar Sandhai ),Safeda,24
+Tamil Nadu,Thiruvarur,Mannargudi II(Uzhavar Sandhai ),Safeda,24
+Tamil Nadu,Thiruvarur,Tiruthuraipoondi(Uzhavar Sandhai ),Safeda,24
+Tamil Nadu,Thiruvellore,Naravarikuppam(Uzhavar Sandhai ),Other,1
+Tamil Nadu,Thiruvellore,Tiruthani(Uzhavar Sandhai ),Other,1
+Tamil Nadu,Tuticorin,Tuticorin(Uzhavar Sandhai ),Safeda,22
+Tamil Nadu,Vellore,Gudiyatham(Uzhavar Sandhai ),Neelam,22
+Tamil Nadu,Vellore,Gudiyatham(Uzhavar Sandhai ),Other,2
+Tamil Nadu,Vellore,Kahithapattarai(Uzhavar Sandhai ),Neelam,7
+Tamil Nadu,Vellore,Kahithapattarai(Uzhavar Sandhai ),Other,3
+Tamil Nadu,Vellore,Kahithapattarai(Uzhavar Sandhai ),Safeda,15
+Tamil Nadu,Vellore,Katpadi (Uzhavar Sandhai ),Other,1
+Tamil Nadu,Vellore,Katpadi (Uzhavar Sandhai ),Safeda,23
+Tamil Nadu,Vellore,Pallikonda(Uzhavar Sandhai),Neelam,4
+Tamil Nadu,Vellore,Pallikonda(Uzhavar Sandhai),Other,8
+Tamil Nadu,Vellore,Pallikonda(Uzhavar Sandhai),Safeda,12
+Tamil Nadu,Vellore,Perampet(Uzhavar Sandhai),Neelam,19
+Tamil Nadu,Vellore,Perampet(Uzhavar Sandhai),Safeda,5
+Tamil Nadu,Vellore,Thirupathur APMC,Safeda,24
+Tamil Nadu,Vellore,Vellore APMC,Neelam,14
+Tamil Nadu,Vellore,Vellore APMC,Other,3
+Tamil Nadu,Vellore,Vellore APMC,Safeda,6
+Tamil Nadu,Villupuram,Tindivanam APMC,Neelam,2
+Tamil Nadu,Villupuram,Tindivanam APMC,Other,7
+Tamil Nadu,Villupuram,Tindivanam APMC,Safeda,14
+Tamil Nadu,Villupuram,Villupuram(Uzhavar Sandhai ),Safeda,24
+Tamil Nadu,Virudhunagar,Aruppukottai(Uzhavar Sandhai ),Safeda,24
+Tamil Nadu,Virudhunagar,Srivilliputhur(Uzhavar Sandhai ),Safeda,15
+Telangana,Ranga Reddy,Gaddiannaram APMC,Badami,13
+Telangana,Ranga Reddy,Gaddiannaram APMC,Dusheri,1
+Telangana,Ranga Reddy,Gaddiannaram APMC,Langra,15
+Telangana,Ranga Reddy,Gaddiannaram APMC,Neelam,16
+Telangana,Ranga Reddy,Gaddiannaram APMC,Other,13
+Telangana,Ranga Reddy,Gaddiannaram APMC,Raspuri,10
+Telangana,Ranga Reddy,Gaddiannaram APMC,Totapuri,16
+Telangana,Warangal,Warangal APMC,Badami,1
+Telangana,Warangal,Warangal APMC,Totapuri,3
+Uttar Pradesh,Aligarh,Atrauli APMC,Dusheri,10
+Uttar Pradesh,Aligarh,Atrauli APMC,Other,3
+Uttar Pradesh,Amroha,Dhanaura APMC,Badami,1
+Uttar Pradesh,Amroha,Hasanpur APMC,Chausa,1
+Uttar Pradesh,Amroha,Hasanpur APMC,Dusheri,5
+Uttar Pradesh,Amroha,Hasanpur APMC,Langra,1
+Uttar Pradesh,Badaun,Shahaswan APMC,Other,19
+Uttar Pradesh,Baghpat,Khekda APMC,Dusheri,1
+Uttar Pradesh,Farukhabad,Kayamganj APMC,Chausa,2
+Uttar Pradesh,Farukhabad,Kayamganj APMC,Dusheri,1
+Uttar Pradesh,Kanpur,Baripaal APMC,Langra,1
+Uttar Pradesh,Kanpur,Baripaal APMC,Other,1
+Uttar Pradesh,Mau(Maunathbhanjan),Kopaganj APMC,Dusheri,17
+Uttar Pradesh,Rampur,Bilaspur APMC,Dusheri,14
+Uttar Pradesh,Rampur,Bilaspur APMC,Langra,3
+Uttar Pradesh,Saharanpur,Rampurmaniharan APMC,Langra,2
+Uttar Pradesh,Shamli,Kairana APMC,Dusheri,16
+Uttar Pradesh,Shamli,Khandhla APMC,Chausa,2
+Uttar Pradesh,Shamli,Khandhla APMC,Dusheri,10
+Uttar Pradesh,Siddharth Nagar,Naugarh APMC,Dusheri,1
+Uttar Pradesh,Sitapur,Hargaon (Laharpur) APMC,Dusheri,2
+Uttarakhand,Dehradoon,Dehradoon APMC,Other,20
+Uttarakhand,Dehradoon,Rishikesh APMC,Chausa,14
+Uttarakhand,Dehradoon,Rishikesh APMC,Dusheri,16
+Uttarakhand,Dehradoon,Rishikesh APMC,Fazli,3
+Uttarakhand,Dehradoon,Rishikesh APMC,Langra,19
+Uttarakhand,Dehradoon,Rishikesh APMC,Other,14
+Uttarakhand,Dehradoon,Vikasnagar APMC,Other,13
+Uttarakhand,Garhwal (Pauri),Kotadwara APMC,Other,21
+Uttarakhand,Haridwar,Bhagwanpur(Naveen Mandi Sthal) APMC,Other,14
+Uttarakhand,Haridwar,Haridwar Union APMC,Chausa,6
+Uttarakhand,Haridwar,Haridwar Union APMC,Dusheri,10
+Uttarakhand,Haridwar,Haridwar Union APMC,Other,15
+Uttarakhand,Haridwar,Manglaur APMC,Langra,3
+Uttarakhand,Haridwar,Manglaur APMC,Other,18
+Uttarakhand,Haridwar,Roorkee APMC,Other,24
+Uttarakhand,Nanital,Haldwani APMC,Other,14
+Uttarakhand,Nanital,Ramnagar APMC,Other,9
+Uttarakhand,Udhamsinghnagar,Bazpur APMC,Other,2
+Uttarakhand,Udhamsinghnagar,Jaspur(UC) APMC,Other,10
+Uttarakhand,Udhamsinghnagar,Kashipur APMC,Other,12
+Uttarakhand,Udhamsinghnagar,Khateema APMC,Other,3
+Uttarakhand,Udhamsinghnagar,Kicchha APMC,Chausa,11
+Uttarakhand,Udhamsinghnagar,Kicchha APMC,Langra,5
+Uttarakhand,Udhamsinghnagar,Rudrapur APMC,Other,14
+Uttarakhand,Udhamsinghnagar,Sitarganj APMC,Chausa,7
+Uttarakhand,Udhamsinghnagar,Sitarganj APMC,Dusheri,10
+West Bengal,Kolkata,Mechua APMC,Other,14

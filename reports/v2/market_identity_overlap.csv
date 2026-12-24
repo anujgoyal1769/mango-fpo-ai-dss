@@ -1,0 +1,7 @@
+identity_level,historical,current,common,current_only
+state,8,22,8,14
+state + district,127,168,52,116
+state + market,236,358,0,358
+state + district + market,236,358,0,358
+variety,13,18,13,5
+state + district + market + variety,364,543,0,543
