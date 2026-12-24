@@ -1,0 +1,725 @@
+state,district,market,variety,date,target_date,days,observed_Rs_per_quintal,forecast_Rs_per_quintal,forecast_Rs_per_kg,method,model_folder
+Andhra Pradesh,Chittor,Bangarupalyam APMC,Neelam,2026-07-29,2026-07-30,1,3000.0,3000.0,30.0,Persistence,verified_20261224_202444_015940
+Andhra Pradesh,Chittor,Bangarupalyam APMC,Neelam,2026-07-29,2026-08-01,3,3000.0,3000.0,30.0,Persistence,verified_20261224_202444_015940
+Andhra Pradesh,Chittor,Bangarupalyam APMC,Neelam,2026-07-29,2026-08-03,5,3000.0,3000.0,30.0,Persistence,verified_20261224_202444_015940
+Andhra Pradesh,Chittor,Bangarupalyam APMC,Neelam,2026-07-29,2026-08-05,7,3000.0,3000.0,30.0,Persistence,verified_20261224_202444_015940
+Chhattisgarh,Durg,Durg APMC,Dusheri,2026-07-29,2026-07-30,1,6000.0,6000.0,60.0,Persistence,verified_20261224_202444_015940
+Chhattisgarh,Durg,Durg APMC,Dusheri,2026-07-29,2026-08-01,3,6000.0,6000.0,60.0,Persistence,verified_20261224_202444_015940
+Chhattisgarh,Durg,Durg APMC,Dusheri,2026-07-29,2026-08-03,5,6000.0,6000.0,60.0,Persistence,verified_20261224_202444_015940
+Chhattisgarh,Durg,Durg APMC,Dusheri,2026-07-29,2026-08-05,7,6000.0,6000.0,60.0,Persistence,verified_20261224_202444_015940
+Delhi (NCT),Delhi,APMC Azadpur,Dinga,2026-07-29,2026-07-30,1,3400.0,3400.0,34.0,Persistence,verified_20261224_202444_015940
+Delhi (NCT),Delhi,APMC Azadpur,Dinga,2026-07-29,2026-08-01,3,3400.0,3400.0,34.0,Persistence,verified_20261224_202444_015940
+Delhi (NCT),Delhi,APMC Azadpur,Dinga,2026-07-29,2026-08-03,5,3400.0,3400.0,34.0,Persistence,verified_20261224_202444_015940
+Delhi (NCT),Delhi,APMC Azadpur,Dinga,2026-07-29,2026-08-05,7,3400.0,3400.0,34.0,Persistence,verified_20261224_202444_015940
+Delhi (NCT),Delhi,APMC Azadpur,Dusheri,2026-07-29,2026-07-30,1,2393.0,2393.0,23.93,Persistence,verified_20261224_202444_015940
+Delhi (NCT),Delhi,APMC Azadpur,Dusheri,2026-07-29,2026-08-01,3,2393.0,2393.0,23.93,Persistence,verified_20261224_202444_015940
+Delhi (NCT),Delhi,APMC Azadpur,Dusheri,2026-07-29,2026-08-03,5,2393.0,2393.0,23.93,Persistence,verified_20261224_202444_015940
+Delhi (NCT),Delhi,APMC Azadpur,Dusheri,2026-07-29,2026-08-05,7,2393.0,2393.0,23.93,Persistence,verified_20261224_202444_015940
+Delhi (NCT),Delhi,APMC Azadpur,Fazli,2026-07-29,2026-07-30,1,4464.0,4464.0,44.64,Persistence,verified_20261224_202444_015940
+Delhi (NCT),Delhi,APMC Azadpur,Fazli,2026-07-29,2026-08-01,3,4464.0,4464.0,44.64,Persistence,verified_20261224_202444_015940
+Delhi (NCT),Delhi,APMC Azadpur,Fazli,2026-07-29,2026-08-03,5,4464.0,4464.0,44.64,Persistence,verified_20261224_202444_015940
+Delhi (NCT),Delhi,APMC Azadpur,Fazli,2026-07-29,2026-08-05,7,4464.0,4464.0,44.64,Persistence,verified_20261224_202444_015940
+Delhi (NCT),Delhi,APMC Azadpur,Hapus(Alphaso),2026-07-29,2026-07-30,1,13333.0,13333.0,133.33,Persistence,verified_20261224_202444_015940
+Delhi (NCT),Delhi,APMC Azadpur,Hapus(Alphaso),2026-07-29,2026-08-01,3,13333.0,13333.0,133.33,Persistence,verified_20261224_202444_015940
+Delhi (NCT),Delhi,APMC Azadpur,Hapus(Alphaso),2026-07-29,2026-08-03,5,13333.0,13333.0,133.33,Persistence,verified_20261224_202444_015940
+Delhi (NCT),Delhi,APMC Azadpur,Hapus(Alphaso),2026-07-29,2026-08-05,7,13333.0,13333.0,133.33,Persistence,verified_20261224_202444_015940
+Delhi (NCT),Delhi,APMC Azadpur,Keshar,2026-07-29,2026-07-30,1,5429.0,5429.0,54.29,Persistence,verified_20261224_202444_015940
+Delhi (NCT),Delhi,APMC Azadpur,Keshar,2026-07-29,2026-08-01,3,5429.0,5429.0,54.29,Persistence,verified_20261224_202444_015940
+Delhi (NCT),Delhi,APMC Azadpur,Keshar,2026-07-29,2026-08-03,5,5429.0,5429.0,54.29,Persistence,verified_20261224_202444_015940
+Delhi (NCT),Delhi,APMC Azadpur,Keshar,2026-07-29,2026-08-05,7,5429.0,5429.0,54.29,Persistence,verified_20261224_202444_015940
+Delhi (NCT),Delhi,APMC Azadpur,Langra,2026-07-29,2026-07-30,1,6100.0,6100.0,61.0,Persistence,verified_20261224_202444_015940
+Delhi (NCT),Delhi,APMC Azadpur,Langra,2026-07-29,2026-08-01,3,6100.0,6100.0,61.0,Persistence,verified_20261224_202444_015940
+Delhi (NCT),Delhi,APMC Azadpur,Langra,2026-07-29,2026-08-03,5,6100.0,6100.0,61.0,Persistence,verified_20261224_202444_015940
+Delhi (NCT),Delhi,APMC Azadpur,Langra,2026-07-29,2026-08-05,7,6100.0,6100.0,61.0,Persistence,verified_20261224_202444_015940
+Delhi (NCT),Delhi,APMC Azadpur,Safeda,2026-07-29,2026-07-30,1,4950.0,4950.0,49.5,Persistence,verified_20261224_202444_015940
+Delhi (NCT),Delhi,APMC Azadpur,Safeda,2026-07-29,2026-08-01,3,4950.0,4950.0,49.5,Persistence,verified_20261224_202444_015940
+Delhi (NCT),Delhi,APMC Azadpur,Safeda,2026-07-29,2026-08-03,5,4950.0,4950.0,49.5,Persistence,verified_20261224_202444_015940
+Delhi (NCT),Delhi,APMC Azadpur,Safeda,2026-07-29,2026-08-05,7,4950.0,4950.0,49.5,Persistence,verified_20261224_202444_015940
+Delhi (NCT),Delhi,APMC Azadpur,Saroli,2026-07-29,2026-07-30,1,1500.0,1500.0,15.0,Persistence,verified_20261224_202444_015940
+Delhi (NCT),Delhi,APMC Azadpur,Saroli,2026-07-29,2026-08-01,3,1500.0,1500.0,15.0,Persistence,verified_20261224_202444_015940
+Delhi (NCT),Delhi,APMC Azadpur,Saroli,2026-07-29,2026-08-03,5,1500.0,1500.0,15.0,Persistence,verified_20261224_202444_015940
+Delhi (NCT),Delhi,APMC Azadpur,Saroli,2026-07-29,2026-08-05,7,1500.0,1500.0,15.0,Persistence,verified_20261224_202444_015940
+Delhi (NCT),Delhi,APMC Azadpur,Surkha,2026-07-29,2026-07-30,1,4000.0,4000.0,40.0,Persistence,verified_20261224_202444_015940
+Delhi (NCT),Delhi,APMC Azadpur,Surkha,2026-07-29,2026-08-01,3,4000.0,4000.0,40.0,Persistence,verified_20261224_202444_015940
+Delhi (NCT),Delhi,APMC Azadpur,Surkha,2026-07-29,2026-08-03,5,4000.0,4000.0,40.0,Persistence,verified_20261224_202444_015940
+Delhi (NCT),Delhi,APMC Azadpur,Surkha,2026-07-29,2026-08-05,7,4000.0,4000.0,40.0,Persistence,verified_20261224_202444_015940
+Delhi (NCT),Delhi,APMC Azadpur,Totapuri,2026-07-29,2026-07-30,1,3357.0,3357.0,33.57,Persistence,verified_20261224_202444_015940
+Delhi (NCT),Delhi,APMC Azadpur,Totapuri,2026-07-29,2026-08-01,3,3357.0,3357.0,33.57,Persistence,verified_20261224_202444_015940
+Delhi (NCT),Delhi,APMC Azadpur,Totapuri,2026-07-29,2026-08-03,5,3357.0,3357.0,33.57,Persistence,verified_20261224_202444_015940
+Delhi (NCT),Delhi,APMC Azadpur,Totapuri,2026-07-29,2026-08-05,7,3357.0,3357.0,33.57,Persistence,verified_20261224_202444_015940
+Gujarat,Mehsana,Mehsana(Mehsana Veg) APMC,Badami,2026-07-29,2026-07-30,1,5000.0,5000.0,50.0,Persistence,verified_20261224_202444_015940
+Gujarat,Mehsana,Mehsana(Mehsana Veg) APMC,Badami,2026-07-29,2026-08-01,3,5000.0,4336.956625296724,43.369566252967246,Linear,verified_20261224_202444_015940
+Gujarat,Mehsana,Mehsana(Mehsana Veg) APMC,Badami,2026-07-29,2026-08-03,5,5000.0,5000.0,50.0,Persistence,verified_20261224_202444_015940
+Gujarat,Mehsana,Mehsana(Mehsana Veg) APMC,Badami,2026-07-29,2026-08-05,7,5000.0,4242.400863730293,42.42400863730293,Linear,verified_20261224_202444_015940
+Haryana,Ambala,Naraingarh APMC,Mango,2026-07-29,2026-07-30,1,2600.0,2600.0,26.0,Persistence,verified_20261224_202444_015940
+Haryana,Ambala,Naraingarh APMC,Mango,2026-07-29,2026-08-01,3,2600.0,2600.0,26.0,Persistence,verified_20261224_202444_015940
+Haryana,Ambala,Naraingarh APMC,Mango,2026-07-29,2026-08-03,5,2600.0,2600.0,26.0,Persistence,verified_20261224_202444_015940
+Haryana,Ambala,Naraingarh APMC,Mango,2026-07-29,2026-08-05,7,2600.0,2600.0,26.0,Persistence,verified_20261224_202444_015940
+Haryana,Faridabad,Ballabhgarh APMC,Other,2026-07-29,2026-07-30,1,4500.0,4500.0,45.0,Persistence,verified_20261224_202444_015940
+Haryana,Faridabad,Ballabhgarh APMC,Other,2026-07-29,2026-08-01,3,4500.0,4500.0,45.0,Persistence,verified_20261224_202444_015940
+Haryana,Faridabad,Ballabhgarh APMC,Other,2026-07-29,2026-08-03,5,4500.0,4500.0,45.0,Persistence,verified_20261224_202444_015940
+Haryana,Faridabad,Ballabhgarh APMC,Other,2026-07-29,2026-08-05,7,4500.0,4500.0,45.0,Persistence,verified_20261224_202444_015940
+Haryana,Faridabad,Faridabad APMC,Other,2026-07-29,2026-07-30,1,6500.0,6500.0,65.0,Persistence,verified_20261224_202444_015940
+Haryana,Faridabad,Faridabad APMC,Other,2026-07-29,2026-08-01,3,6500.0,6500.0,65.0,Persistence,verified_20261224_202444_015940
+Haryana,Faridabad,Faridabad APMC,Other,2026-07-29,2026-08-03,5,6500.0,6500.0,65.0,Persistence,verified_20261224_202444_015940
+Haryana,Faridabad,Faridabad APMC,Other,2026-07-29,2026-08-05,7,6500.0,6500.0,65.0,Persistence,verified_20261224_202444_015940
+Haryana,Fatehabad,Fatehabad APMC,Other,2026-07-29,2026-07-30,1,8000.0,8000.0,80.0,Persistence,verified_20261224_202444_015940
+Haryana,Fatehabad,Fatehabad APMC,Other,2026-07-29,2026-08-01,3,8000.0,8000.0,80.0,Persistence,verified_20261224_202444_015940
+Haryana,Fatehabad,Fatehabad APMC,Other,2026-07-29,2026-08-03,5,8000.0,8000.0,80.0,Persistence,verified_20261224_202444_015940
+Haryana,Fatehabad,Fatehabad APMC,Other,2026-07-29,2026-08-05,7,8000.0,8000.0,80.0,Persistence,verified_20261224_202444_015940
+Haryana,Gurgaon,Gurgaon APMC,Other,2026-07-29,2026-07-30,1,6000.0,6000.0,60.0,Persistence,verified_20261224_202444_015940
+Haryana,Gurgaon,Gurgaon APMC,Other,2026-07-29,2026-08-01,3,6000.0,6000.0,60.0,Persistence,verified_20261224_202444_015940
+Haryana,Gurgaon,Gurgaon APMC,Other,2026-07-29,2026-08-03,5,6000.0,6000.0,60.0,Persistence,verified_20261224_202444_015940
+Haryana,Gurgaon,Gurgaon APMC,Other,2026-07-29,2026-08-05,7,6000.0,5080.586901753527,50.80586901753527,Linear,verified_20261224_202444_015940
+Haryana,Hissar,Barwala(Hisar) APMC,Other,2026-07-29,2026-07-30,1,6000.0,6000.0,60.0,Persistence,verified_20261224_202444_015940
+Haryana,Hissar,Barwala(Hisar) APMC,Other,2026-07-29,2026-08-01,3,6000.0,6000.0,60.0,Persistence,verified_20261224_202444_015940
+Haryana,Hissar,Barwala(Hisar) APMC,Other,2026-07-29,2026-08-03,5,6000.0,6024.413295045194,60.24413295045194,Linear,verified_20261224_202444_015940
+Haryana,Hissar,Barwala(Hisar) APMC,Other,2026-07-29,2026-08-05,7,6000.0,6000.0,60.0,Persistence,verified_20261224_202444_015940
+Haryana,Hissar,Hansi APMC,Other,2026-07-29,2026-07-30,1,6000.0,6000.0,60.0,Persistence,verified_20261224_202444_015940
+Haryana,Hissar,Hansi APMC,Other,2026-07-29,2026-08-01,3,6000.0,6000.0,60.0,Persistence,verified_20261224_202444_015940
+Haryana,Hissar,Hansi APMC,Other,2026-07-29,2026-08-03,5,6000.0,6000.0,60.0,Persistence,verified_20261224_202444_015940
+Haryana,Hissar,Hansi APMC,Other,2026-07-29,2026-08-05,7,6000.0,6000.0,60.0,Persistence,verified_20261224_202444_015940
+Haryana,Hissar,Uklana APMC,Other,2026-07-29,2026-07-30,1,4500.0,4500.0,45.0,Persistence,verified_20261224_202444_015940
+Haryana,Hissar,Uklana APMC,Other,2026-07-29,2026-08-01,3,4500.0,4500.0,45.0,Persistence,verified_20261224_202444_015940
+Haryana,Hissar,Uklana APMC,Other,2026-07-29,2026-08-03,5,4500.0,4500.0,45.0,Persistence,verified_20261224_202444_015940
+Haryana,Hissar,Uklana APMC,Other,2026-07-29,2026-08-05,7,4500.0,4500.0,45.0,Persistence,verified_20261224_202444_015940
+Haryana,Jhajar,Jhajjar APMC,Other,2026-07-29,2026-07-30,1,8000.0,8000.0,80.0,Persistence,verified_20261224_202444_015940
+Haryana,Jhajar,Jhajjar APMC,Other,2026-07-29,2026-08-01,3,8000.0,6251.085074319878,62.51085074319878,Linear,verified_20261224_202444_015940
+Haryana,Jhajar,Jhajjar APMC,Other,2026-07-29,2026-08-03,5,8000.0,6342.8583474817415,63.428583474817415,Linear,verified_20261224_202444_015940
+Haryana,Jhajar,Jhajjar APMC,Other,2026-07-29,2026-08-05,7,8000.0,6188.685897909064,61.88685897909064,Linear,verified_20261224_202444_015940
+Haryana,Jind,Narwana APMC,Other,2026-07-29,2026-07-30,1,6500.0,6500.0,65.0,Persistence,verified_20261224_202444_015940
+Haryana,Jind,Narwana APMC,Other,2026-07-29,2026-08-01,3,6500.0,6500.0,65.0,Persistence,verified_20261224_202444_015940
+Haryana,Jind,Narwana APMC,Other,2026-07-29,2026-08-03,5,6500.0,5915.729983289605,59.15729983289605,Linear,verified_20261224_202444_015940
+Haryana,Jind,Narwana APMC,Other,2026-07-29,2026-08-05,7,6500.0,5844.966882318988,58.449668823189874,Linear,verified_20261224_202444_015940
+Haryana,Karnal,Tarori APMC,Chausa,2026-07-29,2026-07-30,1,3800.0,3800.0,38.0,Persistence,verified_20261224_202444_015940
+Haryana,Karnal,Tarori APMC,Chausa,2026-07-29,2026-08-01,3,3800.0,3800.0,38.0,Persistence,verified_20261224_202444_015940
+Haryana,Karnal,Tarori APMC,Chausa,2026-07-29,2026-08-03,5,3800.0,3800.0,38.0,Persistence,verified_20261224_202444_015940
+Haryana,Karnal,Tarori APMC,Chausa,2026-07-29,2026-08-05,7,3800.0,3800.0,38.0,Persistence,verified_20261224_202444_015940
+Haryana,Kurukshetra,Ladwa APMC,Dusheri,2026-07-29,2026-07-30,1,5000.0,5000.0,50.0,Persistence,verified_20261224_202444_015940
+Haryana,Kurukshetra,Ladwa APMC,Dusheri,2026-07-29,2026-08-01,3,5000.0,5000.0,50.0,Persistence,verified_20261224_202444_015940
+Haryana,Kurukshetra,Ladwa APMC,Dusheri,2026-07-29,2026-08-03,5,5000.0,5000.0,50.0,Persistence,verified_20261224_202444_015940
+Haryana,Kurukshetra,Ladwa APMC,Dusheri,2026-07-29,2026-08-05,7,5000.0,5000.0,50.0,Persistence,verified_20261224_202444_015940
+Haryana,Kurukshetra,Shahabad APMC,Other,2026-07-29,2026-07-30,1,4500.0,4500.0,45.0,Persistence,verified_20261224_202444_015940
+Haryana,Kurukshetra,Shahabad APMC,Other,2026-07-29,2026-08-01,3,4500.0,4500.0,45.0,Persistence,verified_20261224_202444_015940
+Haryana,Kurukshetra,Shahabad APMC,Other,2026-07-29,2026-08-03,5,4500.0,4500.0,45.0,Persistence,verified_20261224_202444_015940
+Haryana,Kurukshetra,Shahabad APMC,Other,2026-07-29,2026-08-05,7,4500.0,4500.0,45.0,Persistence,verified_20261224_202444_015940
+Haryana,Kurukshetra,Thanesar APMC,Other,2026-07-29,2026-07-30,1,4500.0,4500.0,45.0,Persistence,verified_20261224_202444_015940
+Haryana,Kurukshetra,Thanesar APMC,Other,2026-07-29,2026-08-01,3,4500.0,4500.0,45.0,Persistence,verified_20261224_202444_015940
+Haryana,Kurukshetra,Thanesar APMC,Other,2026-07-29,2026-08-03,5,4500.0,4321.775241728709,43.217752417287095,Linear,verified_20261224_202444_015940
+Haryana,Kurukshetra,Thanesar APMC,Other,2026-07-29,2026-08-05,7,4500.0,4299.401504742476,42.99401504742477,Linear,verified_20261224_202444_015940
+Haryana,Mewat,Punhana APMC,Other,2026-07-29,2026-07-30,1,5000.0,5000.0,50.0,Persistence,verified_20261224_202444_015940
+Haryana,Mewat,Punhana APMC,Other,2026-07-29,2026-08-01,3,5000.0,4244.6312986365,42.446312986365,Linear,verified_20261224_202444_015940
+Haryana,Mewat,Punhana APMC,Other,2026-07-29,2026-08-03,5,5000.0,4229.121144821068,42.29121144821068,Linear,verified_20261224_202444_015940
+Haryana,Mewat,Punhana APMC,Other,2026-07-29,2026-08-05,7,5000.0,4148.851643807188,41.48851643807188,Linear,verified_20261224_202444_015940
+Haryana,Panipat,Panipat APMC,Other,2026-07-29,2026-07-30,1,5000.0,5000.0,50.0,Persistence,verified_20261224_202444_015940
+Haryana,Panipat,Panipat APMC,Other,2026-07-29,2026-08-01,3,5000.0,5000.0,50.0,Persistence,verified_20261224_202444_015940
+Haryana,Panipat,Panipat APMC,Other,2026-07-29,2026-08-03,5,5000.0,5000.0,50.0,Persistence,verified_20261224_202444_015940
+Haryana,Panipat,Panipat APMC,Other,2026-07-29,2026-08-05,7,5000.0,5000.0,50.0,Persistence,verified_20261224_202444_015940
+Haryana,Rewari,Kosli APMC,Other,2026-07-29,2026-07-30,1,4000.0,4000.0,40.0,Persistence,verified_20261224_202444_015940
+Haryana,Rewari,Kosli APMC,Other,2026-07-29,2026-08-01,3,4000.0,4000.0,40.0,Persistence,verified_20261224_202444_015940
+Haryana,Rewari,Kosli APMC,Other,2026-07-29,2026-08-03,5,4000.0,4000.0,40.0,Persistence,verified_20261224_202444_015940
+Haryana,Rewari,Kosli APMC,Other,2026-07-29,2026-08-05,7,4000.0,4000.0,40.0,Persistence,verified_20261224_202444_015940
+Haryana,Rohtak,Meham APMC,Other,2026-07-29,2026-07-30,1,4000.0,4000.0,40.0,Persistence,verified_20261224_202444_015940
+Haryana,Rohtak,Meham APMC,Other,2026-07-29,2026-08-01,3,4000.0,4000.0,40.0,Persistence,verified_20261224_202444_015940
+Haryana,Rohtak,Meham APMC,Other,2026-07-29,2026-08-03,5,4000.0,4000.0,40.0,Persistence,verified_20261224_202444_015940
+Haryana,Rohtak,Meham APMC,Other,2026-07-29,2026-08-05,7,4000.0,4000.0,40.0,Persistence,verified_20261224_202444_015940
+Haryana,Rohtak,Rohtak APMC,Other,2026-07-29,2026-07-30,1,5000.0,5000.0,50.0,Persistence,verified_20261224_202444_015940
+Haryana,Rohtak,Rohtak APMC,Other,2026-07-29,2026-08-01,3,5000.0,5000.0,50.0,Persistence,verified_20261224_202444_015940
+Haryana,Rohtak,Rohtak APMC,Other,2026-07-29,2026-08-03,5,5000.0,5000.0,50.0,Persistence,verified_20261224_202444_015940
+Haryana,Rohtak,Rohtak APMC,Other,2026-07-29,2026-08-05,7,5000.0,5000.0,50.0,Persistence,verified_20261224_202444_015940
+Haryana,Rohtak,Sampla APMC,Other,2026-07-29,2026-07-30,1,5000.0,5000.0,50.0,Persistence,verified_20261224_202444_015940
+Haryana,Rohtak,Sampla APMC,Other,2026-07-29,2026-08-01,3,5000.0,5000.0,50.0,Persistence,verified_20261224_202444_015940
+Haryana,Rohtak,Sampla APMC,Other,2026-07-29,2026-08-03,5,5000.0,5307.968864152481,53.07968864152481,Linear,verified_20261224_202444_015940
+Haryana,Rohtak,Sampla APMC,Other,2026-07-29,2026-08-05,7,5000.0,5000.0,50.0,Persistence,verified_20261224_202444_015940
+Haryana,Sirsa,Sirsa APMC,Other,2026-07-29,2026-07-30,1,5500.0,5500.0,55.0,Persistence,verified_20261224_202444_015940
+Haryana,Sirsa,Sirsa APMC,Other,2026-07-29,2026-08-01,3,5500.0,5500.0,55.0,Persistence,verified_20261224_202444_015940
+Haryana,Sirsa,Sirsa APMC,Other,2026-07-29,2026-08-03,5,5500.0,5500.0,55.0,Persistence,verified_20261224_202444_015940
+Haryana,Sirsa,Sirsa APMC,Other,2026-07-29,2026-08-05,7,5500.0,5500.0,55.0,Persistence,verified_20261224_202444_015940
+Haryana,Sonipat,Ganaur APMC,Other,2026-07-29,2026-07-30,1,7000.0,7000.0,70.0,Persistence,verified_20261224_202444_015940
+Haryana,Sonipat,Ganaur APMC,Other,2026-07-29,2026-08-01,3,7000.0,7000.0,70.0,Persistence,verified_20261224_202444_015940
+Haryana,Sonipat,Ganaur APMC,Other,2026-07-29,2026-08-03,5,7000.0,7000.0,70.0,Persistence,verified_20261224_202444_015940
+Haryana,Sonipat,Ganaur APMC,Other,2026-07-29,2026-08-05,7,7000.0,7000.0,70.0,Persistence,verified_20261224_202444_015940
+Haryana,Sonipat,Gohana APMC,Other,2026-07-29,2026-07-30,1,5000.0,5000.0,50.0,Persistence,verified_20261224_202444_015940
+Haryana,Sonipat,Gohana APMC,Other,2026-07-29,2026-08-01,3,5000.0,5000.0,50.0,Persistence,verified_20261224_202444_015940
+Haryana,Sonipat,Gohana APMC,Other,2026-07-29,2026-08-03,5,5000.0,5000.0,50.0,Persistence,verified_20261224_202444_015940
+Haryana,Sonipat,Gohana APMC,Other,2026-07-29,2026-08-05,7,5000.0,5000.0,50.0,Persistence,verified_20261224_202444_015940
+Haryana,Sonipat,Sonepat APMC,Other,2026-07-29,2026-07-30,1,7000.0,7000.0,70.0,Persistence,verified_20261224_202444_015940
+Haryana,Sonipat,Sonepat APMC,Other,2026-07-29,2026-08-01,3,7000.0,5924.669703363704,59.24669703363704,Linear,verified_20261224_202444_015940
+Haryana,Sonipat,Sonepat APMC,Other,2026-07-29,2026-08-03,5,7000.0,5890.12722715796,58.9012722715796,Linear,verified_20261224_202444_015940
+Haryana,Sonipat,Sonepat APMC,Other,2026-07-29,2026-08-05,7,7000.0,5835.369114064032,58.35369114064032,Linear,verified_20261224_202444_015940
+Haryana,Sonipat,Sonepat(Kharkhoda) APMC,Other,2026-07-29,2026-07-30,1,4200.0,4200.0,42.0,Persistence,verified_20261224_202444_015940
+Haryana,Sonipat,Sonepat(Kharkhoda) APMC,Other,2026-07-29,2026-08-01,3,4200.0,4200.0,42.0,Persistence,verified_20261224_202444_015940
+Haryana,Sonipat,Sonepat(Kharkhoda) APMC,Other,2026-07-29,2026-08-03,5,4200.0,4200.0,42.0,Persistence,verified_20261224_202444_015940
+Haryana,Sonipat,Sonepat(Kharkhoda) APMC,Other,2026-07-29,2026-08-05,7,4200.0,4200.0,42.0,Persistence,verified_20261224_202444_015940
+Haryana,Yamuna Nagar,Jagadhri APMC,Other,2026-07-29,2026-07-30,1,6000.0,6000.0,60.0,Persistence,verified_20261224_202444_015940
+Haryana,Yamuna Nagar,Jagadhri APMC,Other,2026-07-29,2026-08-01,3,6000.0,6000.0,60.0,Persistence,verified_20261224_202444_015940
+Haryana,Yamuna Nagar,Jagadhri APMC,Other,2026-07-29,2026-08-03,5,6000.0,6000.0,60.0,Persistence,verified_20261224_202444_015940
+Haryana,Yamuna Nagar,Jagadhri APMC,Other,2026-07-29,2026-08-05,7,6000.0,6000.0,60.0,Persistence,verified_20261224_202444_015940
+Haryana,Yamuna Nagar,Radaur APMC,Other,2026-07-29,2026-07-30,1,2400.0,2400.0,24.0,Persistence,verified_20261224_202444_015940
+Haryana,Yamuna Nagar,Radaur APMC,Other,2026-07-29,2026-08-01,3,2400.0,2400.0,24.0,Persistence,verified_20261224_202444_015940
+Haryana,Yamuna Nagar,Radaur APMC,Other,2026-07-29,2026-08-03,5,2400.0,2400.0,24.0,Persistence,verified_20261224_202444_015940
+Haryana,Yamuna Nagar,Radaur APMC,Other,2026-07-29,2026-08-05,7,2400.0,2400.0,24.0,Persistence,verified_20261224_202444_015940
+Himachal Pradesh,Bilaspur,PMY Bilaspur,Other,2026-07-29,2026-07-30,1,8900.0,8900.0,89.0,Persistence,verified_20261224_202444_015940
+Himachal Pradesh,Bilaspur,PMY Bilaspur,Other,2026-07-29,2026-08-01,3,8900.0,8900.0,89.0,Persistence,verified_20261224_202444_015940
+Himachal Pradesh,Bilaspur,PMY Bilaspur,Other,2026-07-29,2026-08-03,5,8900.0,8900.0,89.0,Persistence,verified_20261224_202444_015940
+Himachal Pradesh,Bilaspur,PMY Bilaspur,Other,2026-07-29,2026-08-05,7,8900.0,8900.0,89.0,Persistence,verified_20261224_202444_015940
+Himachal Pradesh,Chamba,PMY Chamba,Dusheri,2026-07-29,2026-07-30,1,5750.0,5750.0,57.5,Persistence,verified_20261224_202444_015940
+Himachal Pradesh,Chamba,PMY Chamba,Dusheri,2026-07-29,2026-08-01,3,5750.0,5750.0,57.5,Persistence,verified_20261224_202444_015940
+Himachal Pradesh,Chamba,PMY Chamba,Dusheri,2026-07-29,2026-08-03,5,5750.0,5750.0,57.5,Persistence,verified_20261224_202444_015940
+Himachal Pradesh,Chamba,PMY Chamba,Dusheri,2026-07-29,2026-08-05,7,5750.0,5750.0,57.5,Persistence,verified_20261224_202444_015940
+Himachal Pradesh,Hamirpur,PMY Hamirpur,Other,2026-07-29,2026-07-30,1,8500.0,8500.0,85.0,Persistence,verified_20261224_202444_015940
+Himachal Pradesh,Hamirpur,PMY Hamirpur,Other,2026-07-29,2026-08-01,3,8500.0,8500.0,85.0,Persistence,verified_20261224_202444_015940
+Himachal Pradesh,Hamirpur,PMY Hamirpur,Other,2026-07-29,2026-08-03,5,8500.0,8500.0,85.0,Persistence,verified_20261224_202444_015940
+Himachal Pradesh,Hamirpur,PMY Hamirpur,Other,2026-07-29,2026-08-05,7,8500.0,8500.0,85.0,Persistence,verified_20261224_202444_015940
+Himachal Pradesh,Hamirpur,SMY Nadaun,Other,2026-07-29,2026-07-30,1,8500.0,8500.0,85.0,Persistence,verified_20261224_202444_015940
+Himachal Pradesh,Hamirpur,SMY Nadaun,Other,2026-07-29,2026-08-01,3,8500.0,8500.0,85.0,Persistence,verified_20261224_202444_015940
+Himachal Pradesh,Hamirpur,SMY Nadaun,Other,2026-07-29,2026-08-03,5,8500.0,8937.450065412966,89.37450065412966,Linear,verified_20261224_202444_015940
+Himachal Pradesh,Hamirpur,SMY Nadaun,Other,2026-07-29,2026-08-05,7,8500.0,8500.0,85.0,Persistence,verified_20261224_202444_015940
+Himachal Pradesh,Kangra,PMY Kangra,Other,2026-07-29,2026-07-30,1,5500.0,5500.0,55.0,Persistence,verified_20261224_202444_015940
+Himachal Pradesh,Kangra,PMY Kangra,Other,2026-07-29,2026-08-01,3,5500.0,5500.0,55.0,Persistence,verified_20261224_202444_015940
+Himachal Pradesh,Kangra,PMY Kangra,Other,2026-07-29,2026-08-03,5,5500.0,5500.0,55.0,Persistence,verified_20261224_202444_015940
+Himachal Pradesh,Kangra,PMY Kangra,Other,2026-07-29,2026-08-05,7,5500.0,5500.0,55.0,Persistence,verified_20261224_202444_015940
+Himachal Pradesh,Kangra,SMY Jaisinghpur,Other,2026-07-29,2026-07-30,1,8500.0,8500.0,85.0,Persistence,verified_20261224_202444_015940
+Himachal Pradesh,Kangra,SMY Jaisinghpur,Other,2026-07-29,2026-08-01,3,8500.0,8500.0,85.0,Persistence,verified_20261224_202444_015940
+Himachal Pradesh,Kangra,SMY Jaisinghpur,Other,2026-07-29,2026-08-03,5,8500.0,8500.0,85.0,Persistence,verified_20261224_202444_015940
+Himachal Pradesh,Kangra,SMY Jaisinghpur,Other,2026-07-29,2026-08-05,7,8500.0,8500.0,85.0,Persistence,verified_20261224_202444_015940
+Himachal Pradesh,Kangra,SMY Nagrota Bagwan,Other,2026-07-29,2026-07-30,1,5000.0,5000.0,50.0,Persistence,verified_20261224_202444_015940
+Himachal Pradesh,Kangra,SMY Nagrota Bagwan,Other,2026-07-29,2026-08-01,3,5000.0,5000.0,50.0,Persistence,verified_20261224_202444_015940
+Himachal Pradesh,Kangra,SMY Nagrota Bagwan,Other,2026-07-29,2026-08-03,5,5000.0,5000.0,50.0,Persistence,verified_20261224_202444_015940
+Himachal Pradesh,Kangra,SMY Nagrota Bagwan,Other,2026-07-29,2026-08-05,7,5000.0,5000.0,50.0,Persistence,verified_20261224_202444_015940
+Himachal Pradesh,Kangra,SMY Palampur,Other,2026-07-29,2026-07-30,1,8000.0,8000.0,80.0,Persistence,verified_20261224_202444_015940
+Himachal Pradesh,Kangra,SMY Palampur,Other,2026-07-29,2026-08-01,3,8000.0,8000.0,80.0,Persistence,verified_20261224_202444_015940
+Himachal Pradesh,Kangra,SMY Palampur,Other,2026-07-29,2026-08-03,5,8000.0,8000.0,80.0,Persistence,verified_20261224_202444_015940
+Himachal Pradesh,Kangra,SMY Palampur,Other,2026-07-29,2026-08-05,7,8000.0,8000.0,80.0,Persistence,verified_20261224_202444_015940
+Himachal Pradesh,Kullu,PMY Kullu,Other,2026-07-29,2026-07-30,1,7500.0,7500.0,75.0,Persistence,verified_20261224_202444_015940
+Himachal Pradesh,Kullu,PMY Kullu,Other,2026-07-29,2026-08-01,3,7500.0,7500.0,75.0,Persistence,verified_20261224_202444_015940
+Himachal Pradesh,Kullu,PMY Kullu,Other,2026-07-29,2026-08-03,5,7500.0,7500.0,75.0,Persistence,verified_20261224_202444_015940
+Himachal Pradesh,Kullu,PMY Kullu,Other,2026-07-29,2026-08-05,7,7500.0,7500.0,75.0,Persistence,verified_20261224_202444_015940
+Himachal Pradesh,Kullu,SMY Bhuntar,Other,2026-07-29,2026-07-30,1,8000.0,8000.0,80.0,Persistence,verified_20261224_202444_015940
+Himachal Pradesh,Kullu,SMY Bhuntar,Other,2026-07-29,2026-08-01,3,8000.0,8000.0,80.0,Persistence,verified_20261224_202444_015940
+Himachal Pradesh,Kullu,SMY Bhuntar,Other,2026-07-29,2026-08-03,5,8000.0,8000.0,80.0,Persistence,verified_20261224_202444_015940
+Himachal Pradesh,Kullu,SMY Bhuntar,Other,2026-07-29,2026-08-05,7,8000.0,8000.0,80.0,Persistence,verified_20261224_202444_015940
+Himachal Pradesh,Mandi,PMY Kangni Mandi,Other,2026-07-29,2026-07-30,1,8000.0,8000.0,80.0,Persistence,verified_20261224_202444_015940
+Himachal Pradesh,Mandi,PMY Kangni Mandi,Other,2026-07-29,2026-08-01,3,8000.0,8000.0,80.0,Persistence,verified_20261224_202444_015940
+Himachal Pradesh,Mandi,PMY Kangni Mandi,Other,2026-07-29,2026-08-03,5,8000.0,8000.0,80.0,Persistence,verified_20261224_202444_015940
+Himachal Pradesh,Mandi,PMY Kangni Mandi,Other,2026-07-29,2026-08-05,7,8000.0,8000.0,80.0,Persistence,verified_20261224_202444_015940
+Himachal Pradesh,Mandi,SMY Dhanotu,Other,2026-07-29,2026-07-30,1,6750.0,6750.0,67.5,Persistence,verified_20261224_202444_015940
+Himachal Pradesh,Mandi,SMY Dhanotu,Other,2026-07-29,2026-08-01,3,6750.0,6750.0,67.5,Persistence,verified_20261224_202444_015940
+Himachal Pradesh,Mandi,SMY Dhanotu,Other,2026-07-29,2026-08-03,5,6750.0,6750.0,67.5,Persistence,verified_20261224_202444_015940
+Himachal Pradesh,Mandi,SMY Dhanotu,Other,2026-07-29,2026-08-05,7,6750.0,6750.0,67.5,Persistence,verified_20261224_202444_015940
+Himachal Pradesh,Shimla,SMY Rohroo,Other,2026-07-29,2026-07-30,1,7500.0,7500.0,75.0,Persistence,verified_20261224_202444_015940
+Himachal Pradesh,Shimla,SMY Rohroo,Other,2026-07-29,2026-08-01,3,7500.0,7500.0,75.0,Persistence,verified_20261224_202444_015940
+Himachal Pradesh,Shimla,SMY Rohroo,Other,2026-07-29,2026-08-03,5,7500.0,7500.0,75.0,Persistence,verified_20261224_202444_015940
+Himachal Pradesh,Shimla,SMY Rohroo,Other,2026-07-29,2026-08-05,7,7500.0,7500.0,75.0,Persistence,verified_20261224_202444_015940
+Himachal Pradesh,Solan,PMY Kather Solan,Other,2026-07-29,2026-07-30,1,8000.0,8000.0,80.0,Persistence,verified_20261224_202444_015940
+Himachal Pradesh,Solan,PMY Kather Solan,Other,2026-07-29,2026-08-01,3,8000.0,8000.0,80.0,Persistence,verified_20261224_202444_015940
+Himachal Pradesh,Solan,PMY Kather Solan,Other,2026-07-29,2026-08-03,5,8000.0,6977.229249443068,69.77229249443067,Linear,verified_20261224_202444_015940
+Himachal Pradesh,Solan,PMY Kather Solan,Other,2026-07-29,2026-08-05,7,8000.0,6756.158953872989,67.56158953872989,Linear,verified_20261224_202444_015940
+Himachal Pradesh,Una,PMY Una,Dusheri,2026-07-29,2026-07-30,1,6250.0,6250.0,62.5,Persistence,verified_20261224_202444_015940
+Himachal Pradesh,Una,PMY Una,Dusheri,2026-07-29,2026-08-01,3,6250.0,6250.0,62.5,Persistence,verified_20261224_202444_015940
+Himachal Pradesh,Una,PMY Una,Dusheri,2026-07-29,2026-08-03,5,6250.0,6250.0,62.5,Persistence,verified_20261224_202444_015940
+Himachal Pradesh,Una,PMY Una,Dusheri,2026-07-29,2026-08-05,7,6250.0,6250.0,62.5,Persistence,verified_20261224_202444_015940
+Himachal Pradesh,Una,PMY Una,Other,2026-07-29,2026-07-30,1,6500.0,6500.0,65.0,Persistence,verified_20261224_202444_015940
+Himachal Pradesh,Una,PMY Una,Other,2026-07-29,2026-08-01,3,6500.0,6500.0,65.0,Persistence,verified_20261224_202444_015940
+Himachal Pradesh,Una,PMY Una,Other,2026-07-29,2026-08-03,5,6500.0,6500.0,65.0,Persistence,verified_20261224_202444_015940
+Himachal Pradesh,Una,PMY Una,Other,2026-07-29,2026-08-05,7,6500.0,6500.0,65.0,Persistence,verified_20261224_202444_015940
+Himachal Pradesh,Una,SMY Takarla,Other,2026-07-29,2026-07-30,1,6000.0,6000.0,60.0,Persistence,verified_20261224_202444_015940
+Himachal Pradesh,Una,SMY Takarla,Other,2026-07-29,2026-08-01,3,6000.0,6000.0,60.0,Persistence,verified_20261224_202444_015940
+Himachal Pradesh,Una,SMY Takarla,Other,2026-07-29,2026-08-03,5,6000.0,5435.209998758034,54.35209998758034,Linear,verified_20261224_202444_015940
+Himachal Pradesh,Una,SMY Takarla,Other,2026-07-29,2026-08-05,7,6000.0,6000.0,60.0,Persistence,verified_20261224_202444_015940
+Karnataka,Davangere,Davangere APMC,Mango,2026-07-29,2026-07-30,1,3500.0,3500.0,35.0,Persistence,verified_20261224_202444_015940
+Karnataka,Davangere,Davangere APMC,Mango,2026-07-29,2026-08-01,3,3500.0,3500.0,35.0,Persistence,verified_20261224_202444_015940
+Karnataka,Davangere,Davangere APMC,Mango,2026-07-29,2026-08-03,5,3500.0,3500.0,35.0,Persistence,verified_20261224_202444_015940
+Karnataka,Davangere,Davangere APMC,Mango,2026-07-29,2026-08-05,7,3500.0,3500.0,35.0,Persistence,verified_20261224_202444_015940
+Madhya Pradesh,Harda,Harda(F&V) APMC,Neelam,2026-07-29,2026-07-30,1,4000.0,4000.0,40.0,Persistence,verified_20261224_202444_015940
+Madhya Pradesh,Harda,Harda(F&V) APMC,Neelam,2026-07-29,2026-08-01,3,4000.0,4000.0,40.0,Persistence,verified_20261224_202444_015940
+Madhya Pradesh,Harda,Harda(F&V) APMC,Neelam,2026-07-29,2026-08-03,5,4000.0,4000.0,40.0,Persistence,verified_20261224_202444_015940
+Madhya Pradesh,Harda,Harda(F&V) APMC,Neelam,2026-07-29,2026-08-05,7,4000.0,4000.0,40.0,Persistence,verified_20261224_202444_015940
+Madhya Pradesh,Indore,Indore(F&V) APMC,Other,2026-07-29,2026-07-30,1,4000.0,4000.0,40.0,Persistence,verified_20261224_202444_015940
+Madhya Pradesh,Indore,Indore(F&V) APMC,Other,2026-07-29,2026-08-01,3,4000.0,4000.0,40.0,Persistence,verified_20261224_202444_015940
+Madhya Pradesh,Indore,Indore(F&V) APMC,Other,2026-07-29,2026-08-03,5,4000.0,4000.0,40.0,Persistence,verified_20261224_202444_015940
+Madhya Pradesh,Indore,Indore(F&V) APMC,Other,2026-07-29,2026-08-05,7,4000.0,4000.0,40.0,Persistence,verified_20261224_202444_015940
+Maharashtra,Ahilyanagar,Shrirampur APMC,Other,2026-07-29,2026-07-30,1,4000.0,4000.0,40.0,Persistence,verified_20261224_202444_015940
+Maharashtra,Ahilyanagar,Shrirampur APMC,Other,2026-07-29,2026-08-01,3,4000.0,4000.0,40.0,Persistence,verified_20261224_202444_015940
+Maharashtra,Ahilyanagar,Shrirampur APMC,Other,2026-07-29,2026-08-03,5,4000.0,4000.0,40.0,Persistence,verified_20261224_202444_015940
+Maharashtra,Ahilyanagar,Shrirampur APMC,Other,2026-07-29,2026-08-05,7,4000.0,4000.0,40.0,Persistence,verified_20261224_202444_015940
+Maharashtra,Mumbai,Mumbai- Fruit Market APMC,Other,2026-07-29,2026-07-30,1,8500.0,8500.0,85.0,Persistence,verified_20261224_202444_015940
+Maharashtra,Mumbai,Mumbai- Fruit Market APMC,Other,2026-07-29,2026-08-01,3,8500.0,8500.0,85.0,Persistence,verified_20261224_202444_015940
+Maharashtra,Mumbai,Mumbai- Fruit Market APMC,Other,2026-07-29,2026-08-03,5,8500.0,8500.0,85.0,Persistence,verified_20261224_202444_015940
+Maharashtra,Mumbai,Mumbai- Fruit Market APMC,Other,2026-07-29,2026-08-05,7,8500.0,8500.0,85.0,Persistence,verified_20261224_202444_015940
+Maharashtra,Nagpur,Nagpur APMC,Other,2026-07-29,2026-07-30,1,3250.0,3250.0,32.5,Persistence,verified_20261224_202444_015940
+Maharashtra,Nagpur,Nagpur APMC,Other,2026-07-29,2026-08-01,3,3250.0,3250.0,32.5,Persistence,verified_20261224_202444_015940
+Maharashtra,Nagpur,Nagpur APMC,Other,2026-07-29,2026-08-03,5,3250.0,3250.0,32.5,Persistence,verified_20261224_202444_015940
+Maharashtra,Nagpur,Nagpur APMC,Other,2026-07-29,2026-08-05,7,3250.0,3250.0,32.5,Persistence,verified_20261224_202444_015940
+Maharashtra,Sangli,"Sangli(Phale, Bhajipala Market) APMC",Totapuri,2026-07-29,2026-07-30,1,2500.0,2500.0,25.0,Persistence,verified_20261224_202444_015940
+Maharashtra,Sangli,"Sangli(Phale, Bhajipala Market) APMC",Totapuri,2026-07-29,2026-08-01,3,2500.0,2500.0,25.0,Persistence,verified_20261224_202444_015940
+Maharashtra,Sangli,"Sangli(Phale, Bhajipala Market) APMC",Totapuri,2026-07-29,2026-08-03,5,2500.0,2500.0,25.0,Persistence,verified_20261224_202444_015940
+Maharashtra,Sangli,"Sangli(Phale, Bhajipala Market) APMC",Totapuri,2026-07-29,2026-08-05,7,2500.0,2500.0,25.0,Persistence,verified_20261224_202444_015940
+Odisha,Gajapati,Kasinagar APMC,Badami,2026-07-29,2026-07-30,1,1900.0,1900.0,19.0,Persistence,verified_20261224_202444_015940
+Odisha,Gajapati,Kasinagar APMC,Badami,2026-07-29,2026-08-01,3,1900.0,1900.0,19.0,Persistence,verified_20261224_202444_015940
+Odisha,Gajapati,Kasinagar APMC,Badami,2026-07-29,2026-08-03,5,1900.0,1900.0,19.0,Persistence,verified_20261224_202444_015940
+Odisha,Gajapati,Kasinagar APMC,Badami,2026-07-29,2026-08-05,7,1900.0,1900.0,19.0,Persistence,verified_20261224_202444_015940
+Odisha,Mayurbhanja,Narasinghpur APMC,Amrapali,2026-07-29,2026-07-30,1,4000.0,4000.0,40.0,Persistence,verified_20261224_202444_015940
+Odisha,Mayurbhanja,Narasinghpur APMC,Amrapali,2026-07-29,2026-08-01,3,4000.0,4000.0,40.0,Persistence,verified_20261224_202444_015940
+Odisha,Mayurbhanja,Narasinghpur APMC,Amrapali,2026-07-29,2026-08-03,5,4000.0,4000.0,40.0,Persistence,verified_20261224_202444_015940
+Odisha,Mayurbhanja,Narasinghpur APMC,Amrapali,2026-07-29,2026-08-05,7,4000.0,4000.0,40.0,Persistence,verified_20261224_202444_015940
+Odisha,Mayurbhanja,Narasinghpur APMC,Langra,2026-07-29,2026-07-30,1,4000.0,4000.0,40.0,Persistence,verified_20261224_202444_015940
+Odisha,Mayurbhanja,Narasinghpur APMC,Langra,2026-07-29,2026-08-01,3,4000.0,4000.0,40.0,Persistence,verified_20261224_202444_015940
+Odisha,Mayurbhanja,Narasinghpur APMC,Langra,2026-07-29,2026-08-03,5,4000.0,4000.0,40.0,Persistence,verified_20261224_202444_015940
+Odisha,Mayurbhanja,Narasinghpur APMC,Langra,2026-07-29,2026-08-05,7,4000.0,4000.0,40.0,Persistence,verified_20261224_202444_015940
+Punjab,Bhatinda,Bathinda APMC,Other,2026-07-29,2026-07-30,1,5000.0,5000.0,50.0,Persistence,verified_20261224_202444_015940
+Punjab,Bhatinda,Bathinda APMC,Other,2026-07-29,2026-08-01,3,5000.0,5000.0,50.0,Persistence,verified_20261224_202444_015940
+Punjab,Bhatinda,Bathinda APMC,Other,2026-07-29,2026-08-03,5,5000.0,5000.0,50.0,Persistence,verified_20261224_202444_015940
+Punjab,Bhatinda,Bathinda APMC,Other,2026-07-29,2026-08-05,7,5000.0,5000.0,50.0,Persistence,verified_20261224_202444_015940
+Punjab,Bhatinda,Bhagta Bhai Ka APMC,Other,2026-07-29,2026-07-30,1,3700.0,3700.0,37.0,Persistence,verified_20261224_202444_015940
+Punjab,Bhatinda,Bhagta Bhai Ka APMC,Other,2026-07-29,2026-08-01,3,3700.0,3700.0,37.0,Persistence,verified_20261224_202444_015940
+Punjab,Bhatinda,Bhagta Bhai Ka APMC,Other,2026-07-29,2026-08-03,5,3700.0,3805.2042460861876,38.05204246086188,Linear,verified_20261224_202444_015940
+Punjab,Bhatinda,Bhagta Bhai Ka APMC,Other,2026-07-29,2026-08-05,7,3700.0,3856.2794658623475,38.562794658623474,Linear,verified_20261224_202444_015940
+Punjab,Fazilka,Fazilka APMC,Other,2026-07-29,2026-07-30,1,7000.0,7000.0,70.0,Persistence,verified_20261224_202444_015940
+Punjab,Fazilka,Fazilka APMC,Other,2026-07-29,2026-08-01,3,7000.0,7000.0,70.0,Persistence,verified_20261224_202444_015940
+Punjab,Fazilka,Fazilka APMC,Other,2026-07-29,2026-08-03,5,7000.0,7000.0,70.0,Persistence,verified_20261224_202444_015940
+Punjab,Fazilka,Fazilka APMC,Other,2026-07-29,2026-08-05,7,7000.0,7000.0,70.0,Persistence,verified_20261224_202444_015940
+Punjab,Fazilka,Jalalabad APMC,Other,2026-07-29,2026-07-30,1,5200.0,5200.0,52.0,Persistence,verified_20261224_202444_015940
+Punjab,Fazilka,Jalalabad APMC,Other,2026-07-29,2026-08-01,3,5200.0,5200.0,52.0,Persistence,verified_20261224_202444_015940
+Punjab,Fazilka,Jalalabad APMC,Other,2026-07-29,2026-08-03,5,5200.0,5200.0,52.0,Persistence,verified_20261224_202444_015940
+Punjab,Fazilka,Jalalabad APMC,Other,2026-07-29,2026-08-05,7,5200.0,5200.0,52.0,Persistence,verified_20261224_202444_015940
+Punjab,Ferozpur,Zira APMC,Chausa,2026-07-29,2026-07-30,1,4900.0,4900.0,49.0,Persistence,verified_20261224_202444_015940
+Punjab,Ferozpur,Zira APMC,Chausa,2026-07-29,2026-08-01,3,4900.0,4900.0,49.0,Persistence,verified_20261224_202444_015940
+Punjab,Ferozpur,Zira APMC,Chausa,2026-07-29,2026-08-03,5,4900.0,4900.0,49.0,Persistence,verified_20261224_202444_015940
+Punjab,Ferozpur,Zira APMC,Chausa,2026-07-29,2026-08-05,7,4900.0,4900.0,49.0,Persistence,verified_20261224_202444_015940
+Punjab,Gurdaspur,Gurdaspur APMC,Other,2026-07-29,2026-07-30,1,4600.0,4600.0,46.0,Persistence,verified_20261224_202444_015940
+Punjab,Gurdaspur,Gurdaspur APMC,Other,2026-07-29,2026-08-01,3,4600.0,4600.0,46.0,Persistence,verified_20261224_202444_015940
+Punjab,Gurdaspur,Gurdaspur APMC,Other,2026-07-29,2026-08-03,5,4600.0,4600.0,46.0,Persistence,verified_20261224_202444_015940
+Punjab,Gurdaspur,Gurdaspur APMC,Other,2026-07-29,2026-08-05,7,4600.0,4600.0,46.0,Persistence,verified_20261224_202444_015940
+Punjab,Hoshiarpur,Garh Shankar APMC,Other,2026-07-29,2026-07-30,1,4500.0,4500.0,45.0,Persistence,verified_20261224_202444_015940
+Punjab,Hoshiarpur,Garh Shankar APMC,Other,2026-07-29,2026-08-01,3,4500.0,4500.0,45.0,Persistence,verified_20261224_202444_015940
+Punjab,Hoshiarpur,Garh Shankar APMC,Other,2026-07-29,2026-08-03,5,4500.0,4500.0,45.0,Persistence,verified_20261224_202444_015940
+Punjab,Hoshiarpur,Garh Shankar APMC,Other,2026-07-29,2026-08-05,7,4500.0,4500.0,45.0,Persistence,verified_20261224_202444_015940
+Punjab,Hoshiarpur,Garh Shankar(Mahalpur) APMC,Dusheri,2026-07-29,2026-07-30,1,5000.0,5000.0,50.0,Persistence,verified_20261224_202444_015940
+Punjab,Hoshiarpur,Garh Shankar(Mahalpur) APMC,Dusheri,2026-07-29,2026-08-01,3,5000.0,5000.0,50.0,Persistence,verified_20261224_202444_015940
+Punjab,Hoshiarpur,Garh Shankar(Mahalpur) APMC,Dusheri,2026-07-29,2026-08-03,5,5000.0,5000.0,50.0,Persistence,verified_20261224_202444_015940
+Punjab,Hoshiarpur,Garh Shankar(Mahalpur) APMC,Dusheri,2026-07-29,2026-08-05,7,5000.0,5000.0,50.0,Persistence,verified_20261224_202444_015940
+Punjab,Hoshiarpur,Tanda Urmur APMC,Totapuri,2026-07-29,2026-07-30,1,4500.0,4500.0,45.0,Persistence,verified_20261224_202444_015940
+Punjab,Hoshiarpur,Tanda Urmur APMC,Totapuri,2026-07-29,2026-08-01,3,4500.0,4500.0,45.0,Persistence,verified_20261224_202444_015940
+Punjab,Hoshiarpur,Tanda Urmur APMC,Totapuri,2026-07-29,2026-08-03,5,4500.0,4500.0,45.0,Persistence,verified_20261224_202444_015940
+Punjab,Hoshiarpur,Tanda Urmur APMC,Totapuri,2026-07-29,2026-08-05,7,4500.0,4500.0,45.0,Persistence,verified_20261224_202444_015940
+Punjab,Jalandhar,Jalandhar City(Jalandhar) APMC,Other,2026-07-29,2026-07-30,1,4000.0,4000.0,40.0,Persistence,verified_20261224_202444_015940
+Punjab,Jalandhar,Jalandhar City(Jalandhar) APMC,Other,2026-07-29,2026-08-01,3,4000.0,4000.0,40.0,Persistence,verified_20261224_202444_015940
+Punjab,Jalandhar,Jalandhar City(Jalandhar) APMC,Other,2026-07-29,2026-08-03,5,4000.0,4000.0,40.0,Persistence,verified_20261224_202444_015940
+Punjab,Jalandhar,Jalandhar City(Jalandhar) APMC,Other,2026-07-29,2026-08-05,7,4000.0,4000.0,40.0,Persistence,verified_20261224_202444_015940
+Punjab,Ludhiana,Ludhiana APMC,Other,2026-07-29,2026-07-30,1,3000.0,3000.0,30.0,Persistence,verified_20261224_202444_015940
+Punjab,Ludhiana,Ludhiana APMC,Other,2026-07-29,2026-08-01,3,3000.0,3000.0,30.0,Persistence,verified_20261224_202444_015940
+Punjab,Ludhiana,Ludhiana APMC,Other,2026-07-29,2026-08-03,5,3000.0,3000.0,30.0,Persistence,verified_20261224_202444_015940
+Punjab,Ludhiana,Ludhiana APMC,Other,2026-07-29,2026-08-05,7,3000.0,3000.0,30.0,Persistence,verified_20261224_202444_015940
+Punjab,Ludhiana,Raikot APMC,Chausa,2026-07-29,2026-07-30,1,5460.0,5460.0,54.6,Persistence,verified_20261224_202444_015940
+Punjab,Ludhiana,Raikot APMC,Chausa,2026-07-29,2026-08-01,3,5460.0,5460.0,54.6,Persistence,verified_20261224_202444_015940
+Punjab,Ludhiana,Raikot APMC,Chausa,2026-07-29,2026-08-03,5,5460.0,5460.0,54.6,Persistence,verified_20261224_202444_015940
+Punjab,Ludhiana,Raikot APMC,Chausa,2026-07-29,2026-08-05,7,5460.0,5460.0,54.6,Persistence,verified_20261224_202444_015940
+Punjab,Mansa,Mansa APMC,Other,2026-07-29,2026-07-30,1,4700.0,4700.0,47.0,Persistence,verified_20261224_202444_015940
+Punjab,Mansa,Mansa APMC,Other,2026-07-29,2026-08-01,3,4700.0,4700.0,47.0,Persistence,verified_20261224_202444_015940
+Punjab,Mansa,Mansa APMC,Other,2026-07-29,2026-08-03,5,4700.0,4700.0,47.0,Persistence,verified_20261224_202444_015940
+Punjab,Mansa,Mansa APMC,Other,2026-07-29,2026-08-05,7,4700.0,4700.0,47.0,Persistence,verified_20261224_202444_015940
+Punjab,Mohali,Kharar APMC,Other,2026-07-29,2026-07-30,1,3000.0,3000.0,30.0,Persistence,verified_20261224_202444_015940
+Punjab,Mohali,Kharar APMC,Other,2026-07-29,2026-08-01,3,3000.0,3000.0,30.0,Persistence,verified_20261224_202444_015940
+Punjab,Mohali,Kharar APMC,Other,2026-07-29,2026-08-03,5,3000.0,3000.0,30.0,Persistence,verified_20261224_202444_015940
+Punjab,Mohali,Kharar APMC,Other,2026-07-29,2026-08-05,7,3000.0,3000.0,30.0,Persistence,verified_20261224_202444_015940
+Punjab,Nawanshahr,Nawan Shahar(Subzi Mandi) APMC,Other,2026-07-29,2026-07-30,1,6600.0,6600.0,66.0,Persistence,verified_20261224_202444_015940
+Punjab,Nawanshahr,Nawan Shahar(Subzi Mandi) APMC,Other,2026-07-29,2026-08-01,3,6600.0,6600.0,66.0,Persistence,verified_20261224_202444_015940
+Punjab,Nawanshahr,Nawan Shahar(Subzi Mandi) APMC,Other,2026-07-29,2026-08-03,5,6600.0,6600.0,66.0,Persistence,verified_20261224_202444_015940
+Punjab,Nawanshahr,Nawan Shahar(Subzi Mandi) APMC,Other,2026-07-29,2026-08-05,7,6600.0,6600.0,66.0,Persistence,verified_20261224_202444_015940
+Punjab,Patiala,Nabha APMC,Other,2026-07-29,2026-07-30,1,3300.0,3859.741647774779,38.597416477747785,Linear,verified_20261224_202444_015940
+Punjab,Patiala,Nabha APMC,Other,2026-07-29,2026-08-01,3,3300.0,3877.4914053798716,38.77491405379872,Linear,verified_20261224_202444_015940
+Punjab,Patiala,Nabha APMC,Other,2026-07-29,2026-08-03,5,3300.0,3962.146835020591,39.62146835020591,Linear,verified_20261224_202444_015940
+Punjab,Patiala,Nabha APMC,Other,2026-07-29,2026-08-05,7,3300.0,4117.993132132648,41.17993132132648,Linear,verified_20261224_202444_015940
+Punjab,Patiala,Patiala APMC,Other,2026-07-29,2026-07-30,1,3000.0,3000.0,30.0,Persistence,verified_20261224_202444_015940
+Punjab,Patiala,Patiala APMC,Other,2026-07-29,2026-08-01,3,3000.0,3000.0,30.0,Persistence,verified_20261224_202444_015940
+Punjab,Patiala,Patiala APMC,Other,2026-07-29,2026-08-03,5,3000.0,3000.0,30.0,Persistence,verified_20261224_202444_015940
+Punjab,Patiala,Patiala APMC,Other,2026-07-29,2026-08-05,7,3000.0,3000.0,30.0,Persistence,verified_20261224_202444_015940
+Punjab,Patiala,Patran APMC,Other,2026-07-29,2026-07-30,1,4720.0,4720.0,47.2,Persistence,verified_20261224_202444_015940
+Punjab,Patiala,Patran APMC,Other,2026-07-29,2026-08-01,3,4720.0,4720.0,47.2,Persistence,verified_20261224_202444_015940
+Punjab,Patiala,Patran APMC,Other,2026-07-29,2026-08-03,5,4720.0,4720.0,47.2,Persistence,verified_20261224_202444_015940
+Punjab,Patiala,Patran APMC,Other,2026-07-29,2026-08-05,7,4720.0,4720.0,47.2,Persistence,verified_20261224_202444_015940
+Punjab,Patiala,Rajpura APMC,Dusheri,2026-07-29,2026-07-30,1,6150.0,6150.0,61.5,Persistence,verified_20261224_202444_015940
+Punjab,Patiala,Rajpura APMC,Dusheri,2026-07-29,2026-08-01,3,6150.0,6150.0,61.5,Persistence,verified_20261224_202444_015940
+Punjab,Patiala,Rajpura APMC,Dusheri,2026-07-29,2026-08-03,5,6150.0,6150.0,61.5,Persistence,verified_20261224_202444_015940
+Punjab,Patiala,Rajpura APMC,Dusheri,2026-07-29,2026-08-05,7,6150.0,6150.0,61.5,Persistence,verified_20261224_202444_015940
+Punjab,Tarntaran,Patti APMC,Other,2026-07-29,2026-07-30,1,560.0,560.0,5.6,Persistence,verified_20261224_202444_015940
+Punjab,Tarntaran,Patti APMC,Other,2026-07-29,2026-08-01,3,560.0,560.0,5.6,Persistence,verified_20261224_202444_015940
+Punjab,Tarntaran,Patti APMC,Other,2026-07-29,2026-08-03,5,560.0,560.0,5.6,Persistence,verified_20261224_202444_015940
+Punjab,Tarntaran,Patti APMC,Other,2026-07-29,2026-08-05,7,560.0,1136.0839287233186,11.360839287233187,Linear,verified_20261224_202444_015940
+Rajasthan,Ganganagar,Sriganganagar (F&V) APMC,Amrapali,2026-07-29,2026-07-30,1,5700.0,5700.0,57.0,Persistence,verified_20261224_202444_015940
+Rajasthan,Ganganagar,Sriganganagar (F&V) APMC,Amrapali,2026-07-29,2026-08-01,3,5700.0,5700.0,57.0,Persistence,verified_20261224_202444_015940
+Rajasthan,Ganganagar,Sriganganagar (F&V) APMC,Amrapali,2026-07-29,2026-08-03,5,5700.0,5700.0,57.0,Persistence,verified_20261224_202444_015940
+Rajasthan,Ganganagar,Sriganganagar (F&V) APMC,Amrapali,2026-07-29,2026-08-05,7,5700.0,5700.0,57.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Chengalpattu,Jameenrayapettai(Uzhavar Sandhai ),Neelam,2026-07-29,2026-07-30,1,6500.0,6500.0,65.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Chengalpattu,Jameenrayapettai(Uzhavar Sandhai ),Neelam,2026-07-29,2026-08-01,3,6500.0,6500.0,65.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Chengalpattu,Jameenrayapettai(Uzhavar Sandhai ),Neelam,2026-07-29,2026-08-03,5,6500.0,6500.0,65.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Chengalpattu,Jameenrayapettai(Uzhavar Sandhai ),Neelam,2026-07-29,2026-08-05,7,6500.0,6500.0,65.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Chengalpattu,Medavakkam(Uzhavar Sandhai ),Safeda,2026-07-29,2026-07-30,1,5000.0,5000.0,50.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Chengalpattu,Medavakkam(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-01,3,5000.0,5000.0,50.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Chengalpattu,Medavakkam(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-03,5,5000.0,5000.0,50.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Chengalpattu,Medavakkam(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-05,7,5000.0,5000.0,50.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Chengalpattu,Nanganallur(Uzhavar Sandhai ),Neelam,2026-07-29,2026-07-30,1,4750.0,4750.0,47.5,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Chengalpattu,Nanganallur(Uzhavar Sandhai ),Neelam,2026-07-29,2026-08-01,3,4750.0,4750.0,47.5,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Chengalpattu,Nanganallur(Uzhavar Sandhai ),Neelam,2026-07-29,2026-08-03,5,4750.0,4750.0,47.5,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Chengalpattu,Nanganallur(Uzhavar Sandhai ),Neelam,2026-07-29,2026-08-05,7,4750.0,4750.0,47.5,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Coimbatore,Kurichi(Uzhavar Sandhai ),Neelam,2026-07-29,2026-07-30,1,7500.0,7500.0,75.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Coimbatore,Kurichi(Uzhavar Sandhai ),Neelam,2026-07-29,2026-08-01,3,7500.0,7500.0,75.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Coimbatore,Kurichi(Uzhavar Sandhai ),Neelam,2026-07-29,2026-08-03,5,7500.0,7500.0,75.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Coimbatore,Kurichi(Uzhavar Sandhai ),Neelam,2026-07-29,2026-08-05,7,7500.0,7500.0,75.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Coimbatore,Mettupalayam(Uzhavar Sandhai ),Safeda,2026-07-29,2026-07-30,1,8000.0,8000.0,80.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Coimbatore,Mettupalayam(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-01,3,8000.0,8000.0,80.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Coimbatore,Mettupalayam(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-03,5,8000.0,8000.0,80.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Coimbatore,Mettupalayam(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-05,7,8000.0,8000.0,80.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Coimbatore,RSPuram(Uzhavar Sandhai ),Neelam,2026-07-29,2026-07-30,1,6500.0,6500.0,65.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Coimbatore,RSPuram(Uzhavar Sandhai ),Neelam,2026-07-29,2026-08-01,3,6500.0,6500.0,65.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Coimbatore,RSPuram(Uzhavar Sandhai ),Neelam,2026-07-29,2026-08-03,5,6500.0,6500.0,65.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Coimbatore,RSPuram(Uzhavar Sandhai ),Neelam,2026-07-29,2026-08-05,7,6500.0,6500.0,65.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Coimbatore,Singanallur(Uzhavar Sandhai ),Safeda,2026-07-29,2026-07-30,1,7750.0,7750.0,77.5,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Coimbatore,Singanallur(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-01,3,7750.0,7750.0,77.5,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Coimbatore,Singanallur(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-03,5,7750.0,7750.0,77.5,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Coimbatore,Singanallur(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-05,7,7750.0,7750.0,77.5,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Coimbatore,Sundarapuram(Uzhavar Sandhai ),Neelam,2026-07-29,2026-07-30,1,7500.0,7500.0,75.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Coimbatore,Sundarapuram(Uzhavar Sandhai ),Neelam,2026-07-29,2026-08-01,3,7500.0,7500.0,75.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Coimbatore,Sundarapuram(Uzhavar Sandhai ),Neelam,2026-07-29,2026-08-03,5,7500.0,7500.0,75.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Coimbatore,Sundarapuram(Uzhavar Sandhai ),Neelam,2026-07-29,2026-08-05,7,7500.0,7500.0,75.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Coimbatore,Vadavalli(Uzhavar Sandhai ),Safeda,2026-07-29,2026-07-30,1,7000.0,7000.0,70.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Coimbatore,Vadavalli(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-01,3,7000.0,7000.0,70.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Coimbatore,Vadavalli(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-03,5,7000.0,7000.0,70.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Coimbatore,Vadavalli(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-05,7,7000.0,7000.0,70.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Cuddalore,Cuddalore(Uzhavar Sandhai ),Safeda,2026-07-29,2026-07-30,1,5000.0,5000.0,50.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Cuddalore,Cuddalore(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-01,3,5000.0,5000.0,50.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Cuddalore,Cuddalore(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-03,5,5000.0,5000.0,50.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Cuddalore,Cuddalore(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-05,7,5000.0,5000.0,50.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Dharmapuri,Dharmapuri(Uzhavar Sandhai ),Safeda,2026-07-29,2026-07-30,1,4750.0,4750.0,47.5,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Dharmapuri,Dharmapuri(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-01,3,4750.0,4750.0,47.5,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Dharmapuri,Dharmapuri(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-03,5,4750.0,4750.0,47.5,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Dharmapuri,Dharmapuri(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-05,7,4750.0,4750.0,47.5,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Dharmapuri,Pennagaram(Uzhavar Sandhai ),Safeda,2026-07-29,2026-07-30,1,2900.0,2900.0,29.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Dharmapuri,Pennagaram(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-01,3,2900.0,2900.0,29.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Dharmapuri,Pennagaram(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-03,5,2900.0,2900.0,29.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Dharmapuri,Pennagaram(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-05,7,2900.0,2900.0,29.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Dindigul,Chinnalapatti(Uzhavar Sandhai ),Neelam,2026-07-29,2026-07-30,1,4500.0,4500.0,45.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Dindigul,Chinnalapatti(Uzhavar Sandhai ),Neelam,2026-07-29,2026-08-01,3,4500.0,4500.0,45.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Dindigul,Chinnalapatti(Uzhavar Sandhai ),Neelam,2026-07-29,2026-08-03,5,4500.0,4500.0,45.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Dindigul,Chinnalapatti(Uzhavar Sandhai ),Neelam,2026-07-29,2026-08-05,7,4500.0,4500.0,45.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Dindigul,Dindigul(Uzhavar Sandhai ),Safeda,2026-07-29,2026-07-30,1,4500.0,4500.0,45.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Dindigul,Dindigul(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-01,3,4500.0,4500.0,45.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Dindigul,Dindigul(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-03,5,4500.0,4500.0,45.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Dindigul,Dindigul(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-05,7,4500.0,4500.0,45.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Dindigul,Palani(Uzhavar Sandhai ),Neelam,2026-07-29,2026-07-30,1,3250.0,3250.0,32.5,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Dindigul,Palani(Uzhavar Sandhai ),Neelam,2026-07-29,2026-08-01,3,3250.0,3250.0,32.5,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Dindigul,Palani(Uzhavar Sandhai ),Neelam,2026-07-29,2026-08-03,5,3250.0,3250.0,32.5,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Dindigul,Palani(Uzhavar Sandhai ),Neelam,2026-07-29,2026-08-05,7,3250.0,3250.0,32.5,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Erode,Periyar Nagar(Uzhavar Sandhai ),Neelam,2026-07-29,2026-07-30,1,5750.0,5750.0,57.5,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Erode,Periyar Nagar(Uzhavar Sandhai ),Neelam,2026-07-29,2026-08-01,3,5750.0,5750.0,57.5,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Erode,Periyar Nagar(Uzhavar Sandhai ),Neelam,2026-07-29,2026-08-03,5,5750.0,5750.0,57.5,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Erode,Periyar Nagar(Uzhavar Sandhai ),Neelam,2026-07-29,2026-08-05,7,5750.0,5750.0,57.5,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Erode,Sampath Nagar(Uzhavar Sandhai ),Safeda,2026-07-29,2026-07-30,1,4750.0,4750.0,47.5,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Erode,Sampath Nagar(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-01,3,4750.0,4750.0,47.5,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Erode,Sampath Nagar(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-03,5,4750.0,4750.0,47.5,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Erode,Sampath Nagar(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-05,7,4750.0,4750.0,47.5,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Kallakuruchi,Kallakurichi(Uzhavar Sandhai ),Other,2026-07-29,2026-07-30,1,4000.0,4000.0,40.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Kallakuruchi,Kallakurichi(Uzhavar Sandhai ),Other,2026-07-29,2026-08-01,3,4000.0,4000.0,40.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Kallakuruchi,Kallakurichi(Uzhavar Sandhai ),Other,2026-07-29,2026-08-03,5,4000.0,4000.0,40.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Kallakuruchi,Kallakurichi(Uzhavar Sandhai ),Other,2026-07-29,2026-08-05,7,4000.0,4000.0,40.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Kallakuruchi,Sankarapuram(Uzhavar Sandhai ),Neelam,2026-07-29,2026-07-30,1,5000.0,5000.0,50.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Kallakuruchi,Sankarapuram(Uzhavar Sandhai ),Neelam,2026-07-29,2026-08-01,3,5000.0,5000.0,50.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Kallakuruchi,Sankarapuram(Uzhavar Sandhai ),Neelam,2026-07-29,2026-08-03,5,5000.0,5000.0,50.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Kallakuruchi,Sankarapuram(Uzhavar Sandhai ),Neelam,2026-07-29,2026-08-05,7,5000.0,5000.0,50.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Karur,Gandhigramam(Uzhavar Sandhai),Neelam,2026-07-29,2026-07-30,1,6500.0,6500.0,65.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Karur,Gandhigramam(Uzhavar Sandhai),Neelam,2026-07-29,2026-08-01,3,6500.0,6500.0,65.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Karur,Gandhigramam(Uzhavar Sandhai),Neelam,2026-07-29,2026-08-03,5,6500.0,6500.0,65.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Karur,Gandhigramam(Uzhavar Sandhai),Neelam,2026-07-29,2026-08-05,7,6500.0,6500.0,65.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Karur,Karur(Uzhavar Sandhai ),Neelam,2026-07-29,2026-07-30,1,7750.0,7750.0,77.5,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Karur,Karur(Uzhavar Sandhai ),Neelam,2026-07-29,2026-08-01,3,7750.0,7750.0,77.5,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Karur,Karur(Uzhavar Sandhai ),Neelam,2026-07-29,2026-08-03,5,7750.0,7750.0,77.5,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Karur,Karur(Uzhavar Sandhai ),Neelam,2026-07-29,2026-08-05,7,7750.0,7750.0,77.5,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Karur,Kulithalai(Uzhavar Sandhai ),Neelam,2026-07-29,2026-07-30,1,5500.0,5500.0,55.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Karur,Kulithalai(Uzhavar Sandhai ),Neelam,2026-07-29,2026-08-01,3,5500.0,5500.0,55.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Karur,Kulithalai(Uzhavar Sandhai ),Neelam,2026-07-29,2026-08-03,5,5500.0,5500.0,55.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Karur,Kulithalai(Uzhavar Sandhai ),Neelam,2026-07-29,2026-08-05,7,5500.0,5500.0,55.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Krishnagiri,Krishnagiri(Uzhavar Sandhai ),Neelam,2026-07-29,2026-07-30,1,3000.0,3000.0,30.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Krishnagiri,Krishnagiri(Uzhavar Sandhai ),Neelam,2026-07-29,2026-08-01,3,3000.0,3000.0,30.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Krishnagiri,Krishnagiri(Uzhavar Sandhai ),Neelam,2026-07-29,2026-08-03,5,3000.0,3000.0,30.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Krishnagiri,Krishnagiri(Uzhavar Sandhai ),Neelam,2026-07-29,2026-08-05,7,3000.0,3000.0,30.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Madurai,Anaiyur(Uzhavar Sandhai ),Safeda,2026-07-29,2026-07-30,1,5750.0,5750.0,57.5,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Madurai,Anaiyur(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-01,3,5750.0,5750.0,57.5,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Madurai,Anaiyur(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-03,5,5750.0,5750.0,57.5,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Madurai,Anaiyur(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-05,7,5750.0,5750.0,57.5,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Madurai,Anna nagar(Uzhavar Sandhai ),Other,2026-07-29,2026-07-30,1,5000.0,5000.0,50.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Madurai,Anna nagar(Uzhavar Sandhai ),Other,2026-07-29,2026-08-01,3,5000.0,5000.0,50.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Madurai,Anna nagar(Uzhavar Sandhai ),Other,2026-07-29,2026-08-03,5,5000.0,5000.0,50.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Madurai,Anna nagar(Uzhavar Sandhai ),Other,2026-07-29,2026-08-05,7,5000.0,5000.0,50.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Madurai,Chokkikulam(Uzhavar Sandhai ),Safeda,2026-07-29,2026-07-30,1,6500.0,6500.0,65.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Madurai,Chokkikulam(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-01,3,6500.0,6500.0,65.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Madurai,Chokkikulam(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-03,5,6500.0,6500.0,65.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Madurai,Chokkikulam(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-05,7,6500.0,6500.0,65.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Madurai,Melur(Uzhavar Sandhai ),Safeda,2026-07-29,2026-07-30,1,4250.0,4250.0,42.5,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Madurai,Melur(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-01,3,4250.0,4250.0,42.5,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Madurai,Melur(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-03,5,4250.0,4873.72437029132,48.737243702913204,Linear,verified_20261224_202444_015940
+Tamil Nadu,Madurai,Melur(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-05,7,4250.0,4250.0,42.5,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Nagapattinam,Nagapattinam(Uzhavar Sandhai ),Other,2026-07-29,2026-07-30,1,6500.0,6500.0,65.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Nagapattinam,Nagapattinam(Uzhavar Sandhai ),Other,2026-07-29,2026-08-01,3,6500.0,6500.0,65.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Nagapattinam,Nagapattinam(Uzhavar Sandhai ),Other,2026-07-29,2026-08-03,5,6500.0,6500.0,65.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Nagapattinam,Nagapattinam(Uzhavar Sandhai ),Other,2026-07-29,2026-08-05,7,6500.0,6500.0,65.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Nagercoil (Kannyiakumari),Vadaseri APMC,Safeda,2026-07-29,2026-07-30,1,7500.0,7500.0,75.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Nagercoil (Kannyiakumari),Vadaseri APMC,Safeda,2026-07-29,2026-08-01,3,7500.0,7500.0,75.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Nagercoil (Kannyiakumari),Vadaseri APMC,Safeda,2026-07-29,2026-08-03,5,7500.0,7500.0,75.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Nagercoil (Kannyiakumari),Vadaseri APMC,Safeda,2026-07-29,2026-08-05,7,7500.0,7500.0,75.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Namakkal,Namakkal(Uzhavar Sandhai ),Neelam,2026-07-29,2026-07-30,1,6500.0,6500.0,65.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Namakkal,Namakkal(Uzhavar Sandhai ),Neelam,2026-07-29,2026-08-01,3,6500.0,6500.0,65.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Namakkal,Namakkal(Uzhavar Sandhai ),Neelam,2026-07-29,2026-08-03,5,6500.0,6500.0,65.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Namakkal,Namakkal(Uzhavar Sandhai ),Neelam,2026-07-29,2026-08-05,7,6500.0,6500.0,65.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Namakkal,Rasipuram(Uzhavar Sandhai ),Other,2026-07-29,2026-07-30,1,4000.0,4000.0,40.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Namakkal,Rasipuram(Uzhavar Sandhai ),Other,2026-07-29,2026-08-01,3,4000.0,4000.0,40.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Namakkal,Rasipuram(Uzhavar Sandhai ),Other,2026-07-29,2026-08-03,5,4000.0,4000.0,40.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Namakkal,Rasipuram(Uzhavar Sandhai ),Other,2026-07-29,2026-08-05,7,4000.0,4000.0,40.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Perambalur,Perambalur(Uzhavar Sandhai ),Other,2026-07-29,2026-07-30,1,6000.0,6000.0,60.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Perambalur,Perambalur(Uzhavar Sandhai ),Other,2026-07-29,2026-08-01,3,6000.0,6000.0,60.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Perambalur,Perambalur(Uzhavar Sandhai ),Other,2026-07-29,2026-08-03,5,6000.0,6000.0,60.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Perambalur,Perambalur(Uzhavar Sandhai ),Other,2026-07-29,2026-08-05,7,6000.0,6000.0,60.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Ranipet,Arcot(Uzhavar Sandhai ),Neelam,2026-07-29,2026-07-30,1,6000.0,6000.0,60.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Ranipet,Arcot(Uzhavar Sandhai ),Neelam,2026-07-29,2026-08-01,3,6000.0,6000.0,60.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Ranipet,Arcot(Uzhavar Sandhai ),Neelam,2026-07-29,2026-08-03,5,6000.0,6000.0,60.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Ranipet,Arcot(Uzhavar Sandhai ),Neelam,2026-07-29,2026-08-05,7,6000.0,6000.0,60.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Salem,Ammapet(Uzhavar Sandhai ),Neelam,2026-07-29,2026-07-30,1,6500.0,6500.0,65.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Salem,Ammapet(Uzhavar Sandhai ),Neelam,2026-07-29,2026-08-01,3,6500.0,6500.0,65.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Salem,Ammapet(Uzhavar Sandhai ),Neelam,2026-07-29,2026-08-03,5,6500.0,6500.0,65.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Salem,Ammapet(Uzhavar Sandhai ),Neelam,2026-07-29,2026-08-05,7,6500.0,6500.0,65.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Salem,Hasthampatti(Uzhavar Sandhai ),Neelam,2026-07-29,2026-07-30,1,4500.0,4500.0,45.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Salem,Hasthampatti(Uzhavar Sandhai ),Neelam,2026-07-29,2026-08-01,3,4500.0,4500.0,45.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Salem,Hasthampatti(Uzhavar Sandhai ),Neelam,2026-07-29,2026-08-03,5,4500.0,4500.0,45.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Salem,Hasthampatti(Uzhavar Sandhai ),Neelam,2026-07-29,2026-08-05,7,4500.0,4500.0,45.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Salem,Sooramangalam(Uzhavar Sandhai ),Neelam,2026-07-29,2026-07-30,1,4500.0,4500.0,45.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Salem,Sooramangalam(Uzhavar Sandhai ),Neelam,2026-07-29,2026-08-01,3,4500.0,4500.0,45.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Salem,Sooramangalam(Uzhavar Sandhai ),Neelam,2026-07-29,2026-08-03,5,4500.0,4500.0,45.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Salem,Sooramangalam(Uzhavar Sandhai ),Neelam,2026-07-29,2026-08-05,7,4500.0,4500.0,45.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Salem,Thammampatti (Uzhavar Sandhai ),Safeda,2026-07-29,2026-07-30,1,4500.0,4500.0,45.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Salem,Thammampatti (Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-01,3,4500.0,4500.0,45.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Salem,Thammampatti (Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-03,5,4500.0,4500.0,45.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Salem,Thammampatti (Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-05,7,4500.0,4500.0,45.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Salem,Thathakapatti(Uzhavar Sandhai ),Safeda,2026-07-29,2026-07-30,1,4500.0,4500.0,45.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Salem,Thathakapatti(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-01,3,4500.0,4500.0,45.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Salem,Thathakapatti(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-03,5,4500.0,4500.0,45.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Salem,Thathakapatti(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-05,7,4500.0,4500.0,45.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Salem,Vazhapadi(Uzhavar Sandhai),Neelam,2026-07-29,2026-07-30,1,4500.0,4500.0,45.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Salem,Vazhapadi(Uzhavar Sandhai),Neelam,2026-07-29,2026-08-01,3,4500.0,4500.0,45.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Salem,Vazhapadi(Uzhavar Sandhai),Neelam,2026-07-29,2026-08-03,5,4500.0,4500.0,45.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Salem,Vazhapadi(Uzhavar Sandhai),Neelam,2026-07-29,2026-08-05,7,4500.0,4500.0,45.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Sivaganga,Singampunari(Uzhavar Sandhai ),Other,2026-07-29,2026-07-30,1,4400.0,4400.0,44.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Sivaganga,Singampunari(Uzhavar Sandhai ),Other,2026-07-29,2026-08-01,3,4400.0,4400.0,44.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Sivaganga,Singampunari(Uzhavar Sandhai ),Other,2026-07-29,2026-08-03,5,4400.0,4400.0,44.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Sivaganga,Singampunari(Uzhavar Sandhai ),Other,2026-07-29,2026-08-05,7,4400.0,4400.0,44.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Sivaganga,Sivagangai (Uzhavar Sandhai ),Safeda,2026-07-29,2026-07-30,1,5000.0,5000.0,50.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Sivaganga,Sivagangai (Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-01,3,5000.0,5000.0,50.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Sivaganga,Sivagangai (Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-03,5,5000.0,5000.0,50.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Sivaganga,Sivagangai (Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-05,7,5000.0,5000.0,50.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Tenkasi,Sankarankoil(Uzhavar Sandhai ),Safeda,2026-07-29,2026-07-30,1,4000.0,4000.0,40.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Tenkasi,Sankarankoil(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-01,3,4000.0,4000.0,40.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Tenkasi,Sankarankoil(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-03,5,4000.0,4000.0,40.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Tenkasi,Sankarankoil(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-05,7,4000.0,4000.0,40.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Tenkasi,Tenkasi(Uzhavar Sandhai ),Neelam,2026-07-29,2026-07-30,1,5000.0,5000.0,50.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Tenkasi,Tenkasi(Uzhavar Sandhai ),Neelam,2026-07-29,2026-08-01,3,5000.0,5000.0,50.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Tenkasi,Tenkasi(Uzhavar Sandhai ),Neelam,2026-07-29,2026-08-03,5,5000.0,5000.0,50.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Tenkasi,Tenkasi(Uzhavar Sandhai ),Neelam,2026-07-29,2026-08-05,7,5000.0,5000.0,50.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Thanjavur,Kumbakonam (Uzhavar Sandhai ),Safeda,2026-07-29,2026-07-30,1,6000.0,6000.0,60.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Thanjavur,Kumbakonam (Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-01,3,6000.0,6000.0,60.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Thanjavur,Kumbakonam (Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-03,5,6000.0,6000.0,60.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Thanjavur,Kumbakonam (Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-05,7,6000.0,6000.0,60.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Thanjavur,Thanjavur(Uzhavar Sandhai ),Safeda,2026-07-29,2026-07-30,1,6000.0,6000.0,60.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Thanjavur,Thanjavur(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-01,3,6000.0,6000.0,60.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Thanjavur,Thanjavur(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-03,5,6000.0,6000.0,60.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Thanjavur,Thanjavur(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-05,7,6000.0,6000.0,60.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,The Nilgiris,Udhagamandalam(Uzhavar Sandhai ),Safeda,2026-07-29,2026-07-30,1,11000.0,11000.0,110.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,The Nilgiris,Udhagamandalam(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-01,3,11000.0,11000.0,110.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,The Nilgiris,Udhagamandalam(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-03,5,11000.0,11000.0,110.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,The Nilgiris,Udhagamandalam(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-05,7,11000.0,11000.0,110.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Theni,Bodinayakanur(Uzhavar Sandhai ),Safeda,2026-07-29,2026-07-30,1,5000.0,5000.0,50.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Theni,Bodinayakanur(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-01,3,5000.0,5000.0,50.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Theni,Bodinayakanur(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-03,5,5000.0,5000.0,50.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Theni,Bodinayakanur(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-05,7,5000.0,5000.0,50.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Theni,Devaram(Uzhavar Sandhai ),Safeda,2026-07-29,2026-07-30,1,5000.0,5000.0,50.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Theni,Devaram(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-01,3,5000.0,5000.0,50.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Theni,Devaram(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-03,5,5000.0,5000.0,50.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Theni,Devaram(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-05,7,5000.0,5000.0,50.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Theni,Kambam(Uzhavar Sandhai ),Safeda,2026-07-29,2026-07-30,1,4500.0,4500.0,45.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Theni,Kambam(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-01,3,4500.0,4500.0,45.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Theni,Kambam(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-03,5,4500.0,4500.0,45.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Theni,Kambam(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-05,7,4500.0,4500.0,45.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Theni,Theni(Uzhavar Sandhai ),Neelam,2026-07-29,2026-07-30,1,4500.0,4500.0,45.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Theni,Theni(Uzhavar Sandhai ),Neelam,2026-07-29,2026-08-01,3,4500.0,4500.0,45.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Theni,Theni(Uzhavar Sandhai ),Neelam,2026-07-29,2026-08-03,5,4500.0,4500.0,45.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Theni,Theni(Uzhavar Sandhai ),Neelam,2026-07-29,2026-08-05,7,4500.0,4500.0,45.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Thiruchirappalli,KKNagar(Uzhavar Sandhai ),Safeda,2026-07-29,2026-07-30,1,5000.0,5000.0,50.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Thiruchirappalli,KKNagar(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-01,3,5000.0,5000.0,50.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Thiruchirappalli,KKNagar(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-03,5,5000.0,5000.0,50.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Thiruchirappalli,KKNagar(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-05,7,5000.0,5000.0,50.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Thiruchirappalli,Lalgudi(Uzhavar Sandhai ),Safeda,2026-07-29,2026-07-30,1,4000.0,4000.0,40.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Thiruchirappalli,Lalgudi(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-01,3,4000.0,4000.0,40.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Thiruchirappalli,Lalgudi(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-03,5,4000.0,4000.0,40.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Thiruchirappalli,Lalgudi(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-05,7,4000.0,4000.0,40.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Thiruchirappalli,Musiri(Uzhavar Sandhai ),Safeda,2026-07-29,2026-07-30,1,3000.0,3000.0,30.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Thiruchirappalli,Musiri(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-01,3,3000.0,3000.0,30.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Thiruchirappalli,Musiri(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-03,5,3000.0,3000.0,30.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Thiruchirappalli,Musiri(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-05,7,3000.0,3000.0,30.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Thiruchirappalli,Thuraiyur APMC,Safeda,2026-07-29,2026-07-30,1,9000.0,9000.0,90.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Thiruchirappalli,Thuraiyur APMC,Safeda,2026-07-29,2026-08-01,3,9000.0,9000.0,90.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Thiruchirappalli,Thuraiyur APMC,Safeda,2026-07-29,2026-08-03,5,9000.0,9000.0,90.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Thiruchirappalli,Thuraiyur APMC,Safeda,2026-07-29,2026-08-05,7,9000.0,9000.0,90.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Thirunelveli,Palayamkottai(Uzhavar Sandhai ),Safeda,2026-07-29,2026-07-30,1,7000.0,7000.0,70.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Thirunelveli,Palayamkottai(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-01,3,7000.0,7000.0,70.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Thirunelveli,Palayamkottai(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-03,5,7000.0,7000.0,70.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Thirunelveli,Palayamkottai(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-05,7,7000.0,7000.0,70.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Thirupathur,Natrampalli(Uzhavar Sandhai ),Safeda,2026-07-29,2026-07-30,1,2500.0,2500.0,25.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Thirupathur,Natrampalli(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-01,3,2500.0,2500.0,25.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Thirupathur,Natrampalli(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-03,5,2500.0,2500.0,25.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Thirupathur,Natrampalli(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-05,7,2500.0,2500.0,25.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Thirupathur,Vaniyampadi(Uzhavar Sandhai ),Safeda,2026-07-29,2026-07-30,1,3000.0,3000.0,30.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Thirupathur,Vaniyampadi(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-01,3,3000.0,3000.0,30.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Thirupathur,Vaniyampadi(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-03,5,3000.0,3000.0,30.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Thirupathur,Vaniyampadi(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-05,7,3000.0,3000.0,30.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Thirupur,Dharapuram(Uzhavar Sandhai ),Safeda,2026-07-29,2026-07-30,1,5750.0,5750.0,57.5,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Thirupur,Dharapuram(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-01,3,5750.0,5750.0,57.5,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Thirupur,Dharapuram(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-03,5,5750.0,5750.0,57.5,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Thirupur,Dharapuram(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-05,7,5750.0,5750.0,57.5,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Thiruvannamalai,Arani(Uzhavar Sandhai ),Safeda,2026-07-29,2026-07-30,1,4500.0,4500.0,45.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Thiruvannamalai,Arani(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-01,3,4500.0,4500.0,45.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Thiruvannamalai,Arani(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-03,5,4500.0,4500.0,45.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Thiruvannamalai,Arani(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-05,7,4500.0,4500.0,45.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Thiruvannamalai,Chengam(Uzhavar Sandhai ),Safeda,2026-07-29,2026-07-30,1,3650.0,3650.0,36.5,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Thiruvannamalai,Chengam(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-01,3,3650.0,3650.0,36.5,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Thiruvannamalai,Chengam(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-03,5,3650.0,3650.0,36.5,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Thiruvannamalai,Chengam(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-05,7,3650.0,3650.0,36.5,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Thiruvannamalai,Polur(Uzhavar Sandhai ),Safeda,2026-07-29,2026-07-30,1,4500.0,4500.0,45.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Thiruvannamalai,Polur(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-01,3,4500.0,4500.0,45.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Thiruvannamalai,Polur(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-03,5,4500.0,4500.0,45.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Thiruvannamalai,Polur(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-05,7,4500.0,4500.0,45.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Thiruvannamalai,Tamarainagar(Uzhavar Sandhai ),Safeda,2026-07-29,2026-07-30,1,6500.0,6500.0,65.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Thiruvannamalai,Tamarainagar(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-01,3,6500.0,6500.0,65.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Thiruvannamalai,Tamarainagar(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-03,5,6500.0,6500.0,65.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Thiruvannamalai,Tamarainagar(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-05,7,6500.0,6500.0,65.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Thiruvannamalai,Tiruvannamalai(Uzhavar Sandhai ),Safeda,2026-07-29,2026-07-30,1,5500.0,5500.0,55.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Thiruvannamalai,Tiruvannamalai(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-01,3,5500.0,5500.0,55.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Thiruvannamalai,Tiruvannamalai(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-03,5,5500.0,5500.0,55.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Thiruvannamalai,Tiruvannamalai(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-05,7,5500.0,5500.0,55.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Thiruvarur,Mannargudi I(Uzhavar Sandhai ),Safeda,2026-07-29,2026-07-30,1,5500.0,5500.0,55.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Thiruvarur,Mannargudi I(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-01,3,5500.0,5500.0,55.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Thiruvarur,Mannargudi I(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-03,5,5500.0,5500.0,55.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Thiruvarur,Mannargudi I(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-05,7,5500.0,5500.0,55.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Thiruvarur,Mannargudi II(Uzhavar Sandhai ),Safeda,2026-07-29,2026-07-30,1,5500.0,5500.0,55.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Thiruvarur,Mannargudi II(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-01,3,5500.0,5500.0,55.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Thiruvarur,Mannargudi II(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-03,5,5500.0,5500.0,55.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Thiruvarur,Mannargudi II(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-05,7,5500.0,5500.0,55.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Thiruvarur,Tiruthuraipoondi(Uzhavar Sandhai ),Safeda,2026-07-29,2026-07-30,1,4000.0,4000.0,40.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Thiruvarur,Tiruthuraipoondi(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-01,3,4000.0,4000.0,40.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Thiruvarur,Tiruthuraipoondi(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-03,5,4000.0,4000.0,40.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Thiruvarur,Tiruthuraipoondi(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-05,7,4000.0,4000.0,40.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Vellore,Gudiyatham(Uzhavar Sandhai ),Neelam,2026-07-29,2026-07-30,1,4000.0,4000.0,40.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Vellore,Gudiyatham(Uzhavar Sandhai ),Neelam,2026-07-29,2026-08-01,3,4000.0,4000.0,40.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Vellore,Gudiyatham(Uzhavar Sandhai ),Neelam,2026-07-29,2026-08-03,5,4000.0,4000.0,40.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Vellore,Gudiyatham(Uzhavar Sandhai ),Neelam,2026-07-29,2026-08-05,7,4000.0,4000.0,40.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Vellore,Katpadi (Uzhavar Sandhai ),Safeda,2026-07-29,2026-07-30,1,7500.0,7500.0,75.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Vellore,Katpadi (Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-01,3,7500.0,7500.0,75.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Vellore,Katpadi (Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-03,5,7500.0,7500.0,75.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Vellore,Katpadi (Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-05,7,7500.0,7500.0,75.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Vellore,Perampet(Uzhavar Sandhai),Neelam,2026-07-29,2026-07-30,1,3750.0,3750.0,37.5,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Vellore,Perampet(Uzhavar Sandhai),Neelam,2026-07-29,2026-08-01,3,3750.0,3750.0,37.5,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Vellore,Perampet(Uzhavar Sandhai),Neelam,2026-07-29,2026-08-03,5,3750.0,3750.0,37.5,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Vellore,Perampet(Uzhavar Sandhai),Neelam,2026-07-29,2026-08-05,7,3750.0,3750.0,37.5,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Vellore,Thirupathur APMC,Safeda,2026-07-29,2026-07-30,1,4000.0,4000.0,40.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Vellore,Thirupathur APMC,Safeda,2026-07-29,2026-08-01,3,4000.0,4000.0,40.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Vellore,Thirupathur APMC,Safeda,2026-07-29,2026-08-03,5,4000.0,4000.0,40.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Vellore,Thirupathur APMC,Safeda,2026-07-29,2026-08-05,7,4000.0,4000.0,40.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Villupuram,Tindivanam APMC,Safeda,2026-07-29,2026-07-30,1,5000.0,5000.0,50.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Villupuram,Tindivanam APMC,Safeda,2026-07-29,2026-08-01,3,5000.0,5000.0,50.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Villupuram,Tindivanam APMC,Safeda,2026-07-29,2026-08-03,5,5000.0,5000.0,50.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Villupuram,Tindivanam APMC,Safeda,2026-07-29,2026-08-05,7,5000.0,5000.0,50.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Villupuram,Villupuram(Uzhavar Sandhai ),Safeda,2026-07-29,2026-07-30,1,8500.0,8500.0,85.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Villupuram,Villupuram(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-01,3,8500.0,8500.0,85.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Villupuram,Villupuram(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-03,5,8500.0,8500.0,85.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Villupuram,Villupuram(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-05,7,8500.0,7715.348953652457,77.15348953652456,Linear,verified_20261224_202444_015940
+Tamil Nadu,Virudhunagar,Aruppukottai(Uzhavar Sandhai ),Safeda,2026-07-29,2026-07-30,1,5500.0,5500.0,55.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Virudhunagar,Aruppukottai(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-01,3,5500.0,5500.0,55.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Virudhunagar,Aruppukottai(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-03,5,5500.0,5500.0,55.0,Persistence,verified_20261224_202444_015940
+Tamil Nadu,Virudhunagar,Aruppukottai(Uzhavar Sandhai ),Safeda,2026-07-29,2026-08-05,7,5500.0,5500.0,55.0,Persistence,verified_20261224_202444_015940
+Telangana,Ranga Reddy,Gaddiannaram APMC,Langra,2026-07-29,2026-07-30,1,3000.0,3000.0,30.0,Persistence,verified_20261224_202444_015940
+Telangana,Ranga Reddy,Gaddiannaram APMC,Langra,2026-07-29,2026-08-01,3,3000.0,3000.0,30.0,Persistence,verified_20261224_202444_015940
+Telangana,Ranga Reddy,Gaddiannaram APMC,Langra,2026-07-29,2026-08-03,5,3000.0,3000.0,30.0,Persistence,verified_20261224_202444_015940
+Telangana,Ranga Reddy,Gaddiannaram APMC,Langra,2026-07-29,2026-08-05,7,3000.0,3000.0,30.0,Persistence,verified_20261224_202444_015940
+Telangana,Ranga Reddy,Gaddiannaram APMC,Neelam,2026-07-29,2026-07-30,1,4444.48,4444.48,44.444799999999994,Persistence,verified_20261224_202444_015940
+Telangana,Ranga Reddy,Gaddiannaram APMC,Neelam,2026-07-29,2026-08-01,3,4444.48,4444.48,44.444799999999994,Persistence,verified_20261224_202444_015940
+Telangana,Ranga Reddy,Gaddiannaram APMC,Neelam,2026-07-29,2026-08-03,5,4444.48,3737.9407313685315,37.37940731368531,Linear,verified_20261224_202444_015940
+Telangana,Ranga Reddy,Gaddiannaram APMC,Neelam,2026-07-29,2026-08-05,7,4444.48,3769.0066452761303,37.6900664527613,Linear,verified_20261224_202444_015940
+Telangana,Ranga Reddy,Gaddiannaram APMC,Totapuri,2026-07-29,2026-07-30,1,2777.8,2777.8,27.778000000000002,Persistence,verified_20261224_202444_015940
+Telangana,Ranga Reddy,Gaddiannaram APMC,Totapuri,2026-07-29,2026-08-01,3,2777.8,2777.8,27.778000000000002,Persistence,verified_20261224_202444_015940
+Telangana,Ranga Reddy,Gaddiannaram APMC,Totapuri,2026-07-29,2026-08-03,5,2777.8,2777.8,27.778000000000002,Persistence,verified_20261224_202444_015940
+Telangana,Ranga Reddy,Gaddiannaram APMC,Totapuri,2026-07-29,2026-08-05,7,2777.8,2777.8,27.778000000000002,Persistence,verified_20261224_202444_015940
+Uttar Pradesh,Badaun,Shahaswan APMC,Other,2026-07-29,2026-07-30,1,3000.0,3000.0,30.0,Persistence,verified_20261224_202444_015940
+Uttar Pradesh,Badaun,Shahaswan APMC,Other,2026-07-29,2026-08-01,3,3000.0,3000.0,30.0,Persistence,verified_20261224_202444_015940
+Uttar Pradesh,Badaun,Shahaswan APMC,Other,2026-07-29,2026-08-03,5,3000.0,3000.0,30.0,Persistence,verified_20261224_202444_015940
+Uttar Pradesh,Badaun,Shahaswan APMC,Other,2026-07-29,2026-08-05,7,3000.0,3000.0,30.0,Persistence,verified_20261224_202444_015940
+Uttar Pradesh,Mau(Maunathbhanjan),Kopaganj APMC,Dusheri,2026-07-29,2026-07-30,1,3340.0,3340.0,33.4,Persistence,verified_20261224_202444_015940
+Uttar Pradesh,Mau(Maunathbhanjan),Kopaganj APMC,Dusheri,2026-07-29,2026-08-01,3,3340.0,3340.0,33.4,Persistence,verified_20261224_202444_015940
+Uttar Pradesh,Mau(Maunathbhanjan),Kopaganj APMC,Dusheri,2026-07-29,2026-08-03,5,3340.0,3340.0,33.4,Persistence,verified_20261224_202444_015940
+Uttar Pradesh,Mau(Maunathbhanjan),Kopaganj APMC,Dusheri,2026-07-29,2026-08-05,7,3340.0,3340.0,33.4,Persistence,verified_20261224_202444_015940
+Uttar Pradesh,Rampur,Bilaspur APMC,Dusheri,2026-07-29,2026-07-30,1,2900.0,2900.0,29.0,Persistence,verified_20261224_202444_015940
+Uttar Pradesh,Rampur,Bilaspur APMC,Dusheri,2026-07-29,2026-08-01,3,2900.0,2900.0,29.0,Persistence,verified_20261224_202444_015940
+Uttar Pradesh,Rampur,Bilaspur APMC,Dusheri,2026-07-29,2026-08-03,5,2900.0,2900.0,29.0,Persistence,verified_20261224_202444_015940
+Uttar Pradesh,Rampur,Bilaspur APMC,Dusheri,2026-07-29,2026-08-05,7,2900.0,2900.0,29.0,Persistence,verified_20261224_202444_015940
+Uttar Pradesh,Shamli,Khandhla APMC,Dusheri,2026-07-29,2026-07-30,1,4850.0,4850.0,48.5,Persistence,verified_20261224_202444_015940
+Uttar Pradesh,Shamli,Khandhla APMC,Dusheri,2026-07-29,2026-08-01,3,4850.0,4810.317968224553,48.103179682245525,Linear,verified_20261224_202444_015940
+Uttar Pradesh,Shamli,Khandhla APMC,Dusheri,2026-07-29,2026-08-03,5,4850.0,4847.8341899338575,48.478341899338574,Linear,verified_20261224_202444_015940
+Uttar Pradesh,Shamli,Khandhla APMC,Dusheri,2026-07-29,2026-08-05,7,4850.0,4850.0,48.5,Persistence,verified_20261224_202444_015940
+Uttarakhand,Dehradoon,Dehradoon APMC,Other,2026-07-29,2026-07-30,1,2000.0,2000.0,20.0,Persistence,verified_20261224_202444_015940
+Uttarakhand,Dehradoon,Dehradoon APMC,Other,2026-07-29,2026-08-01,3,2000.0,2000.0,20.0,Persistence,verified_20261224_202444_015940
+Uttarakhand,Dehradoon,Dehradoon APMC,Other,2026-07-29,2026-08-03,5,2000.0,2000.0,20.0,Persistence,verified_20261224_202444_015940
+Uttarakhand,Dehradoon,Dehradoon APMC,Other,2026-07-29,2026-08-05,7,2000.0,2000.0,20.0,Persistence,verified_20261224_202444_015940
+Uttarakhand,Dehradoon,Rishikesh APMC,Chausa,2026-07-29,2026-07-30,1,5050.0,5050.0,50.5,Persistence,verified_20261224_202444_015940
+Uttarakhand,Dehradoon,Rishikesh APMC,Chausa,2026-07-29,2026-08-01,3,5050.0,5050.0,50.5,Persistence,verified_20261224_202444_015940
+Uttarakhand,Dehradoon,Rishikesh APMC,Chausa,2026-07-29,2026-08-03,5,5050.0,5088.681426072462,50.88681426072462,Linear,verified_20261224_202444_015940
+Uttarakhand,Dehradoon,Rishikesh APMC,Chausa,2026-07-29,2026-08-05,7,5050.0,5097.865823954661,50.97865823954661,Linear,verified_20261224_202444_015940
+Uttarakhand,Dehradoon,Rishikesh APMC,Langra,2026-07-29,2026-07-30,1,3600.0,3600.0,36.0,Persistence,verified_20261224_202444_015940
+Uttarakhand,Dehradoon,Rishikesh APMC,Langra,2026-07-29,2026-08-01,3,3600.0,3600.0,36.0,Persistence,verified_20261224_202444_015940
+Uttarakhand,Dehradoon,Rishikesh APMC,Langra,2026-07-29,2026-08-03,5,3600.0,3600.0,36.0,Persistence,verified_20261224_202444_015940
+Uttarakhand,Dehradoon,Rishikesh APMC,Langra,2026-07-29,2026-08-05,7,3600.0,3600.0,36.0,Persistence,verified_20261224_202444_015940
+Uttarakhand,Dehradoon,Vikasnagar APMC,Other,2026-07-29,2026-07-30,1,900.0,900.0,9.0,Persistence,verified_20261224_202444_015940
+Uttarakhand,Dehradoon,Vikasnagar APMC,Other,2026-07-29,2026-08-01,3,900.0,900.0,9.0,Persistence,verified_20261224_202444_015940
+Uttarakhand,Dehradoon,Vikasnagar APMC,Other,2026-07-29,2026-08-03,5,900.0,900.0,9.0,Persistence,verified_20261224_202444_015940
+Uttarakhand,Dehradoon,Vikasnagar APMC,Other,2026-07-29,2026-08-05,7,900.0,900.0,9.0,Persistence,verified_20261224_202444_015940
+Uttarakhand,Garhwal (Pauri),Kotadwara APMC,Other,2026-07-29,2026-07-30,1,2800.0,2800.0,28.0,Persistence,verified_20261224_202444_015940
+Uttarakhand,Garhwal (Pauri),Kotadwara APMC,Other,2026-07-29,2026-08-01,3,2800.0,2800.0,28.0,Persistence,verified_20261224_202444_015940
+Uttarakhand,Garhwal (Pauri),Kotadwara APMC,Other,2026-07-29,2026-08-03,5,2800.0,2800.0,28.0,Persistence,verified_20261224_202444_015940
+Uttarakhand,Garhwal (Pauri),Kotadwara APMC,Other,2026-07-29,2026-08-05,7,2800.0,2800.0,28.0,Persistence,verified_20261224_202444_015940
+Uttarakhand,Haridwar,Haridwar Union APMC,Other,2026-07-29,2026-07-30,1,2000.0,2000.0,20.0,Persistence,verified_20261224_202444_015940
+Uttarakhand,Haridwar,Haridwar Union APMC,Other,2026-07-29,2026-08-01,3,2000.0,2000.0,20.0,Persistence,verified_20261224_202444_015940
+Uttarakhand,Haridwar,Haridwar Union APMC,Other,2026-07-29,2026-08-03,5,2000.0,2000.0,20.0,Persistence,verified_20261224_202444_015940
+Uttarakhand,Haridwar,Haridwar Union APMC,Other,2026-07-29,2026-08-05,7,2000.0,2000.0,20.0,Persistence,verified_20261224_202444_015940
+Uttarakhand,Haridwar,Manglaur APMC,Other,2026-07-29,2026-07-30,1,1500.0,1500.0,15.0,Persistence,verified_20261224_202444_015940
+Uttarakhand,Haridwar,Manglaur APMC,Other,2026-07-29,2026-08-01,3,1500.0,1500.0,15.0,Persistence,verified_20261224_202444_015940
+Uttarakhand,Haridwar,Manglaur APMC,Other,2026-07-29,2026-08-03,5,1500.0,1500.0,15.0,Persistence,verified_20261224_202444_015940
+Uttarakhand,Haridwar,Manglaur APMC,Other,2026-07-29,2026-08-05,7,1500.0,1500.0,15.0,Persistence,verified_20261224_202444_015940
+Uttarakhand,Haridwar,Roorkee APMC,Other,2026-07-29,2026-07-30,1,1500.0,1500.0,15.0,Persistence,verified_20261224_202444_015940
+Uttarakhand,Haridwar,Roorkee APMC,Other,2026-07-29,2026-08-01,3,1500.0,1500.0,15.0,Persistence,verified_20261224_202444_015940
+Uttarakhand,Haridwar,Roorkee APMC,Other,2026-07-29,2026-08-03,5,1500.0,1500.0,15.0,Persistence,verified_20261224_202444_015940
+Uttarakhand,Haridwar,Roorkee APMC,Other,2026-07-29,2026-08-05,7,1500.0,1500.0,15.0,Persistence,verified_20261224_202444_015940
+Uttarakhand,Nanital,Haldwani APMC,Other,2026-07-29,2026-07-30,1,1500.0,1500.0,15.0,Persistence,verified_20261224_202444_015940
+Uttarakhand,Nanital,Haldwani APMC,Other,2026-07-29,2026-08-01,3,1500.0,1500.0,15.0,Persistence,verified_20261224_202444_015940
+Uttarakhand,Nanital,Haldwani APMC,Other,2026-07-29,2026-08-03,5,1500.0,1500.0,15.0,Persistence,verified_20261224_202444_015940
+Uttarakhand,Nanital,Haldwani APMC,Other,2026-07-29,2026-08-05,7,1500.0,1500.0,15.0,Persistence,verified_20261224_202444_015940
+Uttarakhand,Udhamsinghnagar,Jaspur(UC) APMC,Other,2026-07-29,2026-07-30,1,2800.0,2800.0,28.0,Persistence,verified_20261224_202444_015940
+Uttarakhand,Udhamsinghnagar,Jaspur(UC) APMC,Other,2026-07-29,2026-08-01,3,2800.0,2800.0,28.0,Persistence,verified_20261224_202444_015940
+Uttarakhand,Udhamsinghnagar,Jaspur(UC) APMC,Other,2026-07-29,2026-08-03,5,2800.0,2800.0,28.0,Persistence,verified_20261224_202444_015940
+Uttarakhand,Udhamsinghnagar,Jaspur(UC) APMC,Other,2026-07-29,2026-08-05,7,2800.0,2800.0,28.0,Persistence,verified_20261224_202444_015940
+Uttarakhand,Udhamsinghnagar,Kicchha APMC,Chausa,2026-07-29,2026-07-30,1,3500.0,3500.0,35.0,Persistence,verified_20261224_202444_015940
+Uttarakhand,Udhamsinghnagar,Kicchha APMC,Chausa,2026-07-29,2026-08-01,3,3500.0,3500.0,35.0,Persistence,verified_20261224_202444_015940
+Uttarakhand,Udhamsinghnagar,Kicchha APMC,Chausa,2026-07-29,2026-08-03,5,3500.0,3500.0,35.0,Persistence,verified_20261224_202444_015940
+Uttarakhand,Udhamsinghnagar,Kicchha APMC,Chausa,2026-07-29,2026-08-05,7,3500.0,3500.0,35.0,Persistence,verified_20261224_202444_015940
+Uttarakhand,Udhamsinghnagar,Rudrapur APMC,Other,2026-07-29,2026-07-30,1,6000.0,6000.0,60.0,Persistence,verified_20261224_202444_015940
+Uttarakhand,Udhamsinghnagar,Rudrapur APMC,Other,2026-07-29,2026-08-01,3,6000.0,5294.169226783528,52.94169226783528,Linear,verified_20261224_202444_015940
+Uttarakhand,Udhamsinghnagar,Rudrapur APMC,Other,2026-07-29,2026-08-03,5,6000.0,5310.256660807499,53.102566608074994,Linear,verified_20261224_202444_015940
+Uttarakhand,Udhamsinghnagar,Rudrapur APMC,Other,2026-07-29,2026-08-05,7,6000.0,5318.885574485772,53.18885574485772,Linear,verified_20261224_202444_015940
+West Bengal,Kolkata,Mechua APMC,Other,2026-07-29,2026-07-30,1,6500.0,6500.0,65.0,Persistence,verified_20261224_202444_015940
+West Bengal,Kolkata,Mechua APMC,Other,2026-07-29,2026-08-01,3,6500.0,6500.0,65.0,Persistence,verified_20261224_202444_015940
+West Bengal,Kolkata,Mechua APMC,Other,2026-07-29,2026-08-03,5,6500.0,6500.0,65.0,Persistence,verified_20261224_202444_015940
+West Bengal,Kolkata,Mechua APMC,Other,2026-07-29,2026-08-05,7,6500.0,6500.0,65.0,Persistence,verified_20261224_202444_015940
