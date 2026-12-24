@@ -1,0 +1,5 @@
+horizon_days,total_records,training_records,validation_records,testing_records,purged_records,boundary_excluded_records,validation_start,training_combinations,testing_combinations,unseen_test_combinations,test_rows_seen_combinations,test_rows_unseen_combinations,date_boundary_check
+1,10321,6617,1713,1906,85,0,2025-07-10,221,260,260,0,1906,PASSED
+3,9298,5917,1630,1565,186,0,2025-07-08,212,247,247,0,1565,PASSED
+5,8761,5554,1535,1307,365,0,2025-07-07,209,227,227,0,1307,PASSED
+7,8990,5787,1607,1091,505,0,2025-07-06,203,223,223,0,1091,PASSED
