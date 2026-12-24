@@ -1,0 +1,908 @@
+state,district,market,variety,total_records,first_reported_date,latest_reported_date,days_since_last_report
+Andhra Pradesh,Anakapally,Payakaraopeta APMC,Other,7,2026-07-23,2026-07-29,148
+Andhra Pradesh,Chittor,Bangarupalem,Badami,17,2025-06-03,2025-06-28,544
+Andhra Pradesh,Chittor,Bangarupalyam APMC,Badami,14,2026-07-02,2026-07-20,157
+Andhra Pradesh,Chittor,Bangarupalyam APMC,Neelam,8,2026-07-21,2026-07-29,148
+Andhra Pradesh,Chittor,Chittoor,Badami,34,2025-05-20,2025-06-22,550
+Andhra Pradesh,Chittor,Chittoor,Neelam,19,2025-06-21,2025-07-18,524
+Andhra Pradesh,Chittor,Chittoor,Totapuri,59,2025-05-20,2025-07-18,524
+Andhra Pradesh,Chittor,Chittoor APMC,Neelam,17,2026-07-04,2026-07-24,153
+Andhra Pradesh,Chittor,Chittoor APMC,Totapuri,13,2026-07-02,2026-07-18,159
+Andhra Pradesh,Chittor,Puttur,Badami,1,2025-06-27,2025-06-27,545
+Andhra Pradesh,Chittor,Puttur,Other,41,2025-05-20,2025-07-08,534
+Andhra Pradesh,Chittor,Puttur,Totapuri,43,2025-05-21,2025-07-08,534
+Andhra Pradesh,Chittor,Tirupati,Badami,30,2025-05-21,2025-07-01,541
+Andhra Pradesh,Chittor,Tirupati,Other,30,2025-05-18,2025-07-01,541
+Andhra Pradesh,Chittor,Tirupati,Totapuri,1,2025-05-21,2025-05-21,582
+Andhra Pradesh,East Godavari,Rajahmundry,Other,64,2025-05-06,2025-07-17,525
+Andhra Pradesh,East Godavari,Rajahmundry,Raspuri,63,2025-05-04,2025-07-17,525
+Andhra Pradesh,East Godavari,Rajahmundry,Safeda,66,2025-05-03,2025-07-17,525
+Andhra Pradesh,East Godavari,Rajahmundry APMC,Other,3,2026-07-02,2026-07-08,169
+Andhra Pradesh,East Godavari,Rajahmundry APMC,Safeda,3,2026-07-02,2026-07-08,169
+Andhra Pradesh,Tirupathi,Puttur APMC,Other,5,2026-07-24,2026-07-29,148
+Andhra Pradesh,Tirupathi,Railway Koduru APMC,Neelam,1,2026-07-24,2026-07-24,153
+Andhra Pradesh,Tirupathi,Thiruchanur APMC,Badami,5,2026-07-02,2026-07-10,167
+Andhra Pradesh,Tirupathi,Thiruchanur APMC,Other,9,2026-07-02,2026-07-22,155
+Andhra Pradesh,Tirupathi,Thiruchanur APMC,Totapuri,8,2026-07-02,2026-07-14,163
+Andhra Pradesh,YSR Kadapa,Rajampet APMC,Neelam,4,2026-07-23,2026-07-27,150
+Bihar,Chhapra,Chhapra APMC,Dusheri,2,2026-07-02,2026-07-11,166
+Bihar,East Champaran/ Motihari,Motihari APMC,Other,12,2026-07-08,2026-07-28,149
+Chandigarh,Chandigarh,Chandigarh (Grain/F&V) APMC,Other,19,2026-07-02,2026-07-26,151
+Chhattisgarh,Bilaspur,Tiphra APMC,Dusheri,9,2026-07-04,2026-07-29,148
+Chhattisgarh,Durg,Durg APMC,Dusheri,16,2026-07-02,2026-07-29,148
+Chhattisgarh,Rajnandgaon,Rajnandgaon APMC,Badami,2,2026-07-24,2026-07-25,152
+Delhi (NCT),Delhi,APMC Azadpur,Chausa,3,2026-07-27,2026-07-29,148
+Delhi (NCT),Delhi,APMC Azadpur,Dinga,18,2026-07-04,2026-07-29,148
+Delhi (NCT),Delhi,APMC Azadpur,Dusheri,18,2026-07-04,2026-07-29,148
+Delhi (NCT),Delhi,APMC Azadpur,Fazli,18,2026-07-04,2026-07-29,148
+Delhi (NCT),Delhi,APMC Azadpur,Hapus(Alphaso),17,2026-07-04,2026-07-29,148
+Delhi (NCT),Delhi,APMC Azadpur,Keshar,17,2026-07-04,2026-07-29,148
+Delhi (NCT),Delhi,APMC Azadpur,Langra,18,2026-07-04,2026-07-29,148
+Delhi (NCT),Delhi,APMC Azadpur,Safeda,18,2026-07-04,2026-07-29,148
+Delhi (NCT),Delhi,APMC Azadpur,Saroli,18,2026-07-04,2026-07-29,148
+Delhi (NCT),Delhi,APMC Azadpur,Surkha,18,2026-07-04,2026-07-29,148
+Delhi (NCT),Delhi,APMC Azadpur,Totapuri,18,2026-07-04,2026-07-29,148
+Delhi (NCT),Delhi,APMC Keshopur,Other,14,2026-07-04,2026-07-28,149
+Goa,North Goa,Mapusa APMC,Neelam,14,2026-07-04,2026-07-24,153
+Goa,North Goa,Mapusa APMC,Other,2,2026-07-02,2026-07-11,166
+Goa,North Goa,Mapusa APMC,Totapuri,2,2026-07-10,2026-07-23,154
+Gujarat,Anand,Khambhat(Veg Yard Khambhat),Badami,5,2025-05-03,2025-06-02,570
+Gujarat,Banaskanth,Deesa(Deesa Veg Yard),Other,78,2025-03-17,2025-07-25,517
+Gujarat,Banaskanth,Deesa(Deesa Veg Yard) APMC,Other,7,2026-07-08,2026-07-28,149
+Gujarat,Bharuch,Ankleshwar,Badami,3,2025-05-23,2025-05-24,579
+Gujarat,Bharuch,Ankleshwar,Keshar,33,2025-05-20,2025-06-12,560
+Gujarat,Bharuch,Ankleshwar,Langra,22,2025-05-20,2025-06-09,563
+Gujarat,Bharuch,Ankleshwar,Raspuri,8,2025-05-23,2025-05-30,573
+Gujarat,Bharuch,Bharuch,Badami,68,2025-03-24,2025-07-11,531
+Gujarat,Bharuch,Bharuch,Hapus(Alphaso),33,2025-04-02,2025-06-20,552
+Gujarat,Bharuch,Bharuch,Keshar,29,2025-04-30,2025-06-09,563
+Gujarat,Bharuch,Bharuch,Langra,61,2024-08-21,2025-07-22,520
+Gujarat,Bharuch,Bharuch,Totapuri,90,2024-11-19,2025-08-01,510
+Gujarat,Bharuch,Bharuch APMC,Dusheri,2,2026-07-02,2026-07-10,167
+Gujarat,Bharuch,Bharuch APMC,Langra,11,2026-07-02,2026-07-27,150
+Gujarat,Bharuch,Bharuch APMC,Totapuri,9,2026-07-02,2026-07-27,150
+Gujarat,Gandhinagar,Mansa(Manas Veg Yard),Other,32,2025-04-14,2025-06-26,546
+Gujarat,Gir Somnath,Talalagir,Keshar,121,2025-04-26,2025-06-08,564
+Gujarat,Gir Somnath,Talalagir,Other,2,2025-05-23,2025-05-23,580
+Gujarat,Kachchh,K.Mandvi,Keshar,14,2025-06-02,2025-06-20,552
+Gujarat,Kheda,Nadiyad(Piplag),Other,76,2025-03-21,2025-06-27,545
+Gujarat,Mehsana,Mehsana(Mehsana Veg),Other,39,2025-01-31,2025-07-15,527
+Gujarat,Mehsana,Mehsana(Mehsana Veg) APMC,Badami,17,2026-07-02,2026-07-29,148
+Gujarat,Mehsana,Mehsana(Mehsana Veg) APMC,Keshar,3,2026-07-02,2026-07-08,169
+Gujarat,Mehsana,Mehsana(Mehsana Veg) APMC,Other,3,2026-07-02,2026-07-11,166
+Gujarat,Navsari,Navsari,Badami,46,2025-04-12,2025-06-02,570
+Gujarat,Porbandar,Porbandar,Keshar,72,2025-04-02,2025-06-27,545
+Gujarat,Rajkot,Gondal(Veg.market Gondal),Keshar,85,2024-10-22,2025-08-08,503
+Gujarat,Surat,Mahuva(Anaval),Keshar,30,2025-05-05,2025-06-12,560
+Gujarat,Surat,Mahuva(Anaval),Other,32,2025-05-05,2025-06-12,560
+Gujarat,Surat,Mahuva(Anaval),Raspuri,32,2025-05-05,2025-06-12,560
+Gujarat,Surat,Mahuva(Anaval),Totapuri,25,2025-05-10,2025-06-07,565
+Gujarat,Surat,Songadh,Other,2,2025-05-12,2025-05-16,587
+Gujarat,Surendranagar,Vadhvan,Badami,41,2025-04-28,2025-06-30,542
+Gujarat,Surendranagar,Vadhvan,Keshar,10,2025-05-02,2025-07-17,525
+Gujarat,Surendranagar,Vadhvan,Raspuri,4,2025-04-25,2025-07-14,528
+Gujarat,Surendranagar,Vadhvan APMC,Badami,1,2026-07-09,2026-07-09,168
+Gujarat,Surendranagar,Vadhvan APMC,Keshar,4,2026-07-02,2026-07-11,166
+Gujarat,Vadodara(Baroda),Vadodara(Sayajipura),Other,316,2024-09-12,2025-08-13,498
+Gujarat,Valsad,Pardi,Keshar,30,2025-05-05,2025-06-13,559
+Gujarat,Valsad,Pardi,Other,30,2025-05-05,2025-06-13,559
+Gujarat,Valsad,Pardi,Raspuri,14,2025-05-23,2025-06-13,559
+Gujarat,Valsad,Pardi(Motavagachiya),Keshar,29,2025-05-05,2025-06-13,559
+Gujarat,Valsad,Pardi(Motavagachiya),Other,29,2025-05-05,2025-06-13,559
+Gujarat,Valsad,Pardi(Motavagachiya),Raspuri,13,2025-05-23,2025-06-13,559
+Gujarat,Valsad,Pardi(Rohinee),Keshar,29,2025-05-05,2025-06-13,559
+Gujarat,Valsad,Pardi(Rohinee),Other,29,2025-05-05,2025-06-13,559
+Gujarat,Valsad,Pardi(Rohinee),Raspuri,13,2025-05-23,2025-06-13,559
+Gujarat,Valsad,Pardi(Ugvada),Keshar,29,2025-05-05,2025-06-13,559
+Gujarat,Valsad,Pardi(Ugvada),Other,28,2025-05-05,2025-06-13,559
+Gujarat,Valsad,Pardi(Ugvada),Raspuri,12,2025-05-23,2025-06-13,559
+Gujarat,Valsad,Pardi(Vapi),Keshar,28,2025-05-05,2025-06-12,560
+Gujarat,Valsad,Pardi(Vapi),Other,28,2025-05-05,2025-06-12,560
+Gujarat,Valsad,Pardi(Vapi),Raspuri,12,2025-05-23,2025-06-12,560
+Gujarat,Valsad,Valsad,Hapus(Alphaso),32,2025-05-01,2025-06-04,568
+Gujarat,Valsad,Valsad,Keshar,36,2025-05-01,2025-06-07,565
+Gujarat,Valsad,Valsad,Langra,10,2025-05-25,2025-06-04,568
+Gujarat,Valsad,Valsad,Other,33,2025-05-01,2025-06-08,564
+Haryana,Ambala,Barara APMC,Other,1,2026-07-20,2026-07-20,157
+Haryana,Ambala,Naraingarh APMC,Mango,19,2026-07-02,2026-07-29,148
+Haryana,Ambala,Shahzadpur APMC,Langra,11,2026-07-02,2026-07-22,155
+Haryana,Bhiwani,Bhiwani APMC,Dusheri,3,2026-07-22,2026-07-24,153
+Haryana,Faridabad,Ballabhgarh APMC,Other,13,2026-07-02,2026-07-29,148
+Haryana,Faridabad,Faridabad APMC,Other,13,2026-07-02,2026-07-29,148
+Haryana,Fatehabad,Fatehabad APMC,Other,12,2026-07-02,2026-07-29,148
+Haryana,Gurgaon,Gurgaon APMC,Other,17,2026-07-08,2026-07-29,148
+Haryana,Gurgaon,Pataudi APMC,Other,8,2026-07-02,2026-07-29,148
+Haryana,Gurgaon,Sohna APMC,Other,6,2026-07-08,2026-07-21,156
+Haryana,Hissar,Barwala(Hisar) APMC,Other,19,2026-07-02,2026-07-29,148
+Haryana,Hissar,Hansi APMC,Other,21,2026-07-02,2026-07-29,148
+Haryana,Hissar,Uklana APMC,Other,16,2026-07-04,2026-07-29,148
+Haryana,Jhajar,Bahadurgarh APMC,Other,2,2026-07-16,2026-07-23,154
+Haryana,Jhajar,Jhajjar APMC,Other,12,2026-07-02,2026-07-29,148
+Haryana,Jind,Narwana APMC,Other,17,2026-07-02,2026-07-29,148
+Haryana,Jind,Safidon APMC,Other,15,2026-07-04,2026-07-28,149
+Haryana,Kaithal,Pundri APMC,Other,1,2026-07-23,2026-07-23,154
+Haryana,Karnal,Tarori APMC,Chausa,15,2026-07-09,2026-07-29,148
+Haryana,Karnal,Tarori APMC,Other,3,2026-07-02,2026-07-28,149
+Haryana,Kurukshetra,Ladwa APMC,Dusheri,14,2026-07-02,2026-07-29,148
+Haryana,Kurukshetra,Ladwa APMC,Other,4,2026-07-21,2026-07-24,153
+Haryana,Kurukshetra,Shahabad APMC,Other,20,2026-07-04,2026-07-29,148
+Haryana,Kurukshetra,Thanesar APMC,Other,14,2026-07-02,2026-07-29,148
+Haryana,Mahendragarh-Narnaul,Mohindergarh APMC,Other,8,2026-07-04,2026-07-29,148
+Haryana,Mahendragarh-Narnaul,Narnaul APMC,Mango,20,2026-07-02,2026-07-28,149
+Haryana,Mewat,FerozpurZirkha(Nagina) APMC,Other,2,2026-07-10,2026-07-17,160
+Haryana,Mewat,Punhana APMC,Other,9,2026-07-08,2026-07-29,148
+Haryana,Mewat,Tauru APMC,Other,8,2026-07-02,2026-07-29,148
+Haryana,Panipat,Panipat APMC,Other,18,2026-07-02,2026-07-29,148
+Haryana,Panipat,Samalkha APMC,Other,18,2026-07-02,2026-07-28,149
+Haryana,Rewari,Kosli APMC,Other,14,2026-07-08,2026-07-29,148
+Haryana,Rohtak,Meham APMC,Other,17,2026-07-04,2026-07-29,148
+Haryana,Rohtak,Rohtak APMC,Other,16,2026-07-04,2026-07-29,148
+Haryana,Rohtak,Sampla APMC,Other,13,2026-07-02,2026-07-29,148
+Haryana,Sirsa,Sirsa APMC,Other,10,2026-07-02,2026-07-29,148
+Haryana,Sirsa,kalanwali APMC,Other,3,2026-07-11,2026-07-28,149
+Haryana,Sonipat,Ganaur APMC,Other,16,2026-07-02,2026-07-29,148
+Haryana,Sonipat,Gohana APMC,Other,17,2026-07-02,2026-07-29,148
+Haryana,Sonipat,Sonepat APMC,Dusheri,9,2026-07-08,2026-07-28,149
+Haryana,Sonipat,Sonepat APMC,Langra,3,2026-07-23,2026-07-28,149
+Haryana,Sonipat,Sonepat APMC,Other,10,2026-07-02,2026-07-29,148
+Haryana,Sonipat,Sonepat APMC,Safeda,6,2026-07-08,2026-07-22,155
+Haryana,Sonipat,Sonepat(Kharkhoda) APMC,Other,15,2026-07-02,2026-07-29,148
+Haryana,Yamuna Nagar,Chhachrauli APMC,Other,8,2026-07-04,2026-07-29,148
+Haryana,Yamuna Nagar,Jagadhri APMC,Other,19,2026-07-02,2026-07-29,148
+Haryana,Yamuna Nagar,Radaur APMC,Other,10,2026-07-02,2026-07-29,148
+Haryana,Yamuna Nagar,Sadhaura APMC,Other,4,2026-07-02,2026-07-22,155
+Himachal Pradesh,Bilaspur,PMY Bilaspur,Other,17,2026-07-02,2026-07-29,148
+Himachal Pradesh,Chamba,PMY Chamba,Dusheri,17,2026-07-02,2026-07-29,148
+Himachal Pradesh,Chamba,PMY Chamba,Totapuri,1,2026-07-13,2026-07-13,164
+Himachal Pradesh,Hamirpur,PMY Hamirpur,Other,19,2026-07-02,2026-07-29,148
+Himachal Pradesh,Hamirpur,SMY Nadaun,Other,19,2026-07-02,2026-07-29,148
+Himachal Pradesh,Kangra,PMY Kangra,Dusheri,3,2026-07-18,2026-07-23,154
+Himachal Pradesh,Kangra,PMY Kangra,Other,16,2026-07-02,2026-07-29,148
+Himachal Pradesh,Kangra,PMY Kangra,Safeda,1,2026-07-14,2026-07-14,163
+Himachal Pradesh,Kangra,SMY Baijnath,Chausa,1,2026-07-08,2026-07-08,169
+Himachal Pradesh,Kangra,SMY Baijnath,Dusheri,9,2026-07-02,2026-07-28,149
+Himachal Pradesh,Kangra,SMY Baijnath,Other,1,2026-07-23,2026-07-23,154
+Himachal Pradesh,Kangra,SMY Baijnath,Safeda,4,2026-07-04,2026-07-13,164
+Himachal Pradesh,Kangra,SMY Jaisinghpur,Dusheri,5,2026-07-02,2026-07-23,154
+Himachal Pradesh,Kangra,SMY Jaisinghpur,Other,16,2026-07-02,2026-07-29,148
+Himachal Pradesh,Kangra,SMY Jaisinghpur,Totapuri,2,2026-07-02,2026-07-04,173
+Himachal Pradesh,Kangra,SMY Jassur,Dusheri,1,2026-07-14,2026-07-14,163
+Himachal Pradesh,Kangra,SMY Jassur,Other,6,2026-07-16,2026-07-28,149
+Himachal Pradesh,Kangra,SMY Jwalaji,Badami,2,2026-07-13,2026-07-14,163
+Himachal Pradesh,Kangra,SMY Nagrota Bagwan,Other,16,2026-07-02,2026-07-29,148
+Himachal Pradesh,Kangra,SMY Palampur,Dusheri,3,2026-07-02,2026-07-21,156
+Himachal Pradesh,Kangra,SMY Palampur,Other,20,2026-07-02,2026-07-29,148
+Himachal Pradesh,Kangra,SMY Palampur,Safeda,2,2026-07-02,2026-07-04,173
+Himachal Pradesh,Kangra,SMY Palampur,Totapuri,1,2026-07-21,2026-07-21,156
+Himachal Pradesh,Kullu,PMY Kullu,Other,16,2026-07-08,2026-07-29,148
+Himachal Pradesh,Kullu,SMY Bhuntar,Other,17,2026-07-02,2026-07-29,148
+Himachal Pradesh,Mandi,PMY Kangni Mandi,Dusheri,4,2026-07-22,2026-07-25,152
+Himachal Pradesh,Mandi,PMY Kangni Mandi,Other,12,2026-07-02,2026-07-29,148
+Himachal Pradesh,Mandi,SMY Dhanotu,Other,16,2026-07-02,2026-07-29,148
+Himachal Pradesh,Shimla,PMY Dhalli Shimla,Other,6,2026-07-08,2026-07-29,148
+Himachal Pradesh,Shimla,SMY Rampur,Other,8,2026-07-08,2026-07-27,150
+Himachal Pradesh,Shimla,SMY Rohroo,Other,18,2026-07-02,2026-07-29,148
+Himachal Pradesh,Sirmore,PMY Paonta Sahib,Dusheri,1,2026-07-02,2026-07-02,175
+Himachal Pradesh,Sirmore,PMY Paonta Sahib,Safeda,1,2026-07-02,2026-07-02,175
+Himachal Pradesh,Sirmore,SMY Nahan,Dusheri,1,2026-07-02,2026-07-02,175
+Himachal Pradesh,Solan,PMY Kather Solan,Other,17,2026-07-02,2026-07-29,148
+Himachal Pradesh,Solan,SMY Nalagarh,Other,18,2026-07-02,2026-07-28,149
+Himachal Pradesh,Una,PMY Una,Dusheri,19,2026-07-02,2026-07-29,148
+Himachal Pradesh,Una,PMY Una,Other,14,2026-07-13,2026-07-29,148
+Himachal Pradesh,Una,PMY Una,Safeda,6,2026-07-02,2026-07-14,163
+Himachal Pradesh,Una,SMY Santoshgarh,Dusheri,6,2026-07-02,2026-07-25,152
+Himachal Pradesh,Una,SMY Takarla,Other,17,2026-07-02,2026-07-29,148
+Jammu and Kashmir,Anantnag,Batengoo Anantnag (F&V),Other,1,2026-07-04,2026-07-04,173
+Jammu and Kashmir,Jammu,MAC F&V Market Narwal Jammu,Chausa,5,2026-07-24,2026-07-29,148
+Jammu and Kashmir,Jammu,MAC F&V Market Narwal Jammu,Dusheri,2,2026-07-24,2026-07-28,149
+Jammu and Kashmir,Jammu,MAC F&V Market Narwal Jammu,Langra,4,2026-07-25,2026-07-29,148
+Jammu and Kashmir,Jammu,MAC F&V Market Narwal Jammu,Totapuri,2,2026-07-24,2026-07-28,149
+Jammu and Kashmir,Jammu,Narwal Jammu (F&V),Chausa,9,2026-07-08,2026-07-23,154
+Jammu and Kashmir,Jammu,Narwal Jammu (F&V),Dusheri,10,2026-07-13,2026-07-23,154
+Jammu and Kashmir,Jammu,Narwal Jammu (F&V),Langra,9,2026-07-04,2026-07-23,154
+Jammu and Kashmir,Jammu,Narwal Jammu (F&V),Safeda,5,2026-07-13,2026-07-18,159
+Jammu and Kashmir,Jammu,Narwal Jammu (F&V),Totapuri,10,2026-07-09,2026-07-23,154
+Jammu and Kashmir,Kathua,Kathua (F&V),Dusheri,15,2026-07-02,2026-07-25,152
+Jammu and Kashmir,Kathua,Kathua (F&V),Safeda,2,2026-07-02,2026-07-04,173
+Jammu and Kashmir,Kathua,Kathua (F&V),Totapuri,11,2026-07-02,2026-07-18,159
+Jammu and Kashmir,Rajouri,Rajouri (Phaliana) (F&V),Chausa,8,2026-07-09,2026-07-28,149
+Jammu and Kashmir,Rajouri,Rajouri (Phaliana) (F&V),Dusheri,2,2026-07-08,2026-07-11,166
+Jammu and Kashmir,Rajouri,Rajouri (Phaliana) (F&V),Safeda,1,2026-07-27,2026-07-27,150
+Jammu and Kashmir,Rajouri,Rajouri (Phaliana) (F&V),Totapuri,8,2026-07-02,2026-07-29,148
+Jammu and Kashmir,Srinagar,Parimpore Srinagar (F&V),Dusheri,5,2026-07-09,2026-07-17,160
+Jammu and Kashmir,Srinagar,Parimpore Srinagar (F&V),Safeda,5,2026-07-09,2026-07-17,160
+Jammu and Kashmir,Srinagar,Parimpore Srinagar (F&V),Totapuri,5,2026-07-09,2026-07-17,160
+Karnataka,Bengaluru,"Binny Mill (F&V), Bengaluru APMC",Badami,5,2026-07-02,2026-07-14,163
+Karnataka,Bengaluru,"Binny Mill (F&V), Bengaluru APMC",Neelam,11,2026-07-02,2026-07-21,156
+Karnataka,Bengaluru,"Binny Mill (F&V), Bengaluru APMC",Totapuri,9,2026-07-02,2026-07-21,156
+Karnataka,Bengaluru,Binny Mill (FF&V) Bengaluru APMC,Neelam,5,2026-07-22,2026-07-28,149
+Karnataka,Bengaluru,Binny Mill (FF&V) Bengaluru APMC,Totapuri,5,2026-07-22,2026-07-28,149
+Karnataka,Davangere,Davangere APMC,Mango,14,2026-07-08,2026-07-29,148
+Karnataka,Kalaburagi,Kalaburagi APMC,Mango,2,2026-07-08,2026-07-10,167
+Karnataka,Kolar,Mulbagal APMC,Totapuri,2,2026-07-08,2026-07-11,166
+Karnataka,Mysuru,Mysuru APMC,Other,6,2026-07-08,2026-07-27,150
+Kerala,Alappuzha,Harippad,Other,96,2025-04-22,2025-08-14,497
+Kerala,Ernakulam,Piravam,Other,220,2024-08-16,2025-08-14,497
+Kerala,Idukki,Adimali,Other,85,2024-08-24,2025-08-06,505
+Kerala,Idukki,Kattappana,Other,184,2024-09-04,2025-08-14,497
+Kerala,Idukki,Kattappana Market,Other,27,2026-07-02,2026-07-27,150
+Kerala,Idukki,Munnar,Other,38,2024-11-09,2025-08-13,498
+Kerala,Idukki,Munnar Market,Other,1,2026-07-16,2026-07-16,161
+Kerala,Idukki,Thodupuzha,Other,111,2024-12-02,2025-04-25,608
+Kerala,Idukki,Thodupuzha Market,Other,2,2026-07-04,2026-07-19,158
+Kerala,Kollam,Chathanoor,Other,13,2025-07-03,2025-07-31,511
+Kerala,Kollam,Kollam,Other,256,2024-08-15,2025-08-13,498
+Kerala,Kollam,Kottarakkara,Other,170,2024-08-23,2025-08-13,498
+Kerala,Kollam,Nedumpaikulam VFPCK,Amrapali,11,2025-03-09,2025-06-01,571
+Kerala,Kollam,Punalur,Other,96,2024-09-25,2025-08-01,510
+Kerala,Kollam,Punalur VFPCK,Other,18,2025-03-09,2025-07-06,536
+Kerala,Kollam,Veliyam VFPCK,Other,63,2024-11-12,2025-08-09,502
+Kerala,Kottayam,AYMANAM VFPCK,Other,1,2025-06-13,2025-06-13,559
+Kerala,Kottayam,Mutholy VFPCK,Amrapali,1,2025-05-13,2025-05-13,590
+Kerala,Kottayam,Mutholy VFPCK,Other,1,2025-06-13,2025-06-13,559
+Kerala,Kottayam,Thalayolaparambu,Other,272,2024-08-16,2025-08-14,497
+Kerala,Kottayam,VAKATHANAM VFPCK,Other,2,2025-05-15,2025-05-16,587
+Kerala,Kozhikode(Calicut),Mukkom,Other,1,2024-10-03,2024-10-03,812
+Kerala,Malappuram,Kottakkal,Amrapali,199,2024-12-13,2025-08-14,497
+Kerala,Malappuram,Kottakkal Market,Neelam,2,2026-07-23,2026-07-24,153
+Kerala,Malappuram,Kottakkal Market,Other,2,2026-07-18,2026-07-25,152
+Kerala,Malappuram,Manjeri,Other,143,2024-08-16,2025-08-13,498
+Kerala,Malappuram,Manjeri Market,Other,7,2026-07-04,2026-07-29,148
+Kerala,Malappuram,Perinthalmanna,Other,7,2025-01-29,2025-02-15,677
+Kerala,Palakad,Koduvayoor,Other,342,2024-08-15,2025-08-14,497
+Kerala,Palakad,Kollengode,Other,289,2024-08-16,2025-08-13,498
+Kerala,Palakad,PERUMATTY VFPCK,Neelam,1,2025-06-06,2025-06-06,566
+Kerala,Palakad,PERUMATTY VFPCK,Other,5,2025-05-14,2025-06-01,571
+Kerala,Palakad,Palakkad,Other,65,2024-08-30,2025-08-12,499
+Kerala,Palakad,Palakkad Market,Other,4,2026-07-02,2026-07-10,167
+Kerala,Palakad,Pattambi,Other,313,2024-08-15,2025-08-14,497
+Kerala,Palakad,vadakarapathy,Badami,71,2024-08-19,2025-07-17,525
+Kerala,Palakad,vadakarapathy Market,Other,3,2026-07-02,2026-07-16,161
+Kerala,Pathanamthitta,Mezhuveli VFPCK,Other,11,2025-03-15,2025-06-18,554
+Kerala,Thirssur,Irinjalakkuda,Other,3,2025-01-08,2025-06-19,553
+Kerala,Thirssur,KODASSERY VFPCK,Other,1,2025-06-03,2025-06-03,569
+Kerala,Thirssur,Pariyaram VFPCK,Badami,3,2025-06-16,2025-06-25,547
+Kerala,Thirssur,VELOORKKARA VFPCK,Other,1,2025-07-08,2025-07-08,534
+Kerala,Thiruvananthapuram,Balarampuram,Amrapali,171,2025-01-05,2025-08-12,499
+Madhya Pradesh,Bhopal,Bhopal(F&V),Other,73,2025-05-01,2025-08-11,500
+Madhya Pradesh,Bhopal,Bhopal(F&V) APMC,Other,1,2026-07-15,2026-07-15,162
+Madhya Pradesh,Burhanpur,Burhanpur(F&V) APMC,Badami,8,2026-07-02,2026-07-23,154
+Madhya Pradesh,Gwalior,Lashkar(F&V),Dusheri,23,2025-06-04,2025-07-15,527
+Madhya Pradesh,Gwalior,Lashkar(F&V),Other,28,2025-04-08,2025-07-29,513
+Madhya Pradesh,Gwalior,Lashkar(F&V) APMC,Dusheri,1,2026-07-13,2026-07-13,164
+Madhya Pradesh,Gwalior,Lashkar(F&V) APMC,Other,2,2026-07-14,2026-07-24,153
+Madhya Pradesh,Harda,Harda(F&V) APMC,Badami,1,2026-07-23,2026-07-23,154
+Madhya Pradesh,Harda,Harda(F&V) APMC,Neelam,10,2026-07-13,2026-07-29,148
+Madhya Pradesh,Harda,Harda(F&V) APMC,Totapuri,3,2026-07-04,2026-07-22,155
+Madhya Pradesh,Harda,Timarni(F&V),Dusheri,15,2025-06-07,2025-07-09,533
+Madhya Pradesh,Hoshangabad,Hoshangabad(F&V),Other,15,2025-06-13,2025-07-07,535
+Madhya Pradesh,Indore,Indore(F&V),Other,121,2025-04-04,2025-08-12,499
+Madhya Pradesh,Indore,Indore(F&V) APMC,Other,18,2026-07-02,2026-07-29,148
+Madhya Pradesh,Jhabua,Petlawad(F&V),Badami,1,2025-06-24,2025-06-24,548
+Madhya Pradesh,Katni,Katni(F&V) APMC,Other,1,2026-07-29,2026-07-29,148
+Madhya Pradesh,Morena,Morena APMC,Other,9,2026-07-02,2026-07-20,157
+Madhya Pradesh,Morena,Morena(F&V) APMC,Dusheri,1,2026-07-15,2026-07-15,162
+Madhya Pradesh,Rewa,Rewa(F&V),Badami,3,2025-05-28,2025-06-13,559
+Madhya Pradesh,Rewa,Rewa(F&V),Dusheri,19,2025-06-02,2025-08-02,509
+Madhya Pradesh,Rewa,Rewa(F&V) APMC,Dusheri,3,2026-07-13,2026-07-27,150
+Madhya Pradesh,Sagar,Sagar(F&V),Badami,1,2025-06-06,2025-06-06,566
+Madhya Pradesh,Sagar,Sagar(F&V),Other,81,2025-04-05,2025-07-29,513
+Madhya Pradesh,Sagar,Sagar(F&V) APMC,Other,8,2026-07-02,2026-07-28,149
+Madhya Pradesh,Satna,Satna(F&V) APMC,Dusheri,5,2026-07-11,2026-07-26,151
+Madhya Pradesh,Sehore,Sehore(F&V) APMC,Badami,12,2026-07-04,2026-07-28,149
+Madhya Pradesh,Sehore,Sehore(F&V) APMC,Neelam,1,2026-07-29,2026-07-29,148
+Madhya Pradesh,Sehore,Sehore(F&V) APMC,Safeda,1,2026-07-24,2026-07-24,153
+Madhya Pradesh,Sheopur,Sheopurkalan(F&V),Badami,15,2025-05-06,2025-06-07,565
+Madhya Pradesh,Sheopur,Sheopurkalan(F&V),Chausa,6,2025-07-04,2025-07-25,517
+Madhya Pradesh,Sheopur,Sheopurkalan(F&V),Dusheri,35,2025-05-31,2025-07-29,513
+Madhya Pradesh,Sheopur,Sheopurkalan(F&V),Other,14,2025-04-18,2025-07-24,518
+Madhya Pradesh,Sheopur,Sheopurkalan(F&V) APMC,Dusheri,4,2026-07-02,2026-07-17,160
+Madhya Pradesh,Sheopur,Sheopurkalan(F&V) APMC,Other,8,2026-07-13,2026-07-24,153
+Madhya Pradesh,Shivpuri,Karera(F&V) APMC,Dusheri,1,2026-07-02,2026-07-02,175
+Madhya Pradesh,Singroli,Singroli(F&V),Other,8,2025-05-28,2025-07-09,533
+Madhya Pradesh,Ujjain,Ujjain(F&V) APMC,Badami,3,2026-07-04,2026-07-25,152
+Maharashtra,Ahilyanagar,Ahilyanagar APMC,Totapuri,7,2026-07-04,2026-07-28,149
+Maharashtra,Ahilyanagar,Rahata APMC,Other,1,2026-07-28,2026-07-28,149
+Maharashtra,Ahilyanagar,Shrirampur APMC,Other,17,2026-07-02,2026-07-29,148
+Maharashtra,Amarawati,Amrawati(Frui & Veg. Market) APMC,Totapuri,16,2026-07-02,2026-07-28,149
+Maharashtra,Chandrapur,Chandrapur(Ganjwad) APMC,Other,10,2026-07-02,2026-07-25,152
+Maharashtra,Chattrapati Sambhajinagar,Chattrapati Sambhajinagar APMC,Other,18,2026-07-02,2026-07-28,149
+Maharashtra,Jalgaon,Bhusaval APMC,Other,4,2026-07-17,2026-07-23,154
+Maharashtra,Jalgaon,Jalgaon APMC,Other,7,2026-07-02,2026-07-23,154
+Maharashtra,Mumbai,Mumbai- Fruit Market APMC,Other,15,2026-07-02,2026-07-29,148
+Maharashtra,Nagpur,HINGNA - APMC,Other,3,2026-07-04,2026-07-15,162
+Maharashtra,Nagpur,Kamthi APMC,Other,1,2026-07-10,2026-07-10,167
+Maharashtra,Nagpur,Nagpur APMC,Other,21,2026-07-02,2026-07-29,148
+Maharashtra,Nagpur,Nagpur APMC,Totapuri,9,2026-07-02,2026-07-16,161
+Maharashtra,Nashik,Nasik APMC,Other,12,2026-07-02,2026-07-28,149
+Maharashtra,Nashik,Nasik APMC,Totapuri,4,2026-07-20,2026-07-25,152
+Maharashtra,Palghar,Kalyan APMC,Totapuri,4,2026-07-10,2026-07-29,148
+Maharashtra,Pune,Pune(Moshi) APMC,Other,18,2026-07-02,2026-07-28,149
+Maharashtra,Sangli,"Sangli(Phale, Bhajipala Market) APMC",Totapuri,18,2026-07-02,2026-07-29,148
+Maharashtra,Solapur,Akluj APMC,Other,13,2026-07-02,2026-07-25,152
+Maharashtra,Solapur,SHRI.SIDDHESHWAR APMC,Other,16,2026-07-02,2026-07-28,149
+Odisha,Angul,Pallahara APMC,Other,1,2026-07-14,2026-07-14,163
+Odisha,Angul,Talcher APMC,Other,1,2026-07-08,2026-07-08,169
+Odisha,Gajapati,Kasinagar APMC,Badami,16,2026-07-02,2026-07-29,148
+Odisha,Gajapati,Parlakhemundi APMC,Badami,1,2026-07-11,2026-07-11,166
+Odisha,Mayurbhanja,Narasinghpur APMC,Amrapali,22,2026-07-02,2026-07-29,148
+Odisha,Mayurbhanja,Narasinghpur APMC,Langra,22,2026-07-02,2026-07-29,148
+Odisha,Sundergarh,Bonai APMC,Other,2,2026-07-15,2026-07-17,160
+Punjab,Amritsar,Amritsar(Amritsar Mewa Mandi),Other,77,2024-08-15,2025-08-13,498
+Punjab,Barnala,Barnala,Other,29,2024-08-15,2025-06-26,546
+Punjab,Bhatinda,Bathinda,Other,59,2024-08-16,2025-08-14,497
+Punjab,Bhatinda,Bathinda APMC,Other,13,2026-07-02,2026-07-29,148
+Punjab,Bhatinda,Bhagta Bhai Ka,Other,25,2024-08-15,2025-08-14,497
+Punjab,Bhatinda,Bhagta Bhai Ka APMC,Other,11,2026-07-02,2026-07-29,148
+Punjab,Bhatinda,Maur,Other,2,2025-07-15,2025-07-16,526
+Punjab,Bhatinda,Raman,Other,84,2025-05-09,2025-08-14,497
+Punjab,Bhatinda,Raman APMC,Other,3,2026-07-15,2026-07-28,149
+Punjab,Bhatinda,Rampuraphul(Nabha Mandi),Other,67,2025-05-18,2025-08-11,500
+Punjab,Bhatinda,Rampuraphul(Nabha Mandi) APMC,Other,9,2026-07-11,2026-07-29,148
+Punjab,Bhatinda,Talwandi Sabo,Other,30,2025-04-28,2025-07-31,511
+Punjab,Bhatinda,Talwandi Sabo APMC,Other,3,2026-07-02,2026-07-24,153
+Punjab,Faridkot,Faridkot,Dusheri,8,2024-08-15,2025-07-14,528
+Punjab,Fatehgarh,Bassi Pathana,Other,2,2024-08-16,2025-06-23,549
+Punjab,Fatehgarh,Bassi Pathana,Safeda,15,2025-04-12,2025-06-21,551
+Punjab,Fatehgarh,Bassi Pathana APMC,Chausa,2,2026-07-02,2026-07-13,164
+Punjab,Fatehgarh,Bassi Pathana APMC,Other,2,2026-07-22,2026-07-28,149
+Punjab,Fatehgarh,Bassi Pathana APMC,Safeda,1,2026-07-11,2026-07-11,166
+Punjab,Fatehgarh,Sirhind,Other,41,2024-08-15,2025-08-09,502
+Punjab,Fatehgarh,Sirhind APMC,Dusheri,2,2026-07-24,2026-07-25,152
+Punjab,Fatehgarh,Sirhind APMC,Langra,1,2026-07-24,2026-07-24,153
+Punjab,Fatehgarh,Sirhind APMC,Safeda,1,2026-07-25,2026-07-25,152
+Punjab,Fazilka,Abohar,Other,40,2024-08-16,2025-08-01,510
+Punjab,Fazilka,Fazilka,Other,124,2024-08-15,2025-08-14,497
+Punjab,Fazilka,Fazilka APMC,Other,16,2026-07-02,2026-07-29,148
+Punjab,Fazilka,Jalalabad,Other,128,2024-08-15,2025-08-14,497
+Punjab,Fazilka,Jalalabad APMC,Other,16,2026-07-08,2026-07-29,148
+Punjab,Ferozpur,Ferozepur Cantt. APMC,Other,4,2026-07-10,2026-07-29,148
+Punjab,Ferozpur,Firozepur City,Other,95,2024-08-20,2025-08-13,498
+Punjab,Ferozpur,Firozepur City APMC,Dusheri,1,2026-07-29,2026-07-29,148
+Punjab,Ferozpur,Firozepur City APMC,Other,1,2026-07-28,2026-07-28,149
+Punjab,Ferozpur,Guru Har Sahai,Dusheri,15,2024-08-21,2025-07-16,526
+Punjab,Ferozpur,Guru Har Sahai,Other,13,2024-08-15,2025-08-06,505
+Punjab,Ferozpur,Zira,Other,90,2024-08-17,2025-07-31,511
+Punjab,Ferozpur,Zira APMC,Chausa,13,2026-07-10,2026-07-29,148
+Punjab,Gurdaspur,Batala,Other,5,2025-04-04,2025-06-12,560
+Punjab,Gurdaspur,Dinanagar,Dusheri,30,2025-04-23,2025-07-14,528
+Punjab,Gurdaspur,Dinanagar,Totapuri,7,2025-05-13,2025-06-14,558
+Punjab,Gurdaspur,Dinanagar APMC,Dusheri,6,2026-07-02,2026-07-18,159
+Punjab,Gurdaspur,Dinanagar APMC,Other,3,2026-07-08,2026-07-28,149
+Punjab,Gurdaspur,Gurdaspur,Other,86,2024-08-15,2025-08-14,497
+Punjab,Gurdaspur,Gurdaspur APMC,Other,12,2026-07-02,2026-07-29,148
+Punjab,Gurdaspur,Quadian APMC,Other,15,2026-07-08,2026-07-25,152
+Punjab,Gurdaspur,Quadian APMC,Safeda,2,2026-07-02,2026-07-04,173
+Punjab,Hoshiarpur,Dasuya,Other,3,2025-04-03,2025-04-09,624
+Punjab,Hoshiarpur,Dasuya APMC,Other,1,2026-07-28,2026-07-28,149
+Punjab,Hoshiarpur,Garh Shankar,Other,109,2024-08-16,2025-08-11,500
+Punjab,Hoshiarpur,Garh Shankar APMC,Dusheri,1,2026-07-23,2026-07-23,154
+Punjab,Hoshiarpur,Garh Shankar APMC,Other,15,2026-07-02,2026-07-29,148
+Punjab,Hoshiarpur,Garh Shankar(Mahalpur),Dusheri,14,2025-04-25,2025-07-31,511
+Punjab,Hoshiarpur,Garh Shankar(Mahalpur),Safeda,25,2024-08-16,2025-07-22,520
+Punjab,Hoshiarpur,Garh Shankar(Mahalpur) APMC,Dusheri,11,2026-07-10,2026-07-29,148
+Punjab,Hoshiarpur,Mukerian APMC,Dusheri,9,2026-07-10,2026-07-27,150
+Punjab,Hoshiarpur,Mukerian(Talwara),Dusheri,15,2025-06-24,2025-07-21,521
+Punjab,Hoshiarpur,Mukerian(Talwara),Other,21,2024-08-17,2025-07-21,521
+Punjab,Hoshiarpur,Mukerian(Talwara),Safeda,8,2025-05-02,2025-06-25,547
+Punjab,Hoshiarpur,Mukerian(Talwara) APMC,Dusheri,4,2026-07-11,2026-07-16,161
+Punjab,Hoshiarpur,Tanda Urmur,Other,42,2025-04-23,2025-07-22,520
+Punjab,Hoshiarpur,Tanda Urmur APMC,Other,12,2026-07-02,2026-07-24,153
+Punjab,Hoshiarpur,Tanda Urmur APMC,Safeda,3,2026-07-02,2026-07-09,168
+Punjab,Hoshiarpur,Tanda Urmur APMC,Totapuri,18,2026-07-08,2026-07-29,148
+Punjab,Jalandhar,Adampur APMC,Dusheri,2,2026-07-02,2026-07-14,163
+Punjab,Jalandhar,Bhogpur,Other,1,2025-07-18,2025-07-18,524
+Punjab,Jalandhar,Jalandhar City(Jalandhar),Other,135,2024-08-15,2025-08-14,497
+Punjab,Jalandhar,Jalandhar City(Jalandhar) APMC,Other,17,2026-07-02,2026-07-29,148
+Punjab,Jalandhar,Nakodar,Other,2,2025-06-23,2025-06-24,548
+Punjab,Ludhiana,Doraha APMC,Badami,7,2026-07-15,2026-07-25,152
+Punjab,Ludhiana,Jagraon,Other,56,2024-08-19,2025-07-03,539
+Punjab,Ludhiana,Jagraon APMC,Dusheri,1,2026-07-27,2026-07-27,150
+Punjab,Ludhiana,Khanna,Other,66,2024-08-15,2025-08-14,497
+Punjab,Ludhiana,Khanna APMC,Dusheri,7,2026-07-15,2026-07-29,148
+Punjab,Ludhiana,Khanna APMC,Other,1,2026-07-16,2026-07-16,161
+Punjab,Ludhiana,Khanna APMC,Safeda,12,2026-07-02,2026-07-28,149
+Punjab,Ludhiana,Ludhiana,Other,133,2024-08-15,2025-08-14,497
+Punjab,Ludhiana,Ludhiana APMC,Other,21,2026-07-02,2026-07-29,148
+Punjab,Ludhiana,Raikot APMC,Chausa,11,2026-07-08,2026-07-29,148
+Punjab,Ludhiana,Raikot APMC,Dusheri,1,2026-07-02,2026-07-02,175
+Punjab,Mansa,Budalada,Other,75,2024-08-15,2025-08-10,501
+Punjab,Mansa,Budalada APMC,Other,1,2026-07-26,2026-07-26,151
+Punjab,Mansa,Mansa,Other,109,2024-08-28,2025-08-14,497
+Punjab,Mansa,Mansa APMC,Other,8,2026-07-13,2026-07-29,148
+Punjab,Moga,Baghapurana,Badami,9,2025-05-23,2025-08-04,507
+Punjab,Moga,Baghapurana APMC,Dusheri,8,2026-07-16,2026-07-28,149
+Punjab,Moga,Moga,Other,20,2024-08-19,2025-07-30,512
+Punjab,Mohali,Banur,Other,87,2024-08-15,2025-08-14,497
+Punjab,Mohali,Banur APMC,Other,6,2026-07-10,2026-07-29,148
+Punjab,Mohali,Kharar,Other,83,2024-08-15,2025-07-31,511
+Punjab,Mohali,Kharar APMC,Other,14,2026-07-02,2026-07-29,148
+Punjab,Mohali,Kurali,Other,34,2025-05-22,2025-07-29,513
+Punjab,Muktsar,Bariwala,Dusheri,20,2025-06-11,2025-08-11,500
+Punjab,Muktsar,Bariwala,Other,4,2024-08-19,2025-06-03,569
+Punjab,Muktsar,Bariwala,Safeda,5,2025-06-11,2025-07-19,523
+Punjab,Muktsar,Giddarbaha,Other,5,2025-05-26,2025-07-10,532
+Punjab,Muktsar,Malout,Other,104,2024-08-15,2025-08-12,499
+Punjab,Muktsar,Muktsar,Dusheri,59,2024-08-16,2025-08-01,510
+Punjab,Muktsar,Muktsar APMC,Other,4,2026-07-02,2026-07-29,148
+Punjab,Nawanshahr,Banga,Other,13,2024-08-15,2024-09-04,841
+Punjab,Nawanshahr,Banga APMC,Other,1,2026-07-27,2026-07-27,150
+Punjab,Nawanshahr,Nawan Shahar(Subzi Mandi),Dusheri,2,2025-07-16,2025-07-17,525
+Punjab,Nawanshahr,Nawan Shahar(Subzi Mandi),Other,130,2024-08-20,2025-08-09,502
+Punjab,Nawanshahr,Nawan Shahar(Subzi Mandi) APMC,Dusheri,6,2026-07-02,2026-07-21,156
+Punjab,Nawanshahr,Nawan Shahar(Subzi Mandi) APMC,Other,12,2026-07-08,2026-07-29,148
+Punjab,Pathankot,Pathankot,Other,38,2025-04-04,2025-08-12,499
+Punjab,Patiala,Dudhansadhan,Other,8,2024-08-22,2025-07-08,534
+Punjab,Patiala,Dudhansadhan APMC,Other,1,2026-07-29,2026-07-29,148
+Punjab,Patiala,Nabha,Other,112,2024-08-15,2025-08-14,497
+Punjab,Patiala,Nabha APMC,Other,14,2026-07-02,2026-07-29,148
+Punjab,Patiala,Patiala,Other,71,2025-04-03,2025-08-14,497
+Punjab,Patiala,Patiala APMC,Other,12,2026-07-02,2026-07-29,148
+Punjab,Patiala,Patran,Other,124,2024-08-15,2025-08-14,497
+Punjab,Patiala,Patran APMC,Other,14,2026-07-02,2026-07-29,148
+Punjab,Patiala,Rajpura,Other,176,2024-08-15,2025-08-14,497
+Punjab,Patiala,Rajpura APMC,Chausa,4,2026-07-19,2026-07-29,148
+Punjab,Patiala,Rajpura APMC,Dusheri,13,2026-07-02,2026-07-29,148
+Punjab,Patiala,Rajpura APMC,Langra,3,2026-07-08,2026-07-25,152
+Punjab,Patiala,Rajpura APMC,Safeda,7,2026-07-11,2026-07-29,148
+Punjab,Patiala,Samana,Dusheri,50,2025-04-24,2025-08-09,502
+Punjab,Patiala,Samana,Langra,1,2025-07-29,2025-07-29,513
+Punjab,Ropar (Rupnagar),Chamkaur Sahib,Other,94,2024-08-20,2025-08-08,503
+Punjab,Ropar (Rupnagar),Chamkaur Sahib APMC,Other,7,2026-07-02,2026-07-29,148
+Punjab,Ropar (Rupnagar),Morinda,Dusheri,37,2025-04-07,2025-08-04,507
+Punjab,Ropar (Rupnagar),Morinda,Safeda,3,2025-04-29,2025-07-04,538
+Punjab,Ropar (Rupnagar),Morinda APMC,Dusheri,2,2026-07-08,2026-07-28,149
+Punjab,Ropar (Rupnagar),Morinda APMC,Other,3,2026-07-02,2026-07-29,148
+Punjab,Ropar (Rupnagar),Ropar,Dusheri,39,2025-04-22,2025-08-01,510
+Punjab,Ropar (Rupnagar),Ropar,Keshar,5,2025-05-27,2025-07-11,531
+Punjab,Ropar (Rupnagar),Ropar,Langra,34,2025-06-12,2025-08-05,506
+Punjab,Ropar (Rupnagar),Ropar,Other,27,2024-08-15,2025-08-11,500
+Punjab,Ropar (Rupnagar),Ropar,Safeda,77,2025-04-11,2025-08-04,507
+Punjab,Ropar (Rupnagar),Ropar,Totapuri,46,2025-05-09,2025-07-18,524
+Punjab,Ropar (Rupnagar),Ropar APMC,Dusheri,13,2026-07-02,2026-07-27,150
+Punjab,Ropar (Rupnagar),Ropar APMC,Langra,13,2026-07-02,2026-07-27,150
+Punjab,Ropar (Rupnagar),Ropar APMC,Safeda,13,2026-07-02,2026-07-27,150
+Punjab,Ropar (Rupnagar),Ropar APMC,Totapuri,9,2026-07-13,2026-07-27,150
+Punjab,Sangrur,Ahmedgarh,Badami,6,2024-12-18,2025-07-23,519
+Punjab,Sangrur,Ahmedgarh APMC,Badami,2,2026-07-28,2026-07-29,148
+Punjab,Sangrur,Bhawanigarh,Other,124,2024-08-15,2025-08-13,498
+Punjab,Sangrur,Bhawanigarh APMC,Other,9,2026-07-13,2026-07-28,149
+Punjab,Sangrur,Dhuri,Other,54,2024-08-21,2025-07-24,518
+Punjab,Sangrur,Dhuri,Safeda,32,2025-04-18,2025-07-01,541
+Punjab,Sangrur,Dhuri APMC,Dusheri,11,2026-07-02,2026-07-28,149
+Punjab,Sangrur,Dhuri APMC,Safeda,3,2026-07-08,2026-07-23,154
+Punjab,Sangrur,Lehra Gaga,Other,86,2024-08-15,2025-08-14,497
+Punjab,Sangrur,Lehra Gaga APMC,Other,5,2026-07-14,2026-07-25,152
+Punjab,Sangrur,Malerkotla,Badami,8,2024-08-15,2024-09-09,836
+Punjab,Sangrur,Malerkotla APMC,Other,1,2026-07-28,2026-07-28,149
+Punjab,Sangrur,Sangrur,Other,1,2025-04-01,2025-04-01,632
+Punjab,Sangrur,Sangrur APMC,Dusheri,2,2026-07-28,2026-07-29,148
+Punjab,Sangrur,Sunam,Dusheri,2,2024-08-15,2025-07-05,537
+Punjab,Sangrur,Sunam,Other,50,2024-08-16,2025-08-11,500
+Punjab,Sangrur,Sunam APMC,Other,2,2026-07-27,2026-07-28,149
+Punjab,Tarntaran,Patti,Other,5,2025-06-14,2025-06-29,543
+Punjab,Tarntaran,Patti APMC,Other,15,2026-07-08,2026-07-29,148
+Punjab,kapurthala,Phagwara,Other,92,2024-08-15,2025-08-06,505
+Rajasthan,Ajmer,Ajmer(F&V),Other,169,2024-08-15,2025-08-14,497
+Rajasthan,Ajmer,Ajmer(F&V) APMC,Other,7,2026-07-16,2026-07-28,149
+Rajasthan,Alwar,Alwar (F&V),Other,120,2024-08-15,2025-08-13,498
+Rajasthan,Bikaner,Bikaner (F&V),Other,86,2024-08-19,2025-08-06,505
+Rajasthan,Bikaner,Bikaner (F&V) APMC,Other,1,2026-07-20,2026-07-20,157
+Rajasthan,Bikaner,Nokha,Other,2,2025-05-08,2025-05-13,590
+Rajasthan,Chittorgarh,Chittorgarh APMC,Other,1,2026-07-17,2026-07-17,160
+Rajasthan,Ganganagar,Sriganganagar (F&V),Other,183,2024-08-15,2025-08-14,497
+Rajasthan,Ganganagar,Sriganganagar (F&V) APMC,Amrapali,16,2026-07-02,2026-07-29,148
+Rajasthan,Ganganagar,Sriganganagar (F&V) APMC,Dusheri,5,2026-07-08,2026-07-13,164
+Rajasthan,Jaipur,Jaipur (F&V),Badami,75,2024-08-22,2025-08-14,497
+Rajasthan,Jaipur,Jaipur (F&V) APMC,Other,12,2026-07-02,2026-07-24,153
+Rajasthan,Jaipur Rural,Chomu (F&V),Other,9,2025-04-22,2025-07-04,538
+Rajasthan,Jalore,Jalore,Badami,1,2025-04-19,2025-04-19,614
+Rajasthan,Jalore,Jalore,Other,3,2025-04-30,2025-06-05,567
+Rajasthan,Jodhpur,Jodhpur (F&V),Badami,94,2025-03-10,2025-07-17,525
+Rajasthan,Jodhpur,Jodhpur (F&V),Hapus(Alphaso),48,2025-03-28,2025-06-25,547
+Rajasthan,Jodhpur,Jodhpur (F&V),Keshar,48,2025-04-21,2025-07-01,541
+Rajasthan,Jodhpur,Jodhpur (F&V),Langra,92,2024-08-20,2025-08-11,500
+Rajasthan,Jodhpur,Jodhpur (F&V),Other,2,2025-04-28,2025-06-11,561
+Rajasthan,Jodhpur,Jodhpur (F&V) APMC,Badami,13,2026-07-02,2026-07-27,150
+Rajasthan,Jodhpur,Jodhpur (F&V) APMC,Langra,12,2026-07-02,2026-07-24,153
+Rajasthan,Jodhpur,Jodhpur (F&V) APMC,Other,1,2026-07-28,2026-07-28,149
+Rajasthan,Kota,Kota (F&V),Other,116,2024-08-20,2025-08-14,497
+Rajasthan,Kota,Kota (F&V) APMC,Other,6,2026-07-08,2026-07-29,148
+Rajasthan,Udaipur,Udaipur (F&V),Other,106,2024-08-15,2025-08-11,500
+Rajasthan,Udaipur,Udaipur (F&V) APMC,Other,14,2026-07-02,2026-07-28,149
+Tamil Nadu,Chengalpattu,Guduvancheri(Uzhavar Sandhai ),Neelam,6,2026-07-21,2026-07-29,148
+Tamil Nadu,Chengalpattu,Guduvancheri(Uzhavar Sandhai ),Other,12,2026-07-02,2026-07-17,160
+Tamil Nadu,Chengalpattu,Jameenrayapettai(Uzhavar Sandhai ),Neelam,9,2026-07-18,2026-07-29,148
+Tamil Nadu,Chengalpattu,Jameenrayapettai(Uzhavar Sandhai ),Other,13,2026-07-02,2026-07-21,156
+Tamil Nadu,Chengalpattu,Medavakkam(Uzhavar Sandhai ),Safeda,20,2026-07-08,2026-07-29,148
+Tamil Nadu,Chengalpattu,Nanganallur(Uzhavar Sandhai ),Neelam,19,2026-07-08,2026-07-29,148
+Tamil Nadu,Chengalpattu,Nanganallur(Uzhavar Sandhai ),Other,2,2026-07-02,2026-07-04,173
+Tamil Nadu,Chengalpattu,Nanganallur(Uzhavar Sandhai ),Safeda,2,2026-07-18,2026-07-21,156
+Tamil Nadu,Chengalpattu,Pallavaram(Uzhavar Sandhai ),Neelam,4,2026-07-17,2026-07-25,152
+Tamil Nadu,Chengalpattu,Pallavaram(Uzhavar Sandhai ),Other,12,2026-07-02,2026-07-26,151
+Tamil Nadu,Coimbatore,Kurichi(Uzhavar Sandhai ),Neelam,20,2026-07-02,2026-07-29,148
+Tamil Nadu,Coimbatore,Kurichi(Uzhavar Sandhai ),Other,5,2026-07-14,2026-07-27,150
+Tamil Nadu,Coimbatore,Mettupalayam(Uzhavar Sandhai ),Safeda,25,2026-07-02,2026-07-29,148
+Tamil Nadu,Coimbatore,Pollachi(Uzhavar Sandhai ),Safeda,13,2026-07-02,2026-07-17,160
+Tamil Nadu,Coimbatore,RSPuram(Uzhavar Sandhai ),Neelam,25,2026-07-02,2026-07-29,148
+Tamil Nadu,Coimbatore,Singanallur(Uzhavar Sandhai ),Other,1,2026-07-09,2026-07-09,168
+Tamil Nadu,Coimbatore,Singanallur(Uzhavar Sandhai ),Safeda,22,2026-07-02,2026-07-29,148
+Tamil Nadu,Coimbatore,Sundarapuram(Uzhavar Sandhai ),Neelam,20,2026-07-02,2026-07-29,148
+Tamil Nadu,Coimbatore,Sundarapuram(Uzhavar Sandhai ),Other,5,2026-07-14,2026-07-27,150
+Tamil Nadu,Coimbatore,Udumalpet APMC,Neelam,1,2026-07-12,2026-07-12,165
+Tamil Nadu,Coimbatore,Udumalpet APMC,Other,1,2026-07-05,2026-07-05,172
+Tamil Nadu,Coimbatore,Vadavalli(Uzhavar Sandhai ),Safeda,25,2026-07-02,2026-07-29,148
+Tamil Nadu,Cuddalore,Cuddalore(Uzhavar Sandhai ),Safeda,24,2026-07-02,2026-07-29,148
+Tamil Nadu,Cuddalore,Panruti(Uzhavar Sandhai ),Safeda,5,2026-07-20,2026-07-29,148
+Tamil Nadu,Cuddalore,Vadalur(Uzhavar Sandhai ),Neelam,11,2026-07-02,2026-07-26,151
+Tamil Nadu,Dharmapuri,AJattihalli(Uzhavar Sandhai ),Neelam,14,2026-07-02,2026-07-24,153
+Tamil Nadu,Dharmapuri,AJattihalli(Uzhavar Sandhai ),Safeda,5,2026-07-22,2026-07-27,150
+Tamil Nadu,Dharmapuri,Dharmapuri(Uzhavar Sandhai ),Safeda,25,2026-07-02,2026-07-29,148
+Tamil Nadu,Dharmapuri,Harur(Uzhavar Sandhai ),Other,18,2026-07-04,2026-07-27,150
+Tamil Nadu,Dharmapuri,Karimangalam(Uzhavar Sandhai),Safeda,22,2026-07-02,2026-07-26,151
+Tamil Nadu,Dharmapuri,Palacode(Uzhavar Sandhai ),Neelam,13,2026-07-04,2026-07-26,151
+Tamil Nadu,Dharmapuri,Palacode(Uzhavar Sandhai ),Safeda,8,2026-07-02,2026-07-24,153
+Tamil Nadu,Dharmapuri,Pennagaram(Uzhavar Sandhai ),Safeda,25,2026-07-02,2026-07-29,148
+Tamil Nadu,Dindigul,Chinnalapatti(Uzhavar Sandhai ),Malgoa,1,2026-07-22,2026-07-22,155
+Tamil Nadu,Dindigul,Chinnalapatti(Uzhavar Sandhai ),Neelam,11,2026-07-02,2026-07-29,148
+Tamil Nadu,Dindigul,Chinnalapatti(Uzhavar Sandhai ),Safeda,13,2026-07-04,2026-07-28,149
+Tamil Nadu,Dindigul,Dindigul(Uzhavar Sandhai ),Safeda,24,2026-07-02,2026-07-29,148
+Tamil Nadu,Dindigul,Palani(Uzhavar Sandhai ),Neelam,19,2026-07-08,2026-07-29,148
+Tamil Nadu,Dindigul,Palani(Uzhavar Sandhai ),Other,1,2026-07-02,2026-07-02,175
+Tamil Nadu,Erode,Periyar Nagar(Uzhavar Sandhai ),Neelam,15,2026-07-09,2026-07-29,148
+Tamil Nadu,Erode,Periyar Nagar(Uzhavar Sandhai ),Other,1,2026-07-02,2026-07-02,175
+Tamil Nadu,Erode,Periyar Nagar(Uzhavar Sandhai ),Safeda,9,2026-07-04,2026-07-25,152
+Tamil Nadu,Erode,Perundurai(Uzhavar Sandhai ),Neelam,1,2026-07-25,2026-07-25,152
+Tamil Nadu,Erode,Perundurai(Uzhavar Sandhai ),Other,1,2026-07-04,2026-07-04,173
+Tamil Nadu,Erode,Perundurai(Uzhavar Sandhai ),Safeda,19,2026-07-02,2026-07-26,151
+Tamil Nadu,Erode,Sampath Nagar(Uzhavar Sandhai ),Safeda,24,2026-07-02,2026-07-29,148
+Tamil Nadu,Kallakuruchi,Kallakurichi(Uzhavar Sandhai ),Neelam,2,2026-07-13,2026-07-28,149
+Tamil Nadu,Kallakuruchi,Kallakurichi(Uzhavar Sandhai ),Other,23,2026-07-02,2026-07-29,148
+Tamil Nadu,Kallakuruchi,Sankarapuram(Uzhavar Sandhai ),Neelam,19,2026-07-05,2026-07-29,148
+Tamil Nadu,Kallakuruchi,Sankarapuram(Uzhavar Sandhai ),Safeda,6,2026-07-02,2026-07-23,154
+Tamil Nadu,Kancheepuram,Kancheepuram(Uzhavar Sandhai ),Safeda,18,2026-07-02,2026-07-23,154
+Tamil Nadu,Kancheepuram,Kundrathur(Uzhavar Sandhai ),Safeda,1,2026-07-02,2026-07-02,175
+Tamil Nadu,Kancheepuram,Padappai(Uzhavar Sandhai ),Safeda,17,2026-07-02,2026-07-23,154
+Tamil Nadu,Kancheepuram,Sunguvarchatram(Uzhavar Sandhai ),Safeda,2,2026-07-09,2026-07-10,167
+Tamil Nadu,Karur,Gandhigramam(Uzhavar Sandhai),Neelam,20,2026-07-04,2026-07-29,148
+Tamil Nadu,Karur,Gandhigramam(Uzhavar Sandhai),Other,4,2026-07-02,2026-07-16,161
+Tamil Nadu,Karur,Karur(Uzhavar Sandhai ),Neelam,23,2026-07-02,2026-07-29,148
+Tamil Nadu,Karur,Kulithalai(Uzhavar Sandhai ),Neelam,21,2026-07-02,2026-07-29,148
+Tamil Nadu,Karur,Kulithalai(Uzhavar Sandhai ),Other,2,2026-07-17,2026-07-20,157
+Tamil Nadu,Karur,Pallapatti (Uzhavar Sandhai ),Other,18,2026-07-02,2026-07-24,153
+Tamil Nadu,Karur,Pallapatti (Uzhavar Sandhai ),Safeda,6,2026-07-22,2026-07-29,148
+Tamil Nadu,Krishnagiri,Hosur(Uzhavar Sandhai ),Other,3,2026-07-02,2026-07-08,169
+Tamil Nadu,Krishnagiri,Krishnagiri(Uzhavar Sandhai ),Neelam,12,2026-07-02,2026-07-29,148
+Tamil Nadu,Krishnagiri,Krishnagiri(Uzhavar Sandhai ),Safeda,12,2026-07-04,2026-07-28,149
+Tamil Nadu,Madurai,Anaiyur(Uzhavar Sandhai ),Other,1,2026-07-20,2026-07-20,157
+Tamil Nadu,Madurai,Anaiyur(Uzhavar Sandhai ),Safeda,23,2026-07-02,2026-07-29,148
+Tamil Nadu,Madurai,Anna nagar(Uzhavar Sandhai ),Neelam,3,2026-07-17,2026-07-24,153
+Tamil Nadu,Madurai,Anna nagar(Uzhavar Sandhai ),Other,20,2026-07-04,2026-07-29,148
+Tamil Nadu,Madurai,Anna nagar(Uzhavar Sandhai ),Safeda,9,2026-07-02,2026-07-26,151
+Tamil Nadu,Madurai,Chokkikulam(Uzhavar Sandhai ),Safeda,24,2026-07-02,2026-07-29,148
+Tamil Nadu,Madurai,Melur(Uzhavar Sandhai ),Safeda,22,2026-07-04,2026-07-29,148
+Tamil Nadu,Madurai,Thirumangalam(Uzhavar Sandhai ),Safeda,23,2026-07-02,2026-07-28,149
+Tamil Nadu,Nagapattinam,Nagapattinam(Uzhavar Sandhai ),Other,24,2026-07-02,2026-07-29,148
+Tamil Nadu,Nagercoil (Kannyiakumari),Myladi(Uzhavar Sandhai ),Safeda,20,2026-07-02,2026-07-25,152
+Tamil Nadu,Nagercoil (Kannyiakumari),Vadaseri APMC,Safeda,24,2026-07-02,2026-07-29,148
+Tamil Nadu,Namakkal,Kumarapalayam(Uzhavar Sandhai ),Other,3,2026-07-14,2026-07-21,156
+Tamil Nadu,Namakkal,Kumarapalayam(Uzhavar Sandhai ),Safeda,16,2026-07-04,2026-07-27,150
+Tamil Nadu,Namakkal,Mohanur(Uzhavar Sandhai ),Neelam,3,2026-07-02,2026-07-10,167
+Tamil Nadu,Namakkal,Mohanur(Uzhavar Sandhai ),Other,5,2026-07-11,2026-07-19,158
+Tamil Nadu,Namakkal,Namakkal(Uzhavar Sandhai ),Neelam,21,2026-07-08,2026-07-29,148
+Tamil Nadu,Namakkal,Namakkal(Uzhavar Sandhai ),Other,3,2026-07-02,2026-07-10,167
+Tamil Nadu,Namakkal,Paramathivelur(Uzhavar Sandhai ),Neelam,1,2026-07-16,2026-07-16,161
+Tamil Nadu,Namakkal,Rasipuram(Uzhavar Sandhai ),Other,24,2026-07-02,2026-07-29,148
+Tamil Nadu,Namakkal,Tiruchengode APMC,Other,7,2026-07-04,2026-07-28,149
+Tamil Nadu,Perambalur,Perambalur(Uzhavar Sandhai ),Neelam,2,2026-07-19,2026-07-28,149
+Tamil Nadu,Perambalur,Perambalur(Uzhavar Sandhai ),Other,22,2026-07-02,2026-07-29,148
+Tamil Nadu,Perambalur,Perambalur(Uzhavar Sandhai ),Safeda,1,2026-07-17,2026-07-17,160
+Tamil Nadu,Pudukkottai,Aranthangi(Uzhavar Sandhai ),Safeda,1,2026-07-21,2026-07-21,156
+Tamil Nadu,Pudukkottai,Gandarvakottai(Uzhavar Sandhai ),Other,9,2026-07-08,2026-07-27,150
+Tamil Nadu,Pudukkottai,Gandarvakottai(Uzhavar Sandhai ),Safeda,4,2026-07-14,2026-07-29,148
+Tamil Nadu,Pudukkottai,Pudukottai(Uzhavar Sandhai ),Neelam,6,2026-07-08,2026-07-29,148
+Tamil Nadu,Pudukkottai,Pudukottai(Uzhavar Sandhai ),Other,17,2026-07-02,2026-07-27,150
+Tamil Nadu,Pudukkottai,Pudukottai(Uzhavar Sandhai ),Safeda,1,2026-07-14,2026-07-14,163
+Tamil Nadu,Ranipet,Arcot(Uzhavar Sandhai ),Malgoa,2,2026-07-04,2026-07-05,172
+Tamil Nadu,Ranipet,Arcot(Uzhavar Sandhai ),Neelam,22,2026-07-08,2026-07-29,148
+Tamil Nadu,Ranipet,Arcot(Uzhavar Sandhai ),Other,1,2026-07-02,2026-07-02,175
+Tamil Nadu,Ranipet,Ranipettai(Uzhavar Sandhai ),Neelam,7,2026-07-13,2026-07-29,148
+Tamil Nadu,Ranipet,Ranipettai(Uzhavar Sandhai ),Safeda,14,2026-07-08,2026-07-26,151
+Tamil Nadu,Salem,Ammapet(Uzhavar Sandhai ),Neelam,22,2026-07-08,2026-07-29,148
+Tamil Nadu,Salem,Ammapet(Uzhavar Sandhai ),Other,2,2026-07-02,2026-07-04,173
+Tamil Nadu,Salem,Athur(Uzhavar Sandhai ),Safeda,24,2026-07-02,2026-07-28,149
+Tamil Nadu,Salem,Edapadi (Uzhavar Sandhai ),Neelam,15,2026-07-02,2026-07-20,157
+Tamil Nadu,Salem,Elampillai(Uzhavar Sandhai ),Neelam,15,2026-07-02,2026-07-27,150
+Tamil Nadu,Salem,Elampillai(Uzhavar Sandhai ),Safeda,1,2026-07-14,2026-07-14,163
+Tamil Nadu,Salem,Hasthampatti(Uzhavar Sandhai ),Neelam,18,2026-07-12,2026-07-29,148
+Tamil Nadu,Salem,Hasthampatti(Uzhavar Sandhai ),Other,6,2026-07-02,2026-07-11,166
+Tamil Nadu,Salem,Mettur(Uzhavar Sandhai ),Neelam,16,2026-07-08,2026-07-28,149
+Tamil Nadu,Salem,Sooramangalam(Uzhavar Sandhai ),Neelam,22,2026-07-08,2026-07-29,148
+Tamil Nadu,Salem,Sooramangalam(Uzhavar Sandhai ),Other,1,2026-07-02,2026-07-02,175
+Tamil Nadu,Salem,Thammampatti (Uzhavar Sandhai ),Safeda,25,2026-07-02,2026-07-29,148
+Tamil Nadu,Salem,Thathakapatti(Uzhavar Sandhai ),Neelam,6,2026-07-08,2026-07-18,159
+Tamil Nadu,Salem,Thathakapatti(Uzhavar Sandhai ),Other,2,2026-07-02,2026-07-04,173
+Tamil Nadu,Salem,Thathakapatti(Uzhavar Sandhai ),Safeda,16,2026-07-11,2026-07-29,148
+Tamil Nadu,Salem,Vazhapadi(Uzhavar Sandhai),Neelam,16,2026-07-08,2026-07-29,148
+Tamil Nadu,Salem,Vazhapadi(Uzhavar Sandhai),Other,7,2026-07-02,2026-07-26,151
+Tamil Nadu,Sivaganga,Singampunari(Uzhavar Sandhai ),Other,24,2026-07-02,2026-07-29,148
+Tamil Nadu,Sivaganga,Sivagangai (Uzhavar Sandhai ),Safeda,24,2026-07-02,2026-07-29,148
+Tamil Nadu,Tenkasi,Sankarankoil(Uzhavar Sandhai ),Safeda,23,2026-07-02,2026-07-29,148
+Tamil Nadu,Tenkasi,Tenkasi(Uzhavar Sandhai ),Neelam,22,2026-07-08,2026-07-29,148
+Tamil Nadu,Tenkasi,Tenkasi(Uzhavar Sandhai ),Other,2,2026-07-02,2026-07-04,173
+Tamil Nadu,Thanjavur,Kumbakonam (Uzhavar Sandhai ),Safeda,25,2026-07-02,2026-07-29,148
+Tamil Nadu,Thanjavur,Papanasam(Uzhavar Sandhai ),Safeda,1,2026-07-23,2026-07-23,154
+Tamil Nadu,Thanjavur,Thanjavur(Uzhavar Sandhai ),Other,11,2026-07-02,2026-07-27,150
+Tamil Nadu,Thanjavur,Thanjavur(Uzhavar Sandhai ),Safeda,12,2026-07-09,2026-07-29,148
+Tamil Nadu,The Nilgiris,Udhagamandalam(Uzhavar Sandhai ),Safeda,25,2026-07-02,2026-07-29,148
+Tamil Nadu,Theni,Bodinayakanur(Uzhavar Sandhai ),Safeda,23,2026-07-02,2026-07-29,148
+Tamil Nadu,Theni,Chinnamanur(Uzhavar Sandhai ),Other,7,2026-07-04,2026-07-14,163
+Tamil Nadu,Theni,Chinnamanur(Uzhavar Sandhai ),Safeda,2,2026-07-08,2026-07-09,168
+Tamil Nadu,Theni,Devaram(Uzhavar Sandhai ),Safeda,25,2026-07-02,2026-07-29,148
+Tamil Nadu,Theni,Kambam(Uzhavar Sandhai ),Neelam,2,2026-07-14,2026-07-27,150
+Tamil Nadu,Theni,Kambam(Uzhavar Sandhai ),Other,7,2026-07-02,2026-07-23,154
+Tamil Nadu,Theni,Kambam(Uzhavar Sandhai ),Safeda,15,2026-07-04,2026-07-29,148
+Tamil Nadu,Theni,Theni(Uzhavar Sandhai ),Neelam,25,2026-07-02,2026-07-29,148
+Tamil Nadu,Thiruchirappalli,KKNagar(Uzhavar Sandhai ),Neelam,4,2026-07-09,2026-07-14,163
+Tamil Nadu,Thiruchirappalli,KKNagar(Uzhavar Sandhai ),Other,9,2026-07-02,2026-07-28,149
+Tamil Nadu,Thiruchirappalli,KKNagar(Uzhavar Sandhai ),Safeda,11,2026-07-10,2026-07-29,148
+Tamil Nadu,Thiruchirappalli,Lalgudi(Uzhavar Sandhai ),Safeda,8,2026-07-02,2026-07-29,148
+Tamil Nadu,Thiruchirappalli,Musiri(Uzhavar Sandhai ),Safeda,25,2026-07-02,2026-07-29,148
+Tamil Nadu,Thiruchirappalli,Thuraiyur APMC,Other,2,2026-07-08,2026-07-16,161
+Tamil Nadu,Thiruchirappalli,Thuraiyur APMC,Safeda,20,2026-07-02,2026-07-29,148
+Tamil Nadu,Thirunelveli,NGO Colony(Uzhavar Sandhai ),Safeda,5,2026-07-04,2026-07-10,167
+Tamil Nadu,Thirunelveli,Palayamkottai(Uzhavar Sandhai ),Safeda,23,2026-07-02,2026-07-29,148
+Tamil Nadu,Thirupathur,Natrampalli(Uzhavar Sandhai ),Safeda,24,2026-07-02,2026-07-29,148
+Tamil Nadu,Thirupathur,Vaniyampadi(Uzhavar Sandhai ),Safeda,19,2026-07-02,2026-07-29,148
+Tamil Nadu,Thirupur,Dharapuram(Uzhavar Sandhai ),Safeda,23,2026-07-02,2026-07-29,148
+Tamil Nadu,Thirupur,Tiruppur (North) (Uzhavar Sandhai ),Other,13,2026-07-02,2026-07-19,158
+Tamil Nadu,Thirupur,Tiruppur (South) (Uzhavar Sandhai ),Neelam,3,2026-07-17,2026-07-24,153
+Tamil Nadu,Thirupur,Tiruppur (South) (Uzhavar Sandhai ),Other,11,2026-07-02,2026-07-22,155
+Tamil Nadu,Thirupur,Tiruppur (South) (Uzhavar Sandhai ),Safeda,8,2026-07-10,2026-07-27,150
+Tamil Nadu,Thiruvannamalai,Arani(Uzhavar Sandhai ),Safeda,24,2026-07-02,2026-07-29,148
+Tamil Nadu,Thiruvannamalai,Chengam(Uzhavar Sandhai ),Safeda,23,2026-07-02,2026-07-29,148
+Tamil Nadu,Thiruvannamalai,Keelpennathur(Uzhavar Sandhai ),Other,17,2026-07-02,2026-07-27,150
+Tamil Nadu,Thiruvannamalai,Polur(Uzhavar Sandhai ),Safeda,24,2026-07-02,2026-07-29,148
+Tamil Nadu,Thiruvannamalai,Tamarainagar(Uzhavar Sandhai ),Safeda,25,2026-07-02,2026-07-29,148
+Tamil Nadu,Thiruvannamalai,Tiruvannamalai(Uzhavar Sandhai ),Other,2,2026-07-02,2026-07-17,160
+Tamil Nadu,Thiruvannamalai,Tiruvannamalai(Uzhavar Sandhai ),Safeda,23,2026-07-04,2026-07-29,148
+Tamil Nadu,Thiruvarur,Mannargudi I(Uzhavar Sandhai ),Safeda,24,2026-07-02,2026-07-29,148
+Tamil Nadu,Thiruvarur,Mannargudi II(Uzhavar Sandhai ),Safeda,24,2026-07-02,2026-07-29,148
+Tamil Nadu,Thiruvarur,Tiruthuraipoondi(Uzhavar Sandhai ),Safeda,24,2026-07-02,2026-07-29,148
+Tamil Nadu,Thiruvellore,Naravarikuppam(Uzhavar Sandhai ),Other,1,2026-07-02,2026-07-02,175
+Tamil Nadu,Thiruvellore,Tiruthani(Uzhavar Sandhai ),Other,1,2026-07-02,2026-07-02,175
+Tamil Nadu,Tuticorin,Tuticorin(Uzhavar Sandhai ),Safeda,22,2026-07-02,2026-07-28,149
+Tamil Nadu,Vellore,Gudiyatham(Uzhavar Sandhai ),Neelam,22,2026-07-08,2026-07-29,148
+Tamil Nadu,Vellore,Gudiyatham(Uzhavar Sandhai ),Other,2,2026-07-02,2026-07-04,173
+Tamil Nadu,Vellore,Kahithapattarai(Uzhavar Sandhai ),Neelam,7,2026-07-16,2026-07-29,148
+Tamil Nadu,Vellore,Kahithapattarai(Uzhavar Sandhai ),Other,3,2026-07-02,2026-07-05,172
+Tamil Nadu,Vellore,Kahithapattarai(Uzhavar Sandhai ),Safeda,15,2026-07-08,2026-07-23,154
+Tamil Nadu,Vellore,Katpadi (Uzhavar Sandhai ),Other,1,2026-07-09,2026-07-09,168
+Tamil Nadu,Vellore,Katpadi (Uzhavar Sandhai ),Safeda,23,2026-07-02,2026-07-29,148
+Tamil Nadu,Vellore,Pallikonda(Uzhavar Sandhai),Neelam,4,2026-07-16,2026-07-23,154
+Tamil Nadu,Vellore,Pallikonda(Uzhavar Sandhai),Other,8,2026-07-02,2026-07-29,148
+Tamil Nadu,Vellore,Pallikonda(Uzhavar Sandhai),Safeda,12,2026-07-11,2026-07-28,149
+Tamil Nadu,Vellore,Perampet(Uzhavar Sandhai),Neelam,19,2026-07-10,2026-07-29,148
+Tamil Nadu,Vellore,Perampet(Uzhavar Sandhai),Safeda,5,2026-07-02,2026-07-11,166
+Tamil Nadu,Vellore,Thirupathur APMC,Safeda,24,2026-07-02,2026-07-29,148
+Tamil Nadu,Vellore,Vellore APMC,Neelam,14,2026-07-08,2026-07-28,149
+Tamil Nadu,Vellore,Vellore APMC,Other,3,2026-07-02,2026-07-10,167
+Tamil Nadu,Vellore,Vellore APMC,Safeda,6,2026-07-12,2026-07-29,148
+Tamil Nadu,Villupuram,Tindivanam APMC,Neelam,2,2026-07-10,2026-07-22,155
+Tamil Nadu,Villupuram,Tindivanam APMC,Other,7,2026-07-02,2026-07-27,150
+Tamil Nadu,Villupuram,Tindivanam APMC,Safeda,14,2026-07-12,2026-07-29,148
+Tamil Nadu,Villupuram,Villupuram(Uzhavar Sandhai ),Safeda,24,2026-07-02,2026-07-29,148
+Tamil Nadu,Virudhunagar,Aruppukottai(Uzhavar Sandhai ),Safeda,24,2026-07-02,2026-07-29,148
+Tamil Nadu,Virudhunagar,Srivilliputhur(Uzhavar Sandhai ),Safeda,15,2026-07-02,2026-07-23,154
+Telangana,Ranga Reddy,Gaddiannaram APMC,Badami,13,2026-07-08,2026-07-23,154
+Telangana,Ranga Reddy,Gaddiannaram APMC,Dusheri,1,2026-07-10,2026-07-10,167
+Telangana,Ranga Reddy,Gaddiannaram APMC,Langra,15,2026-07-10,2026-07-29,148
+Telangana,Ranga Reddy,Gaddiannaram APMC,Neelam,16,2026-07-08,2026-07-29,148
+Telangana,Ranga Reddy,Gaddiannaram APMC,Other,13,2026-07-08,2026-07-27,150
+Telangana,Ranga Reddy,Gaddiannaram APMC,Raspuri,10,2026-07-08,2026-07-23,154
+Telangana,Ranga Reddy,Gaddiannaram APMC,Totapuri,16,2026-07-08,2026-07-29,148
+Telangana,Warangal,Warangal APMC,Badami,1,2026-07-11,2026-07-11,166
+Telangana,Warangal,Warangal APMC,Totapuri,3,2026-07-27,2026-07-29,148
+Uttar Pradesh,Agra,Agra,Chausa,17,2025-07-12,2025-07-31,511
+Uttar Pradesh,Agra,Agra,Dusheri,18,2025-06-05,2025-06-26,546
+Uttar Pradesh,Agra,Agra,Langra,12,2025-06-27,2025-07-11,531
+Uttar Pradesh,Agra,Agra,Safeda,32,2025-04-25,2025-06-04,568
+Uttar Pradesh,Agra,Fatehpur Sikri,Dusheri,2,2025-06-13,2025-07-26,516
+Uttar Pradesh,Aligarh,Aligarh,Dusheri,55,2024-08-15,2025-07-26,516
+Uttar Pradesh,Aligarh,Atrauli,Other,15,2025-06-18,2025-07-23,519
+Uttar Pradesh,Aligarh,Atrauli APMC,Dusheri,10,2026-07-04,2026-07-20,157
+Uttar Pradesh,Aligarh,Atrauli APMC,Other,3,2026-07-22,2026-07-29,148
+Uttar Pradesh,Aligarh,Khair,Dusheri,35,2025-05-29,2025-07-24,518
+Uttar Pradesh,Ambedkarnagar,Akbarpur,Chausa,7,2025-07-28,2025-08-07,504
+Uttar Pradesh,Ambedkarnagar,Akbarpur,Dusheri,21,2025-06-13,2025-07-12,530
+Uttar Pradesh,Amethi,Jafarganj,Dusheri,2,2025-06-27,2025-07-04,538
+Uttar Pradesh,Amethi,Jafarganj,Langra,1,2025-07-25,2025-07-25,517
+Uttar Pradesh,Amroha,Amroha,Other,36,2024-08-15,2025-08-08,503
+Uttar Pradesh,Amroha,Dhanaura,Badami,4,2025-06-26,2025-07-10,532
+Uttar Pradesh,Amroha,Dhanaura APMC,Badami,1,2026-07-13,2026-07-13,164
+Uttar Pradesh,Amroha,Hasanpur,Badami,64,2024-08-15,2025-08-14,497
+Uttar Pradesh,Amroha,Hasanpur APMC,Chausa,1,2026-07-18,2026-07-18,159
+Uttar Pradesh,Amroha,Hasanpur APMC,Dusheri,5,2026-07-05,2026-07-20,157
+Uttar Pradesh,Amroha,Hasanpur APMC,Langra,1,2026-07-10,2026-07-10,167
+Uttar Pradesh,Ayodhya,Rudauli,Chausa,14,2025-06-29,2025-07-18,524
+Uttar Pradesh,Ayodhya,Rudauli,Dusheri,30,2025-05-31,2025-07-04,538
+Uttar Pradesh,Ayodhya,Rudauli,Safeda,2,2025-07-16,2025-07-19,523
+Uttar Pradesh,Azamgarh,Azamgarh,Dusheri,1,2025-06-12,2025-06-12,560
+Uttar Pradesh,Badaun,Shahaswan,Other,42,2025-05-21,2025-07-31,511
+Uttar Pradesh,Badaun,Shahaswan APMC,Other,19,2026-07-05,2026-07-29,148
+Uttar Pradesh,Badaun,Wazirganj,Dusheri,38,2025-05-27,2025-07-28,514
+Uttar Pradesh,Baghpat,Khekda APMC,Dusheri,1,2026-07-22,2026-07-22,155
+Uttar Pradesh,Bahraich,Bahraich,Badami,20,2025-05-06,2025-05-26,577
+Uttar Pradesh,Bahraich,Bahraich,Dusheri,70,2025-05-27,2025-08-10,501
+Uttar Pradesh,Bahraich,Naanpara,Dusheri,51,2025-05-14,2025-08-11,500
+Uttar Pradesh,Banda,Banda,Chausa,6,2025-07-19,2025-07-25,517
+Uttar Pradesh,Barabanki,Barabanki,Dusheri,28,2025-05-29,2025-07-07,535
+Uttar Pradesh,Barabanki,Safdarganj,Chausa,11,2025-07-19,2025-07-31,511
+Uttar Pradesh,Barabanki,Safdarganj,Dusheri,19,2025-06-25,2025-07-18,524
+Uttar Pradesh,Bijnor,Bijnaur,Dusheri,31,2025-06-19,2025-08-04,507
+Uttar Pradesh,Bulandshahar,Anoop Shahar,Dusheri,44,2024-08-15,2025-07-20,522
+Uttar Pradesh,Bulandshahar,Buland Shahr,Chausa,7,2025-07-11,2025-07-18,524
+Uttar Pradesh,Bulandshahar,Buland Shahr,Dusheri,28,2025-06-04,2025-07-10,532
+Uttar Pradesh,Bulandshahar,Jahangirabad,Dusheri,10,2025-06-18,2025-06-30,542
+Uttar Pradesh,Bulandshahar,Khurja,Dusheri,28,2025-06-06,2025-07-19,523
+Uttar Pradesh,Bulandshahar,Sikanderabad,Chausa,22,2025-06-05,2025-08-10,501
+Uttar Pradesh,Bulandshahar,Siyana,Dusheri,82,2024-08-15,2025-08-11,500
+Uttar Pradesh,Deoria,Devariya,Dusheri,35,2025-05-23,2025-08-04,507
+Uttar Pradesh,Etah,Aliganj,Badami,1,2024-10-20,2024-10-20,795
+Uttar Pradesh,Etah,Etah,Dusheri,46,2024-08-30,2025-08-08,503
+Uttar Pradesh,Farukhabad,Farukhabad,Dusheri,53,2025-05-27,2025-07-26,516
+Uttar Pradesh,Farukhabad,Kamlaganj,Dusheri,15,2025-06-30,2025-08-01,510
+Uttar Pradesh,Farukhabad,Kayamganj,Dusheri,28,2025-06-17,2025-07-26,516
+Uttar Pradesh,Farukhabad,Kayamganj APMC,Chausa,2,2026-07-17,2026-07-22,155
+Uttar Pradesh,Farukhabad,Kayamganj APMC,Dusheri,1,2026-07-02,2026-07-02,175
+Uttar Pradesh,Farukhabad,Mohamadabad,Dusheri,35,2025-06-19,2025-07-30,512
+Uttar Pradesh,Fatehpur,Khaga,Chausa,10,2025-07-04,2025-07-14,528
+Uttar Pradesh,Fatehpur,Khaga,Dusheri,33,2025-05-23,2025-07-02,540
+Uttar Pradesh,Fatehpur,Khaga,Fazli,12,2024-08-16,2025-07-30,512
+Uttar Pradesh,Firozabad,Shikohabad,Chausa,6,2025-06-23,2025-07-18,524
+Uttar Pradesh,Firozabad,Tundla,Dusheri,9,2025-06-12,2025-07-03,539
+Uttar Pradesh,Gautam Budh Nagar,Dadri,Chausa,42,2024-08-16,2025-08-14,497
+Uttar Pradesh,Gautam Budh Nagar,Dadri,Dusheri,25,2025-06-10,2025-07-06,536
+Uttar Pradesh,Gautam Budh Nagar,Dadri,Safeda,41,2025-05-03,2025-06-19,553
+Uttar Pradesh,Ghaziabad,Ghaziabad,Chausa,52,2024-08-15,2025-08-14,497
+Uttar Pradesh,Ghaziabad,Ghaziabad,Dusheri,25,2025-06-12,2025-07-09,533
+Uttar Pradesh,Ghaziabad,Ghaziabad,Safeda,48,2025-04-20,2025-06-11,561
+Uttar Pradesh,Ghaziabad,Muradnagar,Chausa,9,2025-07-09,2025-07-25,517
+Uttar Pradesh,Ghaziabad,Muradnagar,Dusheri,30,2025-06-12,2025-07-12,530
+Uttar Pradesh,Ghaziabad,Muradnagar,Safeda,2,2025-04-25,2025-05-30,573
+Uttar Pradesh,Ghaziabad,Noida,Chausa,3,2024-08-15,2024-08-17,859
+Uttar Pradesh,Ghazipur,Gazipur,Dusheri,40,2025-06-14,2025-07-31,511
+Uttar Pradesh,Gonda,Gonda,Badami,26,2025-04-18,2025-05-25,578
+Uttar Pradesh,Gonda,Gonda,Chausa,29,2024-08-18,2025-08-08,503
+Uttar Pradesh,Gonda,Gonda,Dusheri,50,2025-05-21,2025-07-13,529
+Uttar Pradesh,Gonda,Gonda,Safeda,16,2025-07-09,2025-07-24,518
+Uttar Pradesh,Gonda,Nawabganj,Chausa,8,2025-07-25,2025-08-02,509
+Uttar Pradesh,Gonda,Nawabganj,Dusheri,57,2025-05-28,2025-07-24,518
+Uttar Pradesh,Gorakhpur,Gorakhpur,Dusheri,85,2025-04-25,2025-08-08,503
+Uttar Pradesh,Hamirpur,Bharuasumerpur,Chausa,1,2025-07-16,2025-07-16,526
+Uttar Pradesh,Hamirpur,Bharuasumerpur,Dusheri,11,2025-06-10,2025-07-19,523
+Uttar Pradesh,Hamirpur,Bharuasumerpur,Langra,1,2025-07-11,2025-07-11,531
+Uttar Pradesh,Hamirpur,Bharuasumerpur,Safeda,1,2025-06-30,2025-06-30,542
+Uttar Pradesh,Hardoi,Sandila,Chausa,8,2025-07-13,2025-07-21,521
+Uttar Pradesh,Hardoi,Sandila,Dusheri,48,2025-05-26,2025-07-12,530
+Uttar Pradesh,Hathras,Haathras,Chausa,35,2025-05-28,2025-07-29,513
+Uttar Pradesh,Jalaun (Orai),Jalaun,Badami,25,2025-04-23,2025-05-25,578
+Uttar Pradesh,Jalaun (Orai),Jalaun,Chausa,7,2025-07-09,2025-07-15,527
+Uttar Pradesh,Jalaun (Orai),Jalaun,Dusheri,76,2025-05-24,2025-07-11,531
+Uttar Pradesh,Jalaun (Orai),Jalaun,Neelam,3,2025-07-22,2025-07-30,512
+Uttar Pradesh,Jalaun (Orai),Jalaun,Safeda,9,2025-07-15,2025-07-24,518
+Uttar Pradesh,Jalaun (Orai),Orai,Dusheri,40,2025-06-05,2025-07-16,526
+Uttar Pradesh,Jalaun (Orai),Orai,Other,25,2025-05-16,2025-07-26,516
+Uttar Pradesh,Jaunpur,Jaunpur,Dusheri,46,2025-06-06,2025-07-30,512
+Uttar Pradesh,Jaunpur,Shahganj,Other,21,2025-06-20,2025-07-25,517
+Uttar Pradesh,Jhansi,Jhansi,Badami,15,2025-04-25,2025-06-06,566
+Uttar Pradesh,Jhansi,Jhansi,Chausa,3,2025-07-22,2025-07-25,517
+Uttar Pradesh,Jhansi,Jhansi,Dusheri,5,2025-06-16,2025-07-03,539
+Uttar Pradesh,Kannuj,Chhibramau,Dusheri,23,2025-06-07,2025-07-11,531
+Uttar Pradesh,Kannuj,Chhibramau,Safeda,15,2025-07-12,2025-07-28,514
+Uttar Pradesh,Kanpur,Baripaal APMC,Langra,1,2026-07-21,2026-07-21,156
+Uttar Pradesh,Kanpur,Baripaal APMC,Other,1,2026-07-27,2026-07-27,150
+Uttar Pradesh,Kanpur,Varipaal,Dusheri,22,2025-06-08,2025-07-11,531
+Uttar Pradesh,Kanpur,Varipaal,Langra,36,2025-04-15,2025-07-30,512
+Uttar Pradesh,Kanpur,Varipaal,Safeda,2,2025-07-12,2025-07-15,527
+Uttar Pradesh,Kanpur Dehat,Pukharayan,Dusheri,51,2025-06-01,2025-07-31,511
+Uttar Pradesh,Khiri (Lakhimpur),Maigalganj,Dusheri,29,2025-06-26,2025-08-08,503
+Uttar Pradesh,Lucknow,Lucknow,Dusheri,52,2025-05-28,2025-07-26,516
+Uttar Pradesh,Maharajganj,Nautnava,Dusheri,56,2025-05-21,2025-08-13,498
+Uttar Pradesh,Mahoba,Mahoba,Dusheri,2,2025-06-25,2025-06-27,545
+Uttar Pradesh,Mainpuri,Ghiraur,Dusheri,34,2025-05-15,2025-07-10,532
+Uttar Pradesh,Mainpuri,Ghiraur,Safeda,20,2025-05-20,2025-07-25,517
+Uttar Pradesh,Mainpuri,Mainpuri,Dusheri,44,2025-05-19,2025-07-24,518
+Uttar Pradesh,Mainpuri,Mainpuri,Safeda,29,2025-04-25,2025-05-31,572
+Uttar Pradesh,Mathura,Mathura,Chausa,10,2025-06-06,2025-07-30,512
+Uttar Pradesh,Mathura,Mathura,Dusheri,21,2025-06-07,2025-07-19,523
+Uttar Pradesh,Mathura,Mathura,Langra,17,2025-06-28,2025-07-23,519
+Uttar Pradesh,Mathura,Mathura,Safeda,24,2025-05-05,2025-06-05,567
+Uttar Pradesh,Mau(Maunathbhanjan),Kopaganj,Dusheri,1,2025-07-25,2025-07-25,517
+Uttar Pradesh,Mau(Maunathbhanjan),Kopaganj APMC,Dusheri,17,2026-07-04,2026-07-29,148
+Uttar Pradesh,Meerut,Sardhana,Dusheri,18,2025-06-05,2025-07-24,518
+Uttar Pradesh,Meerut,Sardhana,Other,15,2025-06-17,2025-07-24,518
+Uttar Pradesh,Mirzapur,Ahirora,Chausa,3,2025-05-30,2025-07-21,521
+Uttar Pradesh,Mirzapur,Ahirora,Dusheri,6,2025-06-30,2025-07-13,529
+Uttar Pradesh,Mirzapur,Ahirora,Langra,18,2025-05-29,2025-07-14,528
+Uttar Pradesh,Muzaffarnagar,Khatauli,Dusheri,2,2025-06-26,2025-06-27,545
+Uttar Pradesh,Muzaffarnagar,Khatauli,Safeda,1,2025-04-14,2025-04-14,619
+Uttar Pradesh,Muzaffarnagar,Shahpur,Chausa,17,2025-05-30,2025-08-01,510
+Uttar Pradesh,Muzaffarnagar,Shahpur,Dusheri,14,2025-05-28,2025-07-04,538
+Uttar Pradesh,Muzaffarnagar,Shahpur,Other,1,2025-07-28,2025-07-28,514
+Uttar Pradesh,Prayagraj,Allahabad,Badami,32,2025-04-18,2025-06-10,562
+Uttar Pradesh,Prayagraj,Allahabad,Chausa,20,2025-06-20,2025-07-28,514
+Uttar Pradesh,Prayagraj,Allahabad,Dusheri,1,2025-07-04,2025-07-04,538
+Uttar Pradesh,Prayagraj,Allahabad,Fazli,2,2025-07-15,2025-07-23,519
+Uttar Pradesh,Prayagraj,Allahabad,Langra,14,2025-05-31,2025-06-21,551
+Uttar Pradesh,Prayagraj,Allahabad,Safeda,7,2025-07-02,2025-07-11,531
+Uttar Pradesh,Raebarelli,Lalganj,Dusheri,37,2025-06-19,2025-07-25,517
+Uttar Pradesh,Raebarelli,Raibareilly,Dusheri,49,2025-05-28,2025-07-18,524
+Uttar Pradesh,Rampur,Bilaspur APMC,Dusheri,14,2026-07-04,2026-07-29,148
+Uttar Pradesh,Rampur,Bilaspur APMC,Langra,3,2026-07-04,2026-07-23,154
+Uttar Pradesh,Rampur,Vilaspur,Chausa,47,2025-06-04,2025-07-24,518
+Uttar Pradesh,Rampur,Vilaspur,Dusheri,38,2025-06-05,2025-08-05,506
+Uttar Pradesh,Saharanpur,Deoband,Chausa,4,2025-07-22,2025-08-03,508
+Uttar Pradesh,Saharanpur,Rampurmaniharan,Chausa,9,2024-08-15,2025-07-31,511
+Uttar Pradesh,Saharanpur,Rampurmaniharan,Dusheri,5,2025-06-19,2025-07-25,517
+Uttar Pradesh,Saharanpur,Rampurmaniharan,Langra,5,2025-07-08,2025-07-25,517
+Uttar Pradesh,Saharanpur,Rampurmaniharan APMC,Langra,2,2026-07-20,2026-07-21,156
+Uttar Pradesh,Saharanpur,Saharanpur,Chausa,18,2024-08-16,2024-09-04,841
+Uttar Pradesh,Saharanpur,Saharanpur,Langra,1,2024-08-28,2024-08-28,848
+Uttar Pradesh,Sambhal,Chandausi,Dusheri,4,2025-05-03,2025-06-25,547
+Uttar Pradesh,Sambhal,Muradabad,Dusheri,19,2025-06-20,2025-08-07,504
+Uttar Pradesh,Sant Kabir Nagar,Khalilabad,Other,15,2025-05-24,2025-08-01,510
+Uttar Pradesh,Shahjahanpur,Puwaha,Dusheri,31,2025-06-09,2025-07-09,533
+Uttar Pradesh,Shahjahanpur,Shahjahanpur,Dusheri,8,2025-06-13,2025-07-10,532
+Uttar Pradesh,Shamli,Kairana,Dusheri,55,2025-06-01,2025-07-31,511
+Uttar Pradesh,Shamli,Kairana APMC,Dusheri,16,2026-07-04,2026-07-28,149
+Uttar Pradesh,Shamli,Khandhla APMC,Chausa,2,2026-07-24,2026-07-28,149
+Uttar Pradesh,Shamli,Khandhla APMC,Dusheri,10,2026-07-04,2026-07-29,148
+Uttar Pradesh,Shamli,Shamli,Chausa,19,2024-08-15,2025-07-30,512
+Uttar Pradesh,Shamli,Shamli,Dusheri,34,2025-06-09,2025-07-14,528
+Uttar Pradesh,Shamli,Thanabhavan,Chausa,5,2025-08-01,2025-08-06,505
+Uttar Pradesh,Shamli,Thanabhavan,Dusheri,20,2025-06-20,2025-07-24,518
+Uttar Pradesh,Shamli,Thanabhavan,Langra,4,2025-07-16,2025-07-30,512
+Uttar Pradesh,Shravasti,Bhinga,Dusheri,31,2025-06-16,2025-07-26,516
+Uttar Pradesh,Shravasti,Bhinga,Fazli,4,2025-07-28,2025-07-31,511
+Uttar Pradesh,Siddharth Nagar,Naugarh APMC,Dusheri,1,2026-07-14,2026-07-14,163
+Uttar Pradesh,Siddharth Nagar,Sahiyapur,Badami,3,2025-07-10,2025-08-06,505
+Uttar Pradesh,Sitapur,Hargaon (Laharpur),Dusheri,65,2025-05-28,2025-08-05,506
+Uttar Pradesh,Sitapur,Hargaon (Laharpur) APMC,Dusheri,2,2026-07-25,2026-07-27,150
+Uttar Pradesh,Sitapur,Sitapur,Dusheri,1,2025-06-24,2025-06-24,548
+Uttar Pradesh,Sitapur,Viswan,Chausa,8,2025-07-22,2025-07-31,511
+Uttar Pradesh,Sitapur,Viswan,Dusheri,29,2025-06-16,2025-07-21,521
+Uttar Pradesh,Sonbhadra,Dudhi,Dusheri,28,2025-06-01,2025-07-19,523
+Uttar Pradesh,Unnao,Purwa,Dusheri,28,2025-06-14,2025-07-14,528
+Uttar Pradesh,Unnao,Purwa,Safeda,12,2025-07-16,2025-07-31,511
+Uttar Pradesh,Unnao,Unnao,Dusheri,39,2025-06-01,2025-07-12,530
+Uttar Pradesh,Unnao,Unnao,Safeda,22,2025-07-14,2025-08-07,504
+Uttarakhand,Dehradoon,Dehradoon APMC,Other,20,2026-07-02,2026-07-29,148
+Uttarakhand,Dehradoon,Rishikesh APMC,Chausa,14,2026-07-14,2026-07-29,148
+Uttarakhand,Dehradoon,Rishikesh APMC,Dusheri,16,2026-07-02,2026-07-25,152
+Uttarakhand,Dehradoon,Rishikesh APMC,Fazli,3,2026-07-27,2026-07-29,148
+Uttarakhand,Dehradoon,Rishikesh APMC,Langra,19,2026-07-02,2026-07-29,148
+Uttarakhand,Dehradoon,Rishikesh APMC,Other,14,2026-07-02,2026-07-25,152
+Uttarakhand,Dehradoon,Vikasnagar APMC,Other,13,2026-07-08,2026-07-29,148
+Uttarakhand,Garhwal (Pauri),Kotadwara APMC,Other,21,2026-07-02,2026-07-29,148
+Uttarakhand,Haridwar,Bhagwanpur(Naveen Mandi Sthal) APMC,Other,14,2026-07-09,2026-07-27,150
+Uttarakhand,Haridwar,Haridwar Union APMC,Chausa,6,2026-07-23,2026-07-29,148
+Uttarakhand,Haridwar,Haridwar Union APMC,Dusheri,10,2026-07-04,2026-07-21,156
+Uttarakhand,Haridwar,Haridwar Union APMC,Other,15,2026-07-04,2026-07-29,148
+Uttarakhand,Haridwar,Manglaur APMC,Langra,3,2026-07-20,2026-07-26,151
+Uttarakhand,Haridwar,Manglaur APMC,Other,18,2026-07-02,2026-07-29,148
+Uttarakhand,Haridwar,Roorkee APMC,Other,24,2026-07-02,2026-07-29,148
+Uttarakhand,Nanital,Haldwani APMC,Other,14,2026-07-02,2026-07-29,148
+Uttarakhand,Nanital,Ramnagar APMC,Other,9,2026-07-02,2026-07-25,152
+Uttarakhand,Udhamsinghnagar,Bazpur APMC,Other,2,2026-07-11,2026-07-21,156
+Uttarakhand,Udhamsinghnagar,Jaspur(UC) APMC,Other,10,2026-07-04,2026-07-29,148
+Uttarakhand,Udhamsinghnagar,Kashipur APMC,Other,12,2026-07-02,2026-07-23,154
+Uttarakhand,Udhamsinghnagar,Khateema APMC,Other,3,2026-07-02,2026-07-14,163
+Uttarakhand,Udhamsinghnagar,Kicchha APMC,Chausa,11,2026-07-13,2026-07-29,148
+Uttarakhand,Udhamsinghnagar,Kicchha APMC,Langra,5,2026-07-02,2026-07-10,167
+Uttarakhand,Udhamsinghnagar,Rudrapur APMC,Other,14,2026-07-02,2026-07-29,148
+Uttarakhand,Udhamsinghnagar,Sitarganj APMC,Chausa,7,2026-07-22,2026-07-29,148
+Uttarakhand,Udhamsinghnagar,Sitarganj APMC,Dusheri,10,2026-07-02,2026-07-18,159
+West Bengal,Kolkata,Mechua,Other,372,2024-08-16,2025-08-14,497
+West Bengal,Kolkata,Mechua APMC,Other,14,2026-07-02,2026-07-29,148
+West Bengal,Malda,Gajol,Other,38,2025-05-12,2025-07-17,525

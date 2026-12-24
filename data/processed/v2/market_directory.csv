@@ -1,0 +1,595 @@
+state,district,market,total_records,varieties_available,first_reported_date,latest_reported_date,days_since_last_report,verification_status
+Andhra Pradesh,Anakapally,Payakaraopeta APMC,7,1,2026-07-23,2026-07-29,148,Source recorded - official verification pending
+Andhra Pradesh,Chittor,Bangarupalem,17,1,2025-06-03,2025-06-28,544,Source recorded - official verification pending
+Andhra Pradesh,Chittor,Bangarupalyam APMC,22,2,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Andhra Pradesh,Chittor,Chittoor,112,3,2025-05-20,2025-07-18,524,Source recorded - official verification pending
+Andhra Pradesh,Chittor,Chittoor APMC,30,2,2026-07-02,2026-07-24,153,Source recorded - official verification pending
+Andhra Pradesh,Chittor,Puttur,85,3,2025-05-20,2025-07-08,534,Source recorded - official verification pending
+Andhra Pradesh,Chittor,Tirupati,61,3,2025-05-18,2025-07-01,541,Source recorded - official verification pending
+Andhra Pradesh,East Godavari,Rajahmundry,193,3,2025-05-03,2025-07-17,525,Source recorded - official verification pending
+Andhra Pradesh,East Godavari,Rajahmundry APMC,6,2,2026-07-02,2026-07-08,169,Source recorded - official verification pending
+Andhra Pradesh,Tirupathi,Puttur APMC,5,1,2026-07-24,2026-07-29,148,Source recorded - official verification pending
+Andhra Pradesh,Tirupathi,Railway Koduru APMC,1,1,2026-07-24,2026-07-24,153,Source recorded - official verification pending
+Andhra Pradesh,Tirupathi,Thiruchanur APMC,22,3,2026-07-02,2026-07-22,155,Source recorded - official verification pending
+Andhra Pradesh,YSR Kadapa,Rajampet APMC,4,1,2026-07-23,2026-07-27,150,Source recorded - official verification pending
+Bihar,Chhapra,Chhapra APMC,2,1,2026-07-02,2026-07-11,166,Source recorded - official verification pending
+Bihar,East Champaran/ Motihari,Motihari APMC,12,1,2026-07-08,2026-07-28,149,Source recorded - official verification pending
+Chandigarh,Chandigarh,Chandigarh (Grain/F&V) APMC,19,1,2026-07-02,2026-07-26,151,Source recorded - official verification pending
+Chhattisgarh,Bilaspur,Tiphra APMC,9,1,2026-07-04,2026-07-29,148,Source recorded - official verification pending
+Chhattisgarh,Durg,Durg APMC,16,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Chhattisgarh,Rajnandgaon,Rajnandgaon APMC,2,1,2026-07-24,2026-07-25,152,Source recorded - official verification pending
+Delhi (NCT),Delhi,APMC Azadpur,181,11,2026-07-04,2026-07-29,148,Source recorded - official verification pending
+Delhi (NCT),Delhi,APMC Keshopur,14,1,2026-07-04,2026-07-28,149,Source recorded - official verification pending
+Goa,North Goa,Mapusa APMC,18,3,2026-07-02,2026-07-24,153,Source recorded - official verification pending
+Gujarat,Anand,Khambhat(Veg Yard Khambhat),5,1,2025-05-03,2025-06-02,570,Source recorded - official verification pending
+Gujarat,Banaskanth,Deesa(Deesa Veg Yard),78,1,2025-03-17,2025-07-25,517,Source recorded - official verification pending
+Gujarat,Banaskanth,Deesa(Deesa Veg Yard) APMC,7,1,2026-07-08,2026-07-28,149,Source recorded - official verification pending
+Gujarat,Bharuch,Ankleshwar,66,4,2025-05-20,2025-06-12,560,Source recorded - official verification pending
+Gujarat,Bharuch,Bharuch,281,5,2024-08-21,2025-08-01,510,Source recorded - official verification pending
+Gujarat,Bharuch,Bharuch APMC,22,3,2026-07-02,2026-07-27,150,Source recorded - official verification pending
+Gujarat,Gandhinagar,Mansa(Manas Veg Yard),32,1,2025-04-14,2025-06-26,546,Source recorded - official verification pending
+Gujarat,Gir Somnath,Talalagir,123,2,2025-04-26,2025-06-08,564,Source recorded - official verification pending
+Gujarat,Kachchh,K.Mandvi,14,1,2025-06-02,2025-06-20,552,Source recorded - official verification pending
+Gujarat,Kheda,Nadiyad(Piplag),76,1,2025-03-21,2025-06-27,545,Source recorded - official verification pending
+Gujarat,Mehsana,Mehsana(Mehsana Veg),39,1,2025-01-31,2025-07-15,527,Source recorded - official verification pending
+Gujarat,Mehsana,Mehsana(Mehsana Veg) APMC,23,3,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Gujarat,Navsari,Navsari,46,1,2025-04-12,2025-06-02,570,Source recorded - official verification pending
+Gujarat,Porbandar,Porbandar,72,1,2025-04-02,2025-06-27,545,Source recorded - official verification pending
+Gujarat,Rajkot,Gondal(Veg.market Gondal),85,1,2024-10-22,2025-08-08,503,Source recorded - official verification pending
+Gujarat,Surat,Mahuva(Anaval),119,4,2025-05-05,2025-06-12,560,Source recorded - official verification pending
+Gujarat,Surat,Songadh,2,1,2025-05-12,2025-05-16,587,Source recorded - official verification pending
+Gujarat,Surendranagar,Vadhvan,55,3,2025-04-25,2025-07-17,525,Source recorded - official verification pending
+Gujarat,Surendranagar,Vadhvan APMC,5,2,2026-07-02,2026-07-11,166,Source recorded - official verification pending
+Gujarat,Vadodara(Baroda),Vadodara(Sayajipura),316,1,2024-09-12,2025-08-13,498,Source recorded - official verification pending
+Gujarat,Valsad,Pardi,74,3,2025-05-05,2025-06-13,559,Source recorded - official verification pending
+Gujarat,Valsad,Pardi(Motavagachiya),71,3,2025-05-05,2025-06-13,559,Source recorded - official verification pending
+Gujarat,Valsad,Pardi(Rohinee),71,3,2025-05-05,2025-06-13,559,Source recorded - official verification pending
+Gujarat,Valsad,Pardi(Ugvada),69,3,2025-05-05,2025-06-13,559,Source recorded - official verification pending
+Gujarat,Valsad,Pardi(Vapi),68,3,2025-05-05,2025-06-12,560,Source recorded - official verification pending
+Gujarat,Valsad,Valsad,111,4,2025-05-01,2025-06-08,564,Source recorded - official verification pending
+Haryana,Ambala,Barara APMC,1,1,2026-07-20,2026-07-20,157,Source recorded - official verification pending
+Haryana,Ambala,Naraingarh APMC,19,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Haryana,Ambala,Shahzadpur APMC,11,1,2026-07-02,2026-07-22,155,Source recorded - official verification pending
+Haryana,Bhiwani,Bhiwani APMC,3,1,2026-07-22,2026-07-24,153,Source recorded - official verification pending
+Haryana,Faridabad,Ballabhgarh APMC,13,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Haryana,Faridabad,Faridabad APMC,13,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Haryana,Fatehabad,Fatehabad APMC,12,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Haryana,Gurgaon,Gurgaon APMC,17,1,2026-07-08,2026-07-29,148,Source recorded - official verification pending
+Haryana,Gurgaon,Pataudi APMC,8,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Haryana,Gurgaon,Sohna APMC,6,1,2026-07-08,2026-07-21,156,Source recorded - official verification pending
+Haryana,Hissar,Barwala(Hisar) APMC,19,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Haryana,Hissar,Hansi APMC,21,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Haryana,Hissar,Uklana APMC,16,1,2026-07-04,2026-07-29,148,Source recorded - official verification pending
+Haryana,Jhajar,Bahadurgarh APMC,2,1,2026-07-16,2026-07-23,154,Source recorded - official verification pending
+Haryana,Jhajar,Jhajjar APMC,12,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Haryana,Jind,Narwana APMC,17,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Haryana,Jind,Safidon APMC,15,1,2026-07-04,2026-07-28,149,Source recorded - official verification pending
+Haryana,Kaithal,Pundri APMC,1,1,2026-07-23,2026-07-23,154,Source recorded - official verification pending
+Haryana,Karnal,Tarori APMC,18,2,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Haryana,Kurukshetra,Ladwa APMC,18,2,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Haryana,Kurukshetra,Shahabad APMC,20,1,2026-07-04,2026-07-29,148,Source recorded - official verification pending
+Haryana,Kurukshetra,Thanesar APMC,14,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Haryana,Mahendragarh-Narnaul,Mohindergarh APMC,8,1,2026-07-04,2026-07-29,148,Source recorded - official verification pending
+Haryana,Mahendragarh-Narnaul,Narnaul APMC,20,1,2026-07-02,2026-07-28,149,Source recorded - official verification pending
+Haryana,Mewat,FerozpurZirkha(Nagina) APMC,2,1,2026-07-10,2026-07-17,160,Source recorded - official verification pending
+Haryana,Mewat,Punhana APMC,9,1,2026-07-08,2026-07-29,148,Source recorded - official verification pending
+Haryana,Mewat,Tauru APMC,8,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Haryana,Panipat,Panipat APMC,18,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Haryana,Panipat,Samalkha APMC,18,1,2026-07-02,2026-07-28,149,Source recorded - official verification pending
+Haryana,Rewari,Kosli APMC,14,1,2026-07-08,2026-07-29,148,Source recorded - official verification pending
+Haryana,Rohtak,Meham APMC,17,1,2026-07-04,2026-07-29,148,Source recorded - official verification pending
+Haryana,Rohtak,Rohtak APMC,16,1,2026-07-04,2026-07-29,148,Source recorded - official verification pending
+Haryana,Rohtak,Sampla APMC,13,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Haryana,Sirsa,Sirsa APMC,10,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Haryana,Sirsa,kalanwali APMC,3,1,2026-07-11,2026-07-28,149,Source recorded - official verification pending
+Haryana,Sonipat,Ganaur APMC,16,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Haryana,Sonipat,Gohana APMC,17,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Haryana,Sonipat,Sonepat APMC,28,4,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Haryana,Sonipat,Sonepat(Kharkhoda) APMC,15,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Haryana,Yamuna Nagar,Chhachrauli APMC,8,1,2026-07-04,2026-07-29,148,Source recorded - official verification pending
+Haryana,Yamuna Nagar,Jagadhri APMC,19,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Haryana,Yamuna Nagar,Radaur APMC,10,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Haryana,Yamuna Nagar,Sadhaura APMC,4,1,2026-07-02,2026-07-22,155,Source recorded - official verification pending
+Himachal Pradesh,Bilaspur,PMY Bilaspur,17,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Himachal Pradesh,Chamba,PMY Chamba,18,2,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Himachal Pradesh,Hamirpur,PMY Hamirpur,19,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Himachal Pradesh,Hamirpur,SMY Nadaun,19,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Himachal Pradesh,Kangra,PMY Kangra,20,3,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Himachal Pradesh,Kangra,SMY Baijnath,15,4,2026-07-02,2026-07-28,149,Source recorded - official verification pending
+Himachal Pradesh,Kangra,SMY Jaisinghpur,23,3,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Himachal Pradesh,Kangra,SMY Jassur,7,2,2026-07-14,2026-07-28,149,Source recorded - official verification pending
+Himachal Pradesh,Kangra,SMY Jwalaji,2,1,2026-07-13,2026-07-14,163,Source recorded - official verification pending
+Himachal Pradesh,Kangra,SMY Nagrota Bagwan,16,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Himachal Pradesh,Kangra,SMY Palampur,26,4,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Himachal Pradesh,Kullu,PMY Kullu,16,1,2026-07-08,2026-07-29,148,Source recorded - official verification pending
+Himachal Pradesh,Kullu,SMY Bhuntar,17,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Himachal Pradesh,Mandi,PMY Kangni Mandi,16,2,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Himachal Pradesh,Mandi,SMY Dhanotu,16,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Himachal Pradesh,Shimla,PMY Dhalli Shimla,6,1,2026-07-08,2026-07-29,148,Source recorded - official verification pending
+Himachal Pradesh,Shimla,SMY Rampur,8,1,2026-07-08,2026-07-27,150,Source recorded - official verification pending
+Himachal Pradesh,Shimla,SMY Rohroo,18,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Himachal Pradesh,Sirmore,PMY Paonta Sahib,2,2,2026-07-02,2026-07-02,175,Source recorded - official verification pending
+Himachal Pradesh,Sirmore,SMY Nahan,1,1,2026-07-02,2026-07-02,175,Source recorded - official verification pending
+Himachal Pradesh,Solan,PMY Kather Solan,17,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Himachal Pradesh,Solan,SMY Nalagarh,18,1,2026-07-02,2026-07-28,149,Source recorded - official verification pending
+Himachal Pradesh,Una,PMY Una,39,3,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Himachal Pradesh,Una,SMY Santoshgarh,6,1,2026-07-02,2026-07-25,152,Source recorded - official verification pending
+Himachal Pradesh,Una,SMY Takarla,17,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Jammu and Kashmir,Anantnag,Batengoo Anantnag (F&V),1,1,2026-07-04,2026-07-04,173,Source recorded - official verification pending
+Jammu and Kashmir,Jammu,MAC F&V Market Narwal Jammu,13,4,2026-07-24,2026-07-29,148,Source recorded - official verification pending
+Jammu and Kashmir,Jammu,Narwal Jammu (F&V),43,5,2026-07-04,2026-07-23,154,Source recorded - official verification pending
+Jammu and Kashmir,Kathua,Kathua (F&V),28,3,2026-07-02,2026-07-25,152,Source recorded - official verification pending
+Jammu and Kashmir,Rajouri,Rajouri (Phaliana) (F&V),19,4,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Jammu and Kashmir,Srinagar,Parimpore Srinagar (F&V),15,3,2026-07-09,2026-07-17,160,Source recorded - official verification pending
+Karnataka,Bengaluru,"Binny Mill (F&V), Bengaluru APMC",25,3,2026-07-02,2026-07-21,156,Source recorded - official verification pending
+Karnataka,Bengaluru,Binny Mill (FF&V) Bengaluru APMC,10,2,2026-07-22,2026-07-28,149,Source recorded - official verification pending
+Karnataka,Davangere,Davangere APMC,14,1,2026-07-08,2026-07-29,148,Source recorded - official verification pending
+Karnataka,Kalaburagi,Kalaburagi APMC,2,1,2026-07-08,2026-07-10,167,Source recorded - official verification pending
+Karnataka,Kolar,Mulbagal APMC,2,1,2026-07-08,2026-07-11,166,Source recorded - official verification pending
+Karnataka,Mysuru,Mysuru APMC,6,1,2026-07-08,2026-07-27,150,Source recorded - official verification pending
+Kerala,Alappuzha,Harippad,96,1,2025-04-22,2025-08-14,497,Source recorded - official verification pending
+Kerala,Ernakulam,Piravam,220,1,2024-08-16,2025-08-14,497,Source recorded - official verification pending
+Kerala,Idukki,Adimali,85,1,2024-08-24,2025-08-06,505,Source recorded - official verification pending
+Kerala,Idukki,Kattappana,184,1,2024-09-04,2025-08-14,497,Source recorded - official verification pending
+Kerala,Idukki,Kattappana Market,27,1,2026-07-02,2026-07-27,150,Source recorded - official verification pending
+Kerala,Idukki,Munnar,38,1,2024-11-09,2025-08-13,498,Source recorded - official verification pending
+Kerala,Idukki,Munnar Market,1,1,2026-07-16,2026-07-16,161,Source recorded - official verification pending
+Kerala,Idukki,Thodupuzha,111,1,2024-12-02,2025-04-25,608,Source recorded - official verification pending
+Kerala,Idukki,Thodupuzha Market,2,1,2026-07-04,2026-07-19,158,Source recorded - official verification pending
+Kerala,Kollam,Chathanoor,13,1,2025-07-03,2025-07-31,511,Source recorded - official verification pending
+Kerala,Kollam,Kollam,256,1,2024-08-15,2025-08-13,498,Source recorded - official verification pending
+Kerala,Kollam,Kottarakkara,170,1,2024-08-23,2025-08-13,498,Source recorded - official verification pending
+Kerala,Kollam,Nedumpaikulam VFPCK,11,1,2025-03-09,2025-06-01,571,Source recorded - official verification pending
+Kerala,Kollam,Punalur,96,1,2024-09-25,2025-08-01,510,Source recorded - official verification pending
+Kerala,Kollam,Punalur VFPCK,18,1,2025-03-09,2025-07-06,536,Source recorded - official verification pending
+Kerala,Kollam,Veliyam VFPCK,63,1,2024-11-12,2025-08-09,502,Source recorded - official verification pending
+Kerala,Kottayam,AYMANAM VFPCK,1,1,2025-06-13,2025-06-13,559,Source recorded - official verification pending
+Kerala,Kottayam,Mutholy VFPCK,2,2,2025-05-13,2025-06-13,559,Source recorded - official verification pending
+Kerala,Kottayam,Thalayolaparambu,272,1,2024-08-16,2025-08-14,497,Source recorded - official verification pending
+Kerala,Kottayam,VAKATHANAM VFPCK,2,1,2025-05-15,2025-05-16,587,Source recorded - official verification pending
+Kerala,Kozhikode(Calicut),Mukkom,1,1,2024-10-03,2024-10-03,812,Source recorded - official verification pending
+Kerala,Malappuram,Kottakkal,199,1,2024-12-13,2025-08-14,497,Source recorded - official verification pending
+Kerala,Malappuram,Kottakkal Market,4,2,2026-07-18,2026-07-25,152,Source recorded - official verification pending
+Kerala,Malappuram,Manjeri,143,1,2024-08-16,2025-08-13,498,Source recorded - official verification pending
+Kerala,Malappuram,Manjeri Market,7,1,2026-07-04,2026-07-29,148,Source recorded - official verification pending
+Kerala,Malappuram,Perinthalmanna,7,1,2025-01-29,2025-02-15,677,Source recorded - official verification pending
+Kerala,Palakad,Koduvayoor,342,1,2024-08-15,2025-08-14,497,Source recorded - official verification pending
+Kerala,Palakad,Kollengode,289,1,2024-08-16,2025-08-13,498,Source recorded - official verification pending
+Kerala,Palakad,PERUMATTY VFPCK,6,2,2025-05-14,2025-06-06,566,Source recorded - official verification pending
+Kerala,Palakad,Palakkad,65,1,2024-08-30,2025-08-12,499,Source recorded - official verification pending
+Kerala,Palakad,Palakkad Market,4,1,2026-07-02,2026-07-10,167,Source recorded - official verification pending
+Kerala,Palakad,Pattambi,313,1,2024-08-15,2025-08-14,497,Source recorded - official verification pending
+Kerala,Palakad,vadakarapathy,71,1,2024-08-19,2025-07-17,525,Source recorded - official verification pending
+Kerala,Palakad,vadakarapathy Market,3,1,2026-07-02,2026-07-16,161,Source recorded - official verification pending
+Kerala,Pathanamthitta,Mezhuveli VFPCK,11,1,2025-03-15,2025-06-18,554,Source recorded - official verification pending
+Kerala,Thirssur,Irinjalakkuda,3,1,2025-01-08,2025-06-19,553,Source recorded - official verification pending
+Kerala,Thirssur,KODASSERY VFPCK,1,1,2025-06-03,2025-06-03,569,Source recorded - official verification pending
+Kerala,Thirssur,Pariyaram VFPCK,3,1,2025-06-16,2025-06-25,547,Source recorded - official verification pending
+Kerala,Thirssur,VELOORKKARA VFPCK,1,1,2025-07-08,2025-07-08,534,Source recorded - official verification pending
+Kerala,Thiruvananthapuram,Balarampuram,171,1,2025-01-05,2025-08-12,499,Source recorded - official verification pending
+Madhya Pradesh,Bhopal,Bhopal(F&V),73,1,2025-05-01,2025-08-11,500,Source recorded - official verification pending
+Madhya Pradesh,Bhopal,Bhopal(F&V) APMC,1,1,2026-07-15,2026-07-15,162,Source recorded - official verification pending
+Madhya Pradesh,Burhanpur,Burhanpur(F&V) APMC,8,1,2026-07-02,2026-07-23,154,Source recorded - official verification pending
+Madhya Pradesh,Gwalior,Lashkar(F&V),51,2,2025-04-08,2025-07-29,513,Source recorded - official verification pending
+Madhya Pradesh,Gwalior,Lashkar(F&V) APMC,3,2,2026-07-13,2026-07-24,153,Source recorded - official verification pending
+Madhya Pradesh,Harda,Harda(F&V) APMC,14,3,2026-07-04,2026-07-29,148,Source recorded - official verification pending
+Madhya Pradesh,Harda,Timarni(F&V),15,1,2025-06-07,2025-07-09,533,Source recorded - official verification pending
+Madhya Pradesh,Hoshangabad,Hoshangabad(F&V),15,1,2025-06-13,2025-07-07,535,Source recorded - official verification pending
+Madhya Pradesh,Indore,Indore(F&V),121,1,2025-04-04,2025-08-12,499,Source recorded - official verification pending
+Madhya Pradesh,Indore,Indore(F&V) APMC,18,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Madhya Pradesh,Jhabua,Petlawad(F&V),1,1,2025-06-24,2025-06-24,548,Source recorded - official verification pending
+Madhya Pradesh,Katni,Katni(F&V) APMC,1,1,2026-07-29,2026-07-29,148,Source recorded - official verification pending
+Madhya Pradesh,Morena,Morena APMC,9,1,2026-07-02,2026-07-20,157,Source recorded - official verification pending
+Madhya Pradesh,Morena,Morena(F&V) APMC,1,1,2026-07-15,2026-07-15,162,Source recorded - official verification pending
+Madhya Pradesh,Rewa,Rewa(F&V),22,2,2025-05-28,2025-08-02,509,Source recorded - official verification pending
+Madhya Pradesh,Rewa,Rewa(F&V) APMC,3,1,2026-07-13,2026-07-27,150,Source recorded - official verification pending
+Madhya Pradesh,Sagar,Sagar(F&V),82,2,2025-04-05,2025-07-29,513,Source recorded - official verification pending
+Madhya Pradesh,Sagar,Sagar(F&V) APMC,8,1,2026-07-02,2026-07-28,149,Source recorded - official verification pending
+Madhya Pradesh,Satna,Satna(F&V) APMC,5,1,2026-07-11,2026-07-26,151,Source recorded - official verification pending
+Madhya Pradesh,Sehore,Sehore(F&V) APMC,14,3,2026-07-04,2026-07-29,148,Source recorded - official verification pending
+Madhya Pradesh,Sheopur,Sheopurkalan(F&V),70,4,2025-04-18,2025-07-29,513,Source recorded - official verification pending
+Madhya Pradesh,Sheopur,Sheopurkalan(F&V) APMC,12,2,2026-07-02,2026-07-24,153,Source recorded - official verification pending
+Madhya Pradesh,Shivpuri,Karera(F&V) APMC,1,1,2026-07-02,2026-07-02,175,Source recorded - official verification pending
+Madhya Pradesh,Singroli,Singroli(F&V),8,1,2025-05-28,2025-07-09,533,Source recorded - official verification pending
+Madhya Pradesh,Ujjain,Ujjain(F&V) APMC,3,1,2026-07-04,2026-07-25,152,Source recorded - official verification pending
+Maharashtra,Ahilyanagar,Ahilyanagar APMC,7,1,2026-07-04,2026-07-28,149,Source recorded - official verification pending
+Maharashtra,Ahilyanagar,Rahata APMC,1,1,2026-07-28,2026-07-28,149,Source recorded - official verification pending
+Maharashtra,Ahilyanagar,Shrirampur APMC,17,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Maharashtra,Amarawati,Amrawati(Frui & Veg. Market) APMC,16,1,2026-07-02,2026-07-28,149,Source recorded - official verification pending
+Maharashtra,Chandrapur,Chandrapur(Ganjwad) APMC,10,1,2026-07-02,2026-07-25,152,Source recorded - official verification pending
+Maharashtra,Chattrapati Sambhajinagar,Chattrapati Sambhajinagar APMC,18,1,2026-07-02,2026-07-28,149,Source recorded - official verification pending
+Maharashtra,Jalgaon,Bhusaval APMC,4,1,2026-07-17,2026-07-23,154,Source recorded - official verification pending
+Maharashtra,Jalgaon,Jalgaon APMC,7,1,2026-07-02,2026-07-23,154,Source recorded - official verification pending
+Maharashtra,Mumbai,Mumbai- Fruit Market APMC,15,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Maharashtra,Nagpur,HINGNA - APMC,3,1,2026-07-04,2026-07-15,162,Source recorded - official verification pending
+Maharashtra,Nagpur,Kamthi APMC,1,1,2026-07-10,2026-07-10,167,Source recorded - official verification pending
+Maharashtra,Nagpur,Nagpur APMC,30,2,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Maharashtra,Nashik,Nasik APMC,16,2,2026-07-02,2026-07-28,149,Source recorded - official verification pending
+Maharashtra,Palghar,Kalyan APMC,4,1,2026-07-10,2026-07-29,148,Source recorded - official verification pending
+Maharashtra,Pune,Pune(Moshi) APMC,18,1,2026-07-02,2026-07-28,149,Source recorded - official verification pending
+Maharashtra,Sangli,"Sangli(Phale, Bhajipala Market) APMC",18,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Maharashtra,Solapur,Akluj APMC,13,1,2026-07-02,2026-07-25,152,Source recorded - official verification pending
+Maharashtra,Solapur,SHRI.SIDDHESHWAR APMC,16,1,2026-07-02,2026-07-28,149,Source recorded - official verification pending
+Odisha,Angul,Pallahara APMC,1,1,2026-07-14,2026-07-14,163,Source recorded - official verification pending
+Odisha,Angul,Talcher APMC,1,1,2026-07-08,2026-07-08,169,Source recorded - official verification pending
+Odisha,Gajapati,Kasinagar APMC,16,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Odisha,Gajapati,Parlakhemundi APMC,1,1,2026-07-11,2026-07-11,166,Source recorded - official verification pending
+Odisha,Mayurbhanja,Narasinghpur APMC,44,2,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Odisha,Sundergarh,Bonai APMC,2,1,2026-07-15,2026-07-17,160,Source recorded - official verification pending
+Punjab,Amritsar,Amritsar(Amritsar Mewa Mandi),77,1,2024-08-15,2025-08-13,498,Source recorded - official verification pending
+Punjab,Barnala,Barnala,29,1,2024-08-15,2025-06-26,546,Source recorded - official verification pending
+Punjab,Bhatinda,Bathinda,59,1,2024-08-16,2025-08-14,497,Source recorded - official verification pending
+Punjab,Bhatinda,Bathinda APMC,13,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Punjab,Bhatinda,Bhagta Bhai Ka,25,1,2024-08-15,2025-08-14,497,Source recorded - official verification pending
+Punjab,Bhatinda,Bhagta Bhai Ka APMC,11,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Punjab,Bhatinda,Maur,2,1,2025-07-15,2025-07-16,526,Source recorded - official verification pending
+Punjab,Bhatinda,Raman,84,1,2025-05-09,2025-08-14,497,Source recorded - official verification pending
+Punjab,Bhatinda,Raman APMC,3,1,2026-07-15,2026-07-28,149,Source recorded - official verification pending
+Punjab,Bhatinda,Rampuraphul(Nabha Mandi),67,1,2025-05-18,2025-08-11,500,Source recorded - official verification pending
+Punjab,Bhatinda,Rampuraphul(Nabha Mandi) APMC,9,1,2026-07-11,2026-07-29,148,Source recorded - official verification pending
+Punjab,Bhatinda,Talwandi Sabo,30,1,2025-04-28,2025-07-31,511,Source recorded - official verification pending
+Punjab,Bhatinda,Talwandi Sabo APMC,3,1,2026-07-02,2026-07-24,153,Source recorded - official verification pending
+Punjab,Faridkot,Faridkot,8,1,2024-08-15,2025-07-14,528,Source recorded - official verification pending
+Punjab,Fatehgarh,Bassi Pathana,17,2,2024-08-16,2025-06-23,549,Source recorded - official verification pending
+Punjab,Fatehgarh,Bassi Pathana APMC,5,3,2026-07-02,2026-07-28,149,Source recorded - official verification pending
+Punjab,Fatehgarh,Sirhind,41,1,2024-08-15,2025-08-09,502,Source recorded - official verification pending
+Punjab,Fatehgarh,Sirhind APMC,4,3,2026-07-24,2026-07-25,152,Source recorded - official verification pending
+Punjab,Fazilka,Abohar,40,1,2024-08-16,2025-08-01,510,Source recorded - official verification pending
+Punjab,Fazilka,Fazilka,124,1,2024-08-15,2025-08-14,497,Source recorded - official verification pending
+Punjab,Fazilka,Fazilka APMC,16,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Punjab,Fazilka,Jalalabad,128,1,2024-08-15,2025-08-14,497,Source recorded - official verification pending
+Punjab,Fazilka,Jalalabad APMC,16,1,2026-07-08,2026-07-29,148,Source recorded - official verification pending
+Punjab,Ferozpur,Ferozepur Cantt. APMC,4,1,2026-07-10,2026-07-29,148,Source recorded - official verification pending
+Punjab,Ferozpur,Firozepur City,95,1,2024-08-20,2025-08-13,498,Source recorded - official verification pending
+Punjab,Ferozpur,Firozepur City APMC,2,2,2026-07-28,2026-07-29,148,Source recorded - official verification pending
+Punjab,Ferozpur,Guru Har Sahai,28,2,2024-08-15,2025-08-06,505,Source recorded - official verification pending
+Punjab,Ferozpur,Zira,90,1,2024-08-17,2025-07-31,511,Source recorded - official verification pending
+Punjab,Ferozpur,Zira APMC,13,1,2026-07-10,2026-07-29,148,Source recorded - official verification pending
+Punjab,Gurdaspur,Batala,5,1,2025-04-04,2025-06-12,560,Source recorded - official verification pending
+Punjab,Gurdaspur,Dinanagar,37,2,2025-04-23,2025-07-14,528,Source recorded - official verification pending
+Punjab,Gurdaspur,Dinanagar APMC,9,2,2026-07-02,2026-07-28,149,Source recorded - official verification pending
+Punjab,Gurdaspur,Gurdaspur,86,1,2024-08-15,2025-08-14,497,Source recorded - official verification pending
+Punjab,Gurdaspur,Gurdaspur APMC,12,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Punjab,Gurdaspur,Quadian APMC,17,2,2026-07-02,2026-07-25,152,Source recorded - official verification pending
+Punjab,Hoshiarpur,Dasuya,3,1,2025-04-03,2025-04-09,624,Source recorded - official verification pending
+Punjab,Hoshiarpur,Dasuya APMC,1,1,2026-07-28,2026-07-28,149,Source recorded - official verification pending
+Punjab,Hoshiarpur,Garh Shankar,109,1,2024-08-16,2025-08-11,500,Source recorded - official verification pending
+Punjab,Hoshiarpur,Garh Shankar APMC,16,2,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Punjab,Hoshiarpur,Garh Shankar(Mahalpur),39,2,2024-08-16,2025-07-31,511,Source recorded - official verification pending
+Punjab,Hoshiarpur,Garh Shankar(Mahalpur) APMC,11,1,2026-07-10,2026-07-29,148,Source recorded - official verification pending
+Punjab,Hoshiarpur,Mukerian APMC,9,1,2026-07-10,2026-07-27,150,Source recorded - official verification pending
+Punjab,Hoshiarpur,Mukerian(Talwara),44,3,2024-08-17,2025-07-21,521,Source recorded - official verification pending
+Punjab,Hoshiarpur,Mukerian(Talwara) APMC,4,1,2026-07-11,2026-07-16,161,Source recorded - official verification pending
+Punjab,Hoshiarpur,Tanda Urmur,42,1,2025-04-23,2025-07-22,520,Source recorded - official verification pending
+Punjab,Hoshiarpur,Tanda Urmur APMC,33,3,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Punjab,Jalandhar,Adampur APMC,2,1,2026-07-02,2026-07-14,163,Source recorded - official verification pending
+Punjab,Jalandhar,Bhogpur,1,1,2025-07-18,2025-07-18,524,Source recorded - official verification pending
+Punjab,Jalandhar,Jalandhar City(Jalandhar),135,1,2024-08-15,2025-08-14,497,Source recorded - official verification pending
+Punjab,Jalandhar,Jalandhar City(Jalandhar) APMC,17,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Punjab,Jalandhar,Nakodar,2,1,2025-06-23,2025-06-24,548,Source recorded - official verification pending
+Punjab,Ludhiana,Doraha APMC,7,1,2026-07-15,2026-07-25,152,Source recorded - official verification pending
+Punjab,Ludhiana,Jagraon,56,1,2024-08-19,2025-07-03,539,Source recorded - official verification pending
+Punjab,Ludhiana,Jagraon APMC,1,1,2026-07-27,2026-07-27,150,Source recorded - official verification pending
+Punjab,Ludhiana,Khanna,66,1,2024-08-15,2025-08-14,497,Source recorded - official verification pending
+Punjab,Ludhiana,Khanna APMC,20,3,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Punjab,Ludhiana,Ludhiana,133,1,2024-08-15,2025-08-14,497,Source recorded - official verification pending
+Punjab,Ludhiana,Ludhiana APMC,21,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Punjab,Ludhiana,Raikot APMC,12,2,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Punjab,Mansa,Budalada,75,1,2024-08-15,2025-08-10,501,Source recorded - official verification pending
+Punjab,Mansa,Budalada APMC,1,1,2026-07-26,2026-07-26,151,Source recorded - official verification pending
+Punjab,Mansa,Mansa,109,1,2024-08-28,2025-08-14,497,Source recorded - official verification pending
+Punjab,Mansa,Mansa APMC,8,1,2026-07-13,2026-07-29,148,Source recorded - official verification pending
+Punjab,Moga,Baghapurana,9,1,2025-05-23,2025-08-04,507,Source recorded - official verification pending
+Punjab,Moga,Baghapurana APMC,8,1,2026-07-16,2026-07-28,149,Source recorded - official verification pending
+Punjab,Moga,Moga,20,1,2024-08-19,2025-07-30,512,Source recorded - official verification pending
+Punjab,Mohali,Banur,87,1,2024-08-15,2025-08-14,497,Source recorded - official verification pending
+Punjab,Mohali,Banur APMC,6,1,2026-07-10,2026-07-29,148,Source recorded - official verification pending
+Punjab,Mohali,Kharar,83,1,2024-08-15,2025-07-31,511,Source recorded - official verification pending
+Punjab,Mohali,Kharar APMC,14,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Punjab,Mohali,Kurali,34,1,2025-05-22,2025-07-29,513,Source recorded - official verification pending
+Punjab,Muktsar,Bariwala,29,3,2024-08-19,2025-08-11,500,Source recorded - official verification pending
+Punjab,Muktsar,Giddarbaha,5,1,2025-05-26,2025-07-10,532,Source recorded - official verification pending
+Punjab,Muktsar,Malout,104,1,2024-08-15,2025-08-12,499,Source recorded - official verification pending
+Punjab,Muktsar,Muktsar,59,1,2024-08-16,2025-08-01,510,Source recorded - official verification pending
+Punjab,Muktsar,Muktsar APMC,4,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Punjab,Nawanshahr,Banga,13,1,2024-08-15,2024-09-04,841,Source recorded - official verification pending
+Punjab,Nawanshahr,Banga APMC,1,1,2026-07-27,2026-07-27,150,Source recorded - official verification pending
+Punjab,Nawanshahr,Nawan Shahar(Subzi Mandi),132,2,2024-08-20,2025-08-09,502,Source recorded - official verification pending
+Punjab,Nawanshahr,Nawan Shahar(Subzi Mandi) APMC,18,2,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Punjab,Pathankot,Pathankot,38,1,2025-04-04,2025-08-12,499,Source recorded - official verification pending
+Punjab,Patiala,Dudhansadhan,8,1,2024-08-22,2025-07-08,534,Source recorded - official verification pending
+Punjab,Patiala,Dudhansadhan APMC,1,1,2026-07-29,2026-07-29,148,Source recorded - official verification pending
+Punjab,Patiala,Nabha,112,1,2024-08-15,2025-08-14,497,Source recorded - official verification pending
+Punjab,Patiala,Nabha APMC,14,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Punjab,Patiala,Patiala,71,1,2025-04-03,2025-08-14,497,Source recorded - official verification pending
+Punjab,Patiala,Patiala APMC,12,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Punjab,Patiala,Patran,124,1,2024-08-15,2025-08-14,497,Source recorded - official verification pending
+Punjab,Patiala,Patran APMC,14,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Punjab,Patiala,Rajpura,176,1,2024-08-15,2025-08-14,497,Source recorded - official verification pending
+Punjab,Patiala,Rajpura APMC,27,4,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Punjab,Patiala,Samana,51,2,2025-04-24,2025-08-09,502,Source recorded - official verification pending
+Punjab,Ropar (Rupnagar),Chamkaur Sahib,94,1,2024-08-20,2025-08-08,503,Source recorded - official verification pending
+Punjab,Ropar (Rupnagar),Chamkaur Sahib APMC,7,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Punjab,Ropar (Rupnagar),Morinda,40,2,2025-04-07,2025-08-04,507,Source recorded - official verification pending
+Punjab,Ropar (Rupnagar),Morinda APMC,5,2,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Punjab,Ropar (Rupnagar),Ropar,228,6,2024-08-15,2025-08-11,500,Source recorded - official verification pending
+Punjab,Ropar (Rupnagar),Ropar APMC,48,4,2026-07-02,2026-07-27,150,Source recorded - official verification pending
+Punjab,Sangrur,Ahmedgarh,6,1,2024-12-18,2025-07-23,519,Source recorded - official verification pending
+Punjab,Sangrur,Ahmedgarh APMC,2,1,2026-07-28,2026-07-29,148,Source recorded - official verification pending
+Punjab,Sangrur,Bhawanigarh,124,1,2024-08-15,2025-08-13,498,Source recorded - official verification pending
+Punjab,Sangrur,Bhawanigarh APMC,9,1,2026-07-13,2026-07-28,149,Source recorded - official verification pending
+Punjab,Sangrur,Dhuri,86,2,2024-08-21,2025-07-24,518,Source recorded - official verification pending
+Punjab,Sangrur,Dhuri APMC,14,2,2026-07-02,2026-07-28,149,Source recorded - official verification pending
+Punjab,Sangrur,Lehra Gaga,86,1,2024-08-15,2025-08-14,497,Source recorded - official verification pending
+Punjab,Sangrur,Lehra Gaga APMC,5,1,2026-07-14,2026-07-25,152,Source recorded - official verification pending
+Punjab,Sangrur,Malerkotla,8,1,2024-08-15,2024-09-09,836,Source recorded - official verification pending
+Punjab,Sangrur,Malerkotla APMC,1,1,2026-07-28,2026-07-28,149,Source recorded - official verification pending
+Punjab,Sangrur,Sangrur,1,1,2025-04-01,2025-04-01,632,Source recorded - official verification pending
+Punjab,Sangrur,Sangrur APMC,2,1,2026-07-28,2026-07-29,148,Source recorded - official verification pending
+Punjab,Sangrur,Sunam,52,2,2024-08-15,2025-08-11,500,Source recorded - official verification pending
+Punjab,Sangrur,Sunam APMC,2,1,2026-07-27,2026-07-28,149,Source recorded - official verification pending
+Punjab,Tarntaran,Patti,5,1,2025-06-14,2025-06-29,543,Source recorded - official verification pending
+Punjab,Tarntaran,Patti APMC,15,1,2026-07-08,2026-07-29,148,Source recorded - official verification pending
+Punjab,kapurthala,Phagwara,92,1,2024-08-15,2025-08-06,505,Source recorded - official verification pending
+Rajasthan,Ajmer,Ajmer(F&V),169,1,2024-08-15,2025-08-14,497,Source recorded - official verification pending
+Rajasthan,Ajmer,Ajmer(F&V) APMC,7,1,2026-07-16,2026-07-28,149,Source recorded - official verification pending
+Rajasthan,Alwar,Alwar (F&V),120,1,2024-08-15,2025-08-13,498,Source recorded - official verification pending
+Rajasthan,Bikaner,Bikaner (F&V),86,1,2024-08-19,2025-08-06,505,Source recorded - official verification pending
+Rajasthan,Bikaner,Bikaner (F&V) APMC,1,1,2026-07-20,2026-07-20,157,Source recorded - official verification pending
+Rajasthan,Bikaner,Nokha,2,1,2025-05-08,2025-05-13,590,Source recorded - official verification pending
+Rajasthan,Chittorgarh,Chittorgarh APMC,1,1,2026-07-17,2026-07-17,160,Source recorded - official verification pending
+Rajasthan,Ganganagar,Sriganganagar (F&V),183,1,2024-08-15,2025-08-14,497,Source recorded - official verification pending
+Rajasthan,Ganganagar,Sriganganagar (F&V) APMC,21,2,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Rajasthan,Jaipur,Jaipur (F&V),75,1,2024-08-22,2025-08-14,497,Source recorded - official verification pending
+Rajasthan,Jaipur,Jaipur (F&V) APMC,12,1,2026-07-02,2026-07-24,153,Source recorded - official verification pending
+Rajasthan,Jaipur Rural,Chomu (F&V),9,1,2025-04-22,2025-07-04,538,Source recorded - official verification pending
+Rajasthan,Jalore,Jalore,4,2,2025-04-19,2025-06-05,567,Source recorded - official verification pending
+Rajasthan,Jodhpur,Jodhpur (F&V),284,5,2024-08-20,2025-08-11,500,Source recorded - official verification pending
+Rajasthan,Jodhpur,Jodhpur (F&V) APMC,26,3,2026-07-02,2026-07-28,149,Source recorded - official verification pending
+Rajasthan,Kota,Kota (F&V),116,1,2024-08-20,2025-08-14,497,Source recorded - official verification pending
+Rajasthan,Kota,Kota (F&V) APMC,6,1,2026-07-08,2026-07-29,148,Source recorded - official verification pending
+Rajasthan,Udaipur,Udaipur (F&V),106,1,2024-08-15,2025-08-11,500,Source recorded - official verification pending
+Rajasthan,Udaipur,Udaipur (F&V) APMC,14,1,2026-07-02,2026-07-28,149,Source recorded - official verification pending
+Tamil Nadu,Chengalpattu,Guduvancheri(Uzhavar Sandhai ),18,2,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,Chengalpattu,Jameenrayapettai(Uzhavar Sandhai ),22,2,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,Chengalpattu,Medavakkam(Uzhavar Sandhai ),20,1,2026-07-08,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,Chengalpattu,Nanganallur(Uzhavar Sandhai ),23,3,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,Chengalpattu,Pallavaram(Uzhavar Sandhai ),16,2,2026-07-02,2026-07-26,151,Source recorded - official verification pending
+Tamil Nadu,Coimbatore,Kurichi(Uzhavar Sandhai ),25,2,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,Coimbatore,Mettupalayam(Uzhavar Sandhai ),25,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,Coimbatore,Pollachi(Uzhavar Sandhai ),13,1,2026-07-02,2026-07-17,160,Source recorded - official verification pending
+Tamil Nadu,Coimbatore,RSPuram(Uzhavar Sandhai ),25,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,Coimbatore,Singanallur(Uzhavar Sandhai ),23,2,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,Coimbatore,Sundarapuram(Uzhavar Sandhai ),25,2,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,Coimbatore,Udumalpet APMC,2,2,2026-07-05,2026-07-12,165,Source recorded - official verification pending
+Tamil Nadu,Coimbatore,Vadavalli(Uzhavar Sandhai ),25,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,Cuddalore,Cuddalore(Uzhavar Sandhai ),24,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,Cuddalore,Panruti(Uzhavar Sandhai ),5,1,2026-07-20,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,Cuddalore,Vadalur(Uzhavar Sandhai ),11,1,2026-07-02,2026-07-26,151,Source recorded - official verification pending
+Tamil Nadu,Dharmapuri,AJattihalli(Uzhavar Sandhai ),19,2,2026-07-02,2026-07-27,150,Source recorded - official verification pending
+Tamil Nadu,Dharmapuri,Dharmapuri(Uzhavar Sandhai ),25,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,Dharmapuri,Harur(Uzhavar Sandhai ),18,1,2026-07-04,2026-07-27,150,Source recorded - official verification pending
+Tamil Nadu,Dharmapuri,Karimangalam(Uzhavar Sandhai),22,1,2026-07-02,2026-07-26,151,Source recorded - official verification pending
+Tamil Nadu,Dharmapuri,Palacode(Uzhavar Sandhai ),21,2,2026-07-02,2026-07-26,151,Source recorded - official verification pending
+Tamil Nadu,Dharmapuri,Pennagaram(Uzhavar Sandhai ),25,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,Dindigul,Chinnalapatti(Uzhavar Sandhai ),25,3,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,Dindigul,Dindigul(Uzhavar Sandhai ),24,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,Dindigul,Palani(Uzhavar Sandhai ),20,2,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,Erode,Periyar Nagar(Uzhavar Sandhai ),25,3,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,Erode,Perundurai(Uzhavar Sandhai ),21,3,2026-07-02,2026-07-26,151,Source recorded - official verification pending
+Tamil Nadu,Erode,Sampath Nagar(Uzhavar Sandhai ),24,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,Kallakuruchi,Kallakurichi(Uzhavar Sandhai ),25,2,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,Kallakuruchi,Sankarapuram(Uzhavar Sandhai ),25,2,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,Kancheepuram,Kancheepuram(Uzhavar Sandhai ),18,1,2026-07-02,2026-07-23,154,Source recorded - official verification pending
+Tamil Nadu,Kancheepuram,Kundrathur(Uzhavar Sandhai ),1,1,2026-07-02,2026-07-02,175,Source recorded - official verification pending
+Tamil Nadu,Kancheepuram,Padappai(Uzhavar Sandhai ),17,1,2026-07-02,2026-07-23,154,Source recorded - official verification pending
+Tamil Nadu,Kancheepuram,Sunguvarchatram(Uzhavar Sandhai ),2,1,2026-07-09,2026-07-10,167,Source recorded - official verification pending
+Tamil Nadu,Karur,Gandhigramam(Uzhavar Sandhai),24,2,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,Karur,Karur(Uzhavar Sandhai ),23,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,Karur,Kulithalai(Uzhavar Sandhai ),23,2,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,Karur,Pallapatti (Uzhavar Sandhai ),24,2,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,Krishnagiri,Hosur(Uzhavar Sandhai ),3,1,2026-07-02,2026-07-08,169,Source recorded - official verification pending
+Tamil Nadu,Krishnagiri,Krishnagiri(Uzhavar Sandhai ),24,2,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,Madurai,Anaiyur(Uzhavar Sandhai ),24,2,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,Madurai,Anna nagar(Uzhavar Sandhai ),32,3,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,Madurai,Chokkikulam(Uzhavar Sandhai ),24,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,Madurai,Melur(Uzhavar Sandhai ),22,1,2026-07-04,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,Madurai,Thirumangalam(Uzhavar Sandhai ),23,1,2026-07-02,2026-07-28,149,Source recorded - official verification pending
+Tamil Nadu,Nagapattinam,Nagapattinam(Uzhavar Sandhai ),24,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,Nagercoil (Kannyiakumari),Myladi(Uzhavar Sandhai ),20,1,2026-07-02,2026-07-25,152,Source recorded - official verification pending
+Tamil Nadu,Nagercoil (Kannyiakumari),Vadaseri APMC,24,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,Namakkal,Kumarapalayam(Uzhavar Sandhai ),19,2,2026-07-04,2026-07-27,150,Source recorded - official verification pending
+Tamil Nadu,Namakkal,Mohanur(Uzhavar Sandhai ),8,2,2026-07-02,2026-07-19,158,Source recorded - official verification pending
+Tamil Nadu,Namakkal,Namakkal(Uzhavar Sandhai ),24,2,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,Namakkal,Paramathivelur(Uzhavar Sandhai ),1,1,2026-07-16,2026-07-16,161,Source recorded - official verification pending
+Tamil Nadu,Namakkal,Rasipuram(Uzhavar Sandhai ),24,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,Namakkal,Tiruchengode APMC,7,1,2026-07-04,2026-07-28,149,Source recorded - official verification pending
+Tamil Nadu,Perambalur,Perambalur(Uzhavar Sandhai ),25,3,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,Pudukkottai,Aranthangi(Uzhavar Sandhai ),1,1,2026-07-21,2026-07-21,156,Source recorded - official verification pending
+Tamil Nadu,Pudukkottai,Gandarvakottai(Uzhavar Sandhai ),13,2,2026-07-08,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,Pudukkottai,Pudukottai(Uzhavar Sandhai ),24,3,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,Ranipet,Arcot(Uzhavar Sandhai ),25,3,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,Ranipet,Ranipettai(Uzhavar Sandhai ),21,2,2026-07-08,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,Salem,Ammapet(Uzhavar Sandhai ),24,2,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,Salem,Athur(Uzhavar Sandhai ),24,1,2026-07-02,2026-07-28,149,Source recorded - official verification pending
+Tamil Nadu,Salem,Edapadi (Uzhavar Sandhai ),15,1,2026-07-02,2026-07-20,157,Source recorded - official verification pending
+Tamil Nadu,Salem,Elampillai(Uzhavar Sandhai ),16,2,2026-07-02,2026-07-27,150,Source recorded - official verification pending
+Tamil Nadu,Salem,Hasthampatti(Uzhavar Sandhai ),24,2,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,Salem,Mettur(Uzhavar Sandhai ),16,1,2026-07-08,2026-07-28,149,Source recorded - official verification pending
+Tamil Nadu,Salem,Sooramangalam(Uzhavar Sandhai ),23,2,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,Salem,Thammampatti (Uzhavar Sandhai ),25,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,Salem,Thathakapatti(Uzhavar Sandhai ),24,3,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,Salem,Vazhapadi(Uzhavar Sandhai),23,2,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,Sivaganga,Singampunari(Uzhavar Sandhai ),24,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,Sivaganga,Sivagangai (Uzhavar Sandhai ),24,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,Tenkasi,Sankarankoil(Uzhavar Sandhai ),23,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,Tenkasi,Tenkasi(Uzhavar Sandhai ),24,2,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,Thanjavur,Kumbakonam (Uzhavar Sandhai ),25,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,Thanjavur,Papanasam(Uzhavar Sandhai ),1,1,2026-07-23,2026-07-23,154,Source recorded - official verification pending
+Tamil Nadu,Thanjavur,Thanjavur(Uzhavar Sandhai ),23,2,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,The Nilgiris,Udhagamandalam(Uzhavar Sandhai ),25,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,Theni,Bodinayakanur(Uzhavar Sandhai ),23,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,Theni,Chinnamanur(Uzhavar Sandhai ),9,2,2026-07-04,2026-07-14,163,Source recorded - official verification pending
+Tamil Nadu,Theni,Devaram(Uzhavar Sandhai ),25,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,Theni,Kambam(Uzhavar Sandhai ),24,3,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,Theni,Theni(Uzhavar Sandhai ),25,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,Thiruchirappalli,KKNagar(Uzhavar Sandhai ),24,3,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,Thiruchirappalli,Lalgudi(Uzhavar Sandhai ),8,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,Thiruchirappalli,Musiri(Uzhavar Sandhai ),25,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,Thiruchirappalli,Thuraiyur APMC,22,2,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,Thirunelveli,NGO Colony(Uzhavar Sandhai ),5,1,2026-07-04,2026-07-10,167,Source recorded - official verification pending
+Tamil Nadu,Thirunelveli,Palayamkottai(Uzhavar Sandhai ),23,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,Thirupathur,Natrampalli(Uzhavar Sandhai ),24,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,Thirupathur,Vaniyampadi(Uzhavar Sandhai ),19,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,Thirupur,Dharapuram(Uzhavar Sandhai ),23,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,Thirupur,Tiruppur (North) (Uzhavar Sandhai ),13,1,2026-07-02,2026-07-19,158,Source recorded - official verification pending
+Tamil Nadu,Thirupur,Tiruppur (South) (Uzhavar Sandhai ),22,3,2026-07-02,2026-07-27,150,Source recorded - official verification pending
+Tamil Nadu,Thiruvannamalai,Arani(Uzhavar Sandhai ),24,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,Thiruvannamalai,Chengam(Uzhavar Sandhai ),23,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,Thiruvannamalai,Keelpennathur(Uzhavar Sandhai ),17,1,2026-07-02,2026-07-27,150,Source recorded - official verification pending
+Tamil Nadu,Thiruvannamalai,Polur(Uzhavar Sandhai ),24,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,Thiruvannamalai,Tamarainagar(Uzhavar Sandhai ),25,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,Thiruvannamalai,Tiruvannamalai(Uzhavar Sandhai ),25,2,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,Thiruvarur,Mannargudi I(Uzhavar Sandhai ),24,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,Thiruvarur,Mannargudi II(Uzhavar Sandhai ),24,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,Thiruvarur,Tiruthuraipoondi(Uzhavar Sandhai ),24,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,Thiruvellore,Naravarikuppam(Uzhavar Sandhai ),1,1,2026-07-02,2026-07-02,175,Source recorded - official verification pending
+Tamil Nadu,Thiruvellore,Tiruthani(Uzhavar Sandhai ),1,1,2026-07-02,2026-07-02,175,Source recorded - official verification pending
+Tamil Nadu,Tuticorin,Tuticorin(Uzhavar Sandhai ),22,1,2026-07-02,2026-07-28,149,Source recorded - official verification pending
+Tamil Nadu,Vellore,Gudiyatham(Uzhavar Sandhai ),24,2,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,Vellore,Kahithapattarai(Uzhavar Sandhai ),25,3,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,Vellore,Katpadi (Uzhavar Sandhai ),24,2,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,Vellore,Pallikonda(Uzhavar Sandhai),24,3,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,Vellore,Perampet(Uzhavar Sandhai),24,2,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,Vellore,Thirupathur APMC,24,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,Vellore,Vellore APMC,23,3,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,Villupuram,Tindivanam APMC,23,3,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,Villupuram,Villupuram(Uzhavar Sandhai ),24,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,Virudhunagar,Aruppukottai(Uzhavar Sandhai ),24,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Tamil Nadu,Virudhunagar,Srivilliputhur(Uzhavar Sandhai ),15,1,2026-07-02,2026-07-23,154,Source recorded - official verification pending
+Telangana,Ranga Reddy,Gaddiannaram APMC,84,7,2026-07-08,2026-07-29,148,Source recorded - official verification pending
+Telangana,Warangal,Warangal APMC,4,2,2026-07-11,2026-07-29,148,Source recorded - official verification pending
+Uttar Pradesh,Agra,Agra,79,4,2025-04-25,2025-07-31,511,Source recorded - official verification pending
+Uttar Pradesh,Agra,Fatehpur Sikri,2,1,2025-06-13,2025-07-26,516,Source recorded - official verification pending
+Uttar Pradesh,Aligarh,Aligarh,55,1,2024-08-15,2025-07-26,516,Source recorded - official verification pending
+Uttar Pradesh,Aligarh,Atrauli,15,1,2025-06-18,2025-07-23,519,Source recorded - official verification pending
+Uttar Pradesh,Aligarh,Atrauli APMC,13,2,2026-07-04,2026-07-29,148,Source recorded - official verification pending
+Uttar Pradesh,Aligarh,Khair,35,1,2025-05-29,2025-07-24,518,Source recorded - official verification pending
+Uttar Pradesh,Ambedkarnagar,Akbarpur,28,2,2025-06-13,2025-08-07,504,Source recorded - official verification pending
+Uttar Pradesh,Amethi,Jafarganj,3,2,2025-06-27,2025-07-25,517,Source recorded - official verification pending
+Uttar Pradesh,Amroha,Amroha,36,1,2024-08-15,2025-08-08,503,Source recorded - official verification pending
+Uttar Pradesh,Amroha,Dhanaura,4,1,2025-06-26,2025-07-10,532,Source recorded - official verification pending
+Uttar Pradesh,Amroha,Dhanaura APMC,1,1,2026-07-13,2026-07-13,164,Source recorded - official verification pending
+Uttar Pradesh,Amroha,Hasanpur,64,1,2024-08-15,2025-08-14,497,Source recorded - official verification pending
+Uttar Pradesh,Amroha,Hasanpur APMC,7,3,2026-07-05,2026-07-20,157,Source recorded - official verification pending
+Uttar Pradesh,Ayodhya,Rudauli,46,3,2025-05-31,2025-07-19,523,Source recorded - official verification pending
+Uttar Pradesh,Azamgarh,Azamgarh,1,1,2025-06-12,2025-06-12,560,Source recorded - official verification pending
+Uttar Pradesh,Badaun,Shahaswan,42,1,2025-05-21,2025-07-31,511,Source recorded - official verification pending
+Uttar Pradesh,Badaun,Shahaswan APMC,19,1,2026-07-05,2026-07-29,148,Source recorded - official verification pending
+Uttar Pradesh,Badaun,Wazirganj,38,1,2025-05-27,2025-07-28,514,Source recorded - official verification pending
+Uttar Pradesh,Baghpat,Khekda APMC,1,1,2026-07-22,2026-07-22,155,Source recorded - official verification pending
+Uttar Pradesh,Bahraich,Bahraich,90,2,2025-05-06,2025-08-10,501,Source recorded - official verification pending
+Uttar Pradesh,Bahraich,Naanpara,51,1,2025-05-14,2025-08-11,500,Source recorded - official verification pending
+Uttar Pradesh,Banda,Banda,6,1,2025-07-19,2025-07-25,517,Source recorded - official verification pending
+Uttar Pradesh,Barabanki,Barabanki,28,1,2025-05-29,2025-07-07,535,Source recorded - official verification pending
+Uttar Pradesh,Barabanki,Safdarganj,30,2,2025-06-25,2025-07-31,511,Source recorded - official verification pending
+Uttar Pradesh,Bijnor,Bijnaur,31,1,2025-06-19,2025-08-04,507,Source recorded - official verification pending
+Uttar Pradesh,Bulandshahar,Anoop Shahar,44,1,2024-08-15,2025-07-20,522,Source recorded - official verification pending
+Uttar Pradesh,Bulandshahar,Buland Shahr,35,2,2025-06-04,2025-07-18,524,Source recorded - official verification pending
+Uttar Pradesh,Bulandshahar,Jahangirabad,10,1,2025-06-18,2025-06-30,542,Source recorded - official verification pending
+Uttar Pradesh,Bulandshahar,Khurja,28,1,2025-06-06,2025-07-19,523,Source recorded - official verification pending
+Uttar Pradesh,Bulandshahar,Sikanderabad,22,1,2025-06-05,2025-08-10,501,Source recorded - official verification pending
+Uttar Pradesh,Bulandshahar,Siyana,82,1,2024-08-15,2025-08-11,500,Source recorded - official verification pending
+Uttar Pradesh,Deoria,Devariya,35,1,2025-05-23,2025-08-04,507,Source recorded - official verification pending
+Uttar Pradesh,Etah,Aliganj,1,1,2024-10-20,2024-10-20,795,Source recorded - official verification pending
+Uttar Pradesh,Etah,Etah,46,1,2024-08-30,2025-08-08,503,Source recorded - official verification pending
+Uttar Pradesh,Farukhabad,Farukhabad,53,1,2025-05-27,2025-07-26,516,Source recorded - official verification pending
+Uttar Pradesh,Farukhabad,Kamlaganj,15,1,2025-06-30,2025-08-01,510,Source recorded - official verification pending
+Uttar Pradesh,Farukhabad,Kayamganj,28,1,2025-06-17,2025-07-26,516,Source recorded - official verification pending
+Uttar Pradesh,Farukhabad,Kayamganj APMC,3,2,2026-07-02,2026-07-22,155,Source recorded - official verification pending
+Uttar Pradesh,Farukhabad,Mohamadabad,35,1,2025-06-19,2025-07-30,512,Source recorded - official verification pending
+Uttar Pradesh,Fatehpur,Khaga,55,3,2024-08-16,2025-07-30,512,Source recorded - official verification pending
+Uttar Pradesh,Firozabad,Shikohabad,6,1,2025-06-23,2025-07-18,524,Source recorded - official verification pending
+Uttar Pradesh,Firozabad,Tundla,9,1,2025-06-12,2025-07-03,539,Source recorded - official verification pending
+Uttar Pradesh,Gautam Budh Nagar,Dadri,108,3,2024-08-16,2025-08-14,497,Source recorded - official verification pending
+Uttar Pradesh,Ghaziabad,Ghaziabad,125,3,2024-08-15,2025-08-14,497,Source recorded - official verification pending
+Uttar Pradesh,Ghaziabad,Muradnagar,41,3,2025-04-25,2025-07-25,517,Source recorded - official verification pending
+Uttar Pradesh,Ghaziabad,Noida,3,1,2024-08-15,2024-08-17,859,Source recorded - official verification pending
+Uttar Pradesh,Ghazipur,Gazipur,40,1,2025-06-14,2025-07-31,511,Source recorded - official verification pending
+Uttar Pradesh,Gonda,Gonda,121,4,2024-08-18,2025-08-08,503,Source recorded - official verification pending
+Uttar Pradesh,Gonda,Nawabganj,65,2,2025-05-28,2025-08-02,509,Source recorded - official verification pending
+Uttar Pradesh,Gorakhpur,Gorakhpur,85,1,2025-04-25,2025-08-08,503,Source recorded - official verification pending
+Uttar Pradesh,Hamirpur,Bharuasumerpur,14,4,2025-06-10,2025-07-19,523,Source recorded - official verification pending
+Uttar Pradesh,Hardoi,Sandila,56,2,2025-05-26,2025-07-21,521,Source recorded - official verification pending
+Uttar Pradesh,Hathras,Haathras,35,1,2025-05-28,2025-07-29,513,Source recorded - official verification pending
+Uttar Pradesh,Jalaun (Orai),Jalaun,120,5,2025-04-23,2025-07-30,512,Source recorded - official verification pending
+Uttar Pradesh,Jalaun (Orai),Orai,65,2,2025-05-16,2025-07-26,516,Source recorded - official verification pending
+Uttar Pradesh,Jaunpur,Jaunpur,46,1,2025-06-06,2025-07-30,512,Source recorded - official verification pending
+Uttar Pradesh,Jaunpur,Shahganj,21,1,2025-06-20,2025-07-25,517,Source recorded - official verification pending
+Uttar Pradesh,Jhansi,Jhansi,23,3,2025-04-25,2025-07-25,517,Source recorded - official verification pending
+Uttar Pradesh,Kannuj,Chhibramau,38,2,2025-06-07,2025-07-28,514,Source recorded - official verification pending
+Uttar Pradesh,Kanpur,Baripaal APMC,2,2,2026-07-21,2026-07-27,150,Source recorded - official verification pending
+Uttar Pradesh,Kanpur,Varipaal,60,3,2025-04-15,2025-07-30,512,Source recorded - official verification pending
+Uttar Pradesh,Kanpur Dehat,Pukharayan,51,1,2025-06-01,2025-07-31,511,Source recorded - official verification pending
+Uttar Pradesh,Khiri (Lakhimpur),Maigalganj,29,1,2025-06-26,2025-08-08,503,Source recorded - official verification pending
+Uttar Pradesh,Lucknow,Lucknow,52,1,2025-05-28,2025-07-26,516,Source recorded - official verification pending
+Uttar Pradesh,Maharajganj,Nautnava,56,1,2025-05-21,2025-08-13,498,Source recorded - official verification pending
+Uttar Pradesh,Mahoba,Mahoba,2,1,2025-06-25,2025-06-27,545,Source recorded - official verification pending
+Uttar Pradesh,Mainpuri,Ghiraur,54,2,2025-05-15,2025-07-25,517,Source recorded - official verification pending
+Uttar Pradesh,Mainpuri,Mainpuri,73,2,2025-04-25,2025-07-24,518,Source recorded - official verification pending
+Uttar Pradesh,Mathura,Mathura,72,4,2025-05-05,2025-07-30,512,Source recorded - official verification pending
+Uttar Pradesh,Mau(Maunathbhanjan),Kopaganj,1,1,2025-07-25,2025-07-25,517,Source recorded - official verification pending
+Uttar Pradesh,Mau(Maunathbhanjan),Kopaganj APMC,17,1,2026-07-04,2026-07-29,148,Source recorded - official verification pending
+Uttar Pradesh,Meerut,Sardhana,33,2,2025-06-05,2025-07-24,518,Source recorded - official verification pending
+Uttar Pradesh,Mirzapur,Ahirora,27,3,2025-05-29,2025-07-21,521,Source recorded - official verification pending
+Uttar Pradesh,Muzaffarnagar,Khatauli,3,2,2025-04-14,2025-06-27,545,Source recorded - official verification pending
+Uttar Pradesh,Muzaffarnagar,Shahpur,32,3,2025-05-28,2025-08-01,510,Source recorded - official verification pending
+Uttar Pradesh,Prayagraj,Allahabad,76,6,2025-04-18,2025-07-28,514,Source recorded - official verification pending
+Uttar Pradesh,Raebarelli,Lalganj,37,1,2025-06-19,2025-07-25,517,Source recorded - official verification pending
+Uttar Pradesh,Raebarelli,Raibareilly,49,1,2025-05-28,2025-07-18,524,Source recorded - official verification pending
+Uttar Pradesh,Rampur,Bilaspur APMC,17,2,2026-07-04,2026-07-29,148,Source recorded - official verification pending
+Uttar Pradesh,Rampur,Vilaspur,85,2,2025-06-04,2025-08-05,506,Source recorded - official verification pending
+Uttar Pradesh,Saharanpur,Deoband,4,1,2025-07-22,2025-08-03,508,Source recorded - official verification pending
+Uttar Pradesh,Saharanpur,Rampurmaniharan,19,3,2024-08-15,2025-07-31,511,Source recorded - official verification pending
+Uttar Pradesh,Saharanpur,Rampurmaniharan APMC,2,1,2026-07-20,2026-07-21,156,Source recorded - official verification pending
+Uttar Pradesh,Saharanpur,Saharanpur,19,2,2024-08-16,2024-09-04,841,Source recorded - official verification pending
+Uttar Pradesh,Sambhal,Chandausi,4,1,2025-05-03,2025-06-25,547,Source recorded - official verification pending
+Uttar Pradesh,Sambhal,Muradabad,19,1,2025-06-20,2025-08-07,504,Source recorded - official verification pending
+Uttar Pradesh,Sant Kabir Nagar,Khalilabad,15,1,2025-05-24,2025-08-01,510,Source recorded - official verification pending
+Uttar Pradesh,Shahjahanpur,Puwaha,31,1,2025-06-09,2025-07-09,533,Source recorded - official verification pending
+Uttar Pradesh,Shahjahanpur,Shahjahanpur,8,1,2025-06-13,2025-07-10,532,Source recorded - official verification pending
+Uttar Pradesh,Shamli,Kairana,55,1,2025-06-01,2025-07-31,511,Source recorded - official verification pending
+Uttar Pradesh,Shamli,Kairana APMC,16,1,2026-07-04,2026-07-28,149,Source recorded - official verification pending
+Uttar Pradesh,Shamli,Khandhla APMC,12,2,2026-07-04,2026-07-29,148,Source recorded - official verification pending
+Uttar Pradesh,Shamli,Shamli,53,2,2024-08-15,2025-07-30,512,Source recorded - official verification pending
+Uttar Pradesh,Shamli,Thanabhavan,29,3,2025-06-20,2025-08-06,505,Source recorded - official verification pending
+Uttar Pradesh,Shravasti,Bhinga,35,2,2025-06-16,2025-07-31,511,Source recorded - official verification pending
+Uttar Pradesh,Siddharth Nagar,Naugarh APMC,1,1,2026-07-14,2026-07-14,163,Source recorded - official verification pending
+Uttar Pradesh,Siddharth Nagar,Sahiyapur,3,1,2025-07-10,2025-08-06,505,Source recorded - official verification pending
+Uttar Pradesh,Sitapur,Hargaon (Laharpur),65,1,2025-05-28,2025-08-05,506,Source recorded - official verification pending
+Uttar Pradesh,Sitapur,Hargaon (Laharpur) APMC,2,1,2026-07-25,2026-07-27,150,Source recorded - official verification pending
+Uttar Pradesh,Sitapur,Sitapur,1,1,2025-06-24,2025-06-24,548,Source recorded - official verification pending
+Uttar Pradesh,Sitapur,Viswan,37,2,2025-06-16,2025-07-31,511,Source recorded - official verification pending
+Uttar Pradesh,Sonbhadra,Dudhi,28,1,2025-06-01,2025-07-19,523,Source recorded - official verification pending
+Uttar Pradesh,Unnao,Purwa,40,2,2025-06-14,2025-07-31,511,Source recorded - official verification pending
+Uttar Pradesh,Unnao,Unnao,61,2,2025-06-01,2025-08-07,504,Source recorded - official verification pending
+Uttarakhand,Dehradoon,Dehradoon APMC,20,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Uttarakhand,Dehradoon,Rishikesh APMC,66,5,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Uttarakhand,Dehradoon,Vikasnagar APMC,13,1,2026-07-08,2026-07-29,148,Source recorded - official verification pending
+Uttarakhand,Garhwal (Pauri),Kotadwara APMC,21,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Uttarakhand,Haridwar,Bhagwanpur(Naveen Mandi Sthal) APMC,14,1,2026-07-09,2026-07-27,150,Source recorded - official verification pending
+Uttarakhand,Haridwar,Haridwar Union APMC,31,3,2026-07-04,2026-07-29,148,Source recorded - official verification pending
+Uttarakhand,Haridwar,Manglaur APMC,21,2,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Uttarakhand,Haridwar,Roorkee APMC,24,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Uttarakhand,Nanital,Haldwani APMC,14,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Uttarakhand,Nanital,Ramnagar APMC,9,1,2026-07-02,2026-07-25,152,Source recorded - official verification pending
+Uttarakhand,Udhamsinghnagar,Bazpur APMC,2,1,2026-07-11,2026-07-21,156,Source recorded - official verification pending
+Uttarakhand,Udhamsinghnagar,Jaspur(UC) APMC,10,1,2026-07-04,2026-07-29,148,Source recorded - official verification pending
+Uttarakhand,Udhamsinghnagar,Kashipur APMC,12,1,2026-07-02,2026-07-23,154,Source recorded - official verification pending
+Uttarakhand,Udhamsinghnagar,Khateema APMC,3,1,2026-07-02,2026-07-14,163,Source recorded - official verification pending
+Uttarakhand,Udhamsinghnagar,Kicchha APMC,16,2,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Uttarakhand,Udhamsinghnagar,Rudrapur APMC,14,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+Uttarakhand,Udhamsinghnagar,Sitarganj APMC,17,2,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+West Bengal,Kolkata,Mechua,372,1,2024-08-16,2025-08-14,497,Source recorded - official verification pending
+West Bengal,Kolkata,Mechua APMC,14,1,2026-07-02,2026-07-29,148,Source recorded - official verification pending
+West Bengal,Malda,Gajol,38,1,2025-05-12,2025-07-17,525,Source recorded - official verification pending
