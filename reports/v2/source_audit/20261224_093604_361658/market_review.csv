@@ -1,0 +1,90 @@
+﻿review_reason,state,historical_district,historical_market,current_district,current_market,shared_variety,historical_grades,current_grades,shared_grade_labels,historical_variety_rows,current_variety_rows,identity_status
+No common grade label,Andhra Pradesh,Chittor,Chittoor,Chittor,Chittoor APMC,Neelam,Large | Medium,Local,,19,17,Unverified
+No common grade label,Andhra Pradesh,Chittor,Chittoor,Chittor,Chittoor APMC,Totapuri,Large | Medium,Local,,59,13,Unverified
+District conflict,Andhra Pradesh,Chittor,Puttur,Tirupathi,Puttur APMC,Other,Medium,Local,,41,5,Unverified
+Generic variety,Andhra Pradesh,East Godavari,Rajahmundry,East Godavari,Rajahmundry APMC,Other,Medium,Local,,64,3,Unverified
+No common grade label,Andhra Pradesh,East Godavari,Rajahmundry,East Godavari,Rajahmundry APMC,Safeda,Large | Medium,Local,,66,3,Unverified
+No common grade label,Gujarat,Bharuch,Bharuch,Bharuch,Bharuch APMC,Langra,Large | Medium,Local,,61,11,Unverified
+No common grade label,Gujarat,Bharuch,Bharuch,Bharuch,Bharuch APMC,Totapuri,Medium,Local,,90,9,Unverified
+Generic variety,Gujarat,Banaskanth,Deesa(Deesa Veg Yard),Banaskanth,Deesa(Deesa Veg Yard) APMC,Other,Medium,Medium,Medium,78,7,Unverified
+Generic variety,Gujarat,Mehsana,Mehsana(Mehsana Veg),Mehsana,Mehsana(Mehsana Veg) APMC,Other,Large | Medium,Local,,39,3,Unverified
+Named variety and common grade label,Gujarat,Surendranagar,Vadhvan,Surendranagar,Vadhvan APMC,Badami,Medium,Medium,Medium,41,1,Unverified
+Named variety and common grade label,Gujarat,Surendranagar,Vadhvan,Surendranagar,Vadhvan APMC,Keshar,Medium | Small,Medium,Medium,10,4,Unverified
+Generic variety,Madhya Pradesh,Bhopal,Bhopal(F&V),Bhopal,Bhopal(F&V) APMC,Other,Large | Medium,Local,,73,1,Unverified
+Generic variety,Madhya Pradesh,Indore,Indore(F&V),Indore,Indore(F&V) APMC,Other,Large | Medium,Local,,121,18,Unverified
+No common grade label,Madhya Pradesh,Gwalior,Lashkar(F&V),Gwalior,Lashkar(F&V) APMC,Dusheri,Medium,Grade B,,23,1,Unverified
+Generic variety,Madhya Pradesh,Gwalior,Lashkar(F&V),Gwalior,Lashkar(F&V) APMC,Other,Medium,Grade B,,28,2,Unverified
+No common grade label,Madhya Pradesh,Rewa,Rewa(F&V),Rewa,Rewa(F&V) APMC,Dusheri,Medium,Grade B | Grade C,,19,3,Unverified
+Generic variety,Madhya Pradesh,Sagar,Sagar(F&V),Sagar,Sagar(F&V) APMC,Other,Large | Medium,Local,,81,8,Unverified
+Named variety and common grade label,Madhya Pradesh,Sheopur,Sheopurkalan(F&V),Sheopur,Sheopurkalan(F&V) APMC,Dusheri,Medium,Medium,Medium,35,4,Unverified
+Generic variety,Madhya Pradesh,Sheopur,Sheopurkalan(F&V),Sheopur,Sheopurkalan(F&V) APMC,Other,Medium,Medium,Medium,14,8,Unverified
+Named variety and common grade label,Punjab,Sangrur,Ahmedgarh,Sangrur,Ahmedgarh APMC,Badami,Medium | Small,Medium,Medium,6,2,Unverified
+No common variety,Punjab,Moga,Baghapurana,Moga,Baghapurana APMC,,,,,,,Unverified
+Generic variety,Punjab,Nawanshahr,Banga,Nawanshahr,Banga APMC,Other,Medium,Grade B,,13,1,Unverified
+Generic variety,Punjab,Mohali,Banur,Mohali,Banur APMC,Other,Large,Local,,87,6,Unverified
+Generic variety,Punjab,Fatehgarh,Bassi Pathana,Fatehgarh,Bassi Pathana APMC,Other,Medium,Medium,Medium,2,2,Unverified
+Named variety and common grade label,Punjab,Fatehgarh,Bassi Pathana,Fatehgarh,Bassi Pathana APMC,Safeda,Medium,Medium,Medium,15,1,Unverified
+Generic variety,Punjab,Bhatinda,Bathinda,Bhatinda,Bathinda APMC,Other,Large,Grade B,,59,13,Unverified
+Generic variety,Punjab,Bhatinda,Bhagta Bhai Ka,Bhatinda,Bhagta Bhai Ka APMC,Other,Medium,Medium,Medium,25,11,Unverified
+Generic variety,Punjab,Sangrur,Bhawanigarh,Sangrur,Bhawanigarh APMC,Other,Medium,Local | Medium,Medium,124,9,Unverified
+Generic variety,Punjab,Mansa,Budalada,Mansa,Budalada APMC,Other,Medium,Medium,Medium,75,1,Unverified
+Generic variety,Punjab,Ropar (Rupnagar),Chamkaur Sahib,Ropar (Rupnagar),Chamkaur Sahib APMC,Other,Large | Medium,Medium,Medium,94,7,Unverified
+Generic variety,Punjab,Hoshiarpur,Dasuya,Hoshiarpur,Dasuya APMC,Other,Large,Grade B,,3,1,Unverified
+Named variety and common grade label,Punjab,Sangrur,Dhuri,Sangrur,Dhuri APMC,Safeda,Medium,Medium,Medium,32,3,Unverified
+Named variety and common grade label,Punjab,Gurdaspur,Dinanagar,Gurdaspur,Dinanagar APMC,Dusheri,Large | Medium,Medium,Medium,30,6,Unverified
+Generic variety,Punjab,Patiala,Dudhansadhan,Patiala,Dudhansadhan APMC,Other,Medium,Grade B,,8,1,Unverified
+Generic variety,Punjab,Fazilka,Fazilka,Fazilka,Fazilka APMC,Other,Medium,Medium,Medium,124,16,Unverified
+Generic variety,Punjab,Ferozpur,Firozepur City,Ferozpur,Firozepur City APMC,Other,Large | Medium,Grade A,,95,1,Unverified
+Generic variety,Punjab,Hoshiarpur,Garh Shankar,Hoshiarpur,Garh Shankar APMC,Other,Large | Medium,Medium,Medium,109,15,Unverified
+Named variety and common grade label,Punjab,Hoshiarpur,Garh Shankar(Mahalpur),Hoshiarpur,Garh Shankar(Mahalpur) APMC,Dusheri,Medium,Medium,Medium,14,11,Unverified
+Generic variety,Punjab,Gurdaspur,Gurdaspur,Gurdaspur,Gurdaspur APMC,Other,Large | Medium,Grade A | Grade B,,86,12,Unverified
+No common variety,Punjab,Ludhiana,Jagraon,Ludhiana,Jagraon APMC,,,,,,,Unverified
+Generic variety,Punjab,Fazilka,Jalalabad,Fazilka,Jalalabad APMC,Other,Large,Medium,,128,16,Unverified
+Generic variety,Punjab,Jalandhar,Jalandhar City(Jalandhar),Jalandhar,Jalandhar City(Jalandhar) APMC,Other,Medium,Medium,Medium,135,17,Unverified
+Generic variety,Punjab,Ludhiana,Khanna,Ludhiana,Khanna APMC,Other,Medium,Grade A,,66,1,Unverified
+Generic variety,Punjab,Mohali,Kharar,Mohali,Kharar APMC,Other,Large | Medium | Small,Local | Medium | Small,Medium | Small,83,14,Unverified
+Generic variety,Punjab,Sangrur,Lehra Gaga,Sangrur,Lehra Gaga APMC,Other,Medium,Grade A,,86,5,Unverified
+Generic variety,Punjab,Ludhiana,Ludhiana,Ludhiana,Ludhiana APMC,Other,Medium,Medium,Medium,133,21,Unverified
+No common variety,Punjab,Sangrur,Malerkotla,Sangrur,Malerkotla APMC,,,,,,,Unverified
+Generic variety,Punjab,Mansa,Mansa,Mansa,Mansa APMC,Other,Medium,Grade A,,109,8,Unverified
+Named variety and common grade label,Punjab,Ropar (Rupnagar),Morinda,Ropar (Rupnagar),Morinda APMC,Dusheri,Medium | Small,Local | Medium,Medium,37,2,Unverified
+No common grade label,Punjab,Hoshiarpur,Mukerian(Talwara),Hoshiarpur,Mukerian(Talwara) APMC,Dusheri,Large,Grade A,,15,4,Unverified
+No common variety,Punjab,Muktsar,Muktsar,Muktsar,Muktsar APMC,,,,,,,Unverified
+Generic variety,Punjab,Patiala,Nabha,Patiala,Nabha APMC,Other,Medium,Grade B,,112,14,Unverified
+Named variety and common grade label,Punjab,Nawanshahr,Nawan Shahar(Subzi Mandi),Nawanshahr,Nawan Shahar(Subzi Mandi) APMC,Dusheri,Medium,Medium,Medium,2,6,Unverified
+Generic variety,Punjab,Nawanshahr,Nawan Shahar(Subzi Mandi),Nawanshahr,Nawan Shahar(Subzi Mandi) APMC,Other,Large | Medium | Small,Medium,Medium,130,12,Unverified
+Generic variety,Punjab,Patiala,Patiala,Patiala,Patiala APMC,Other,Medium,Grade A | Grade B,,71,12,Unverified
+Generic variety,Punjab,Patiala,Patran,Patiala,Patran APMC,Other,Large | Medium,Grade A,,124,14,Unverified
+Generic variety,Punjab,Tarntaran,Patti,Tarntaran,Patti APMC,Other,Medium,Grade B,,5,15,Unverified
+No common variety,Punjab,Patiala,Rajpura,Patiala,Rajpura APMC,,,,,,,Unverified
+Generic variety,Punjab,Bhatinda,Raman,Bhatinda,Raman APMC,Other,Medium,Medium,Medium,84,3,Unverified
+Generic variety,Punjab,Bhatinda,Rampuraphul(Nabha Mandi),Bhatinda,Rampuraphul(Nabha Mandi) APMC,Other,Medium | Small,Grade A,,67,9,Unverified
+Named variety and common grade label,Punjab,Ropar (Rupnagar),Ropar,Ropar (Rupnagar),Ropar APMC,Dusheri,Medium,Local | Medium,Medium,39,13,Unverified
+Named variety and common grade label,Punjab,Ropar (Rupnagar),Ropar,Ropar (Rupnagar),Ropar APMC,Langra,Large | Medium,Medium,Medium,34,13,Unverified
+Named variety and common grade label,Punjab,Ropar (Rupnagar),Ropar,Ropar (Rupnagar),Ropar APMC,Safeda,Large | Medium,Local | Medium,Medium,77,13,Unverified
+Named variety and common grade label,Punjab,Ropar (Rupnagar),Ropar,Ropar (Rupnagar),Ropar APMC,Totapuri,Medium,Local | Medium,Medium,46,9,Unverified
+No common variety,Punjab,Sangrur,Sangrur,Sangrur,Sangrur APMC,,,,,,,Unverified
+No common variety,Punjab,Fatehgarh,Sirhind,Fatehgarh,Sirhind APMC,,,,,,,Unverified
+Generic variety,Punjab,Sangrur,Sunam,Sangrur,Sunam APMC,Other,Large,Grade A,,50,2,Unverified
+Generic variety,Punjab,Bhatinda,Talwandi Sabo,Bhatinda,Talwandi Sabo APMC,Other,Large | Medium,Grade A,,30,3,Unverified
+Generic variety,Punjab,Hoshiarpur,Tanda Urmur,Hoshiarpur,Tanda Urmur APMC,Other,Medium,Grade A | Grade B,,42,12,Unverified
+No common variety,Punjab,Ferozpur,Zira,Ferozpur,Zira APMC,,,,,,,Unverified
+Generic variety,Rajasthan,Ajmer,Ajmer(F&V),Ajmer,Ajmer(F&V) APMC,Other,Large,Medium,,169,7,Unverified
+Generic variety,Rajasthan,Bikaner,Bikaner (F&V),Bikaner,Bikaner (F&V) APMC,Other,Medium,Medium,Medium,86,1,Unverified
+No common variety,Rajasthan,Jaipur,Jaipur (F&V),Jaipur,Jaipur (F&V) APMC,,,,,,,Unverified
+Named variety and common grade label,Rajasthan,Jodhpur,Jodhpur (F&V),Jodhpur,Jodhpur (F&V) APMC,Badami,Medium,Medium,Medium,94,13,Unverified
+Named variety and common grade label,Rajasthan,Jodhpur,Jodhpur (F&V),Jodhpur,Jodhpur (F&V) APMC,Langra,Medium,Medium,Medium,92,12,Unverified
+Generic variety,Rajasthan,Jodhpur,Jodhpur (F&V),Jodhpur,Jodhpur (F&V) APMC,Other,Medium,Medium,Medium,2,1,Unverified
+Generic variety,Rajasthan,Kota,Kota (F&V),Kota,Kota (F&V) APMC,Other,Medium,Medium,Medium,116,6,Unverified
+No common variety,Rajasthan,Ganganagar,Sriganganagar (F&V),Ganganagar,Sriganganagar (F&V) APMC,,,,,,,Unverified
+Generic variety,Rajasthan,Udaipur,Udaipur (F&V),Udaipur,Udaipur (F&V) APMC,Other,Large | Medium,Medium,Medium,106,14,Unverified
+Generic variety,Uttar Pradesh,Aligarh,Atrauli,Aligarh,Atrauli APMC,Other,Medium,Medium,Medium,15,3,Unverified
+Named variety and common grade label,Uttar Pradesh,Amroha,Dhanaura,Amroha,Dhanaura APMC,Badami,Medium,Medium,Medium,4,1,Unverified
+No common grade label,Uttar Pradesh,Sitapur,Hargaon (Laharpur),Sitapur,Hargaon (Laharpur) APMC,Dusheri,Medium | Small,Grade C | Local,,65,2,Unverified
+No common variety,Uttar Pradesh,Amroha,Hasanpur,Amroha,Hasanpur APMC,,,,,,,Unverified
+Named variety and common grade label,Uttar Pradesh,Shamli,Kairana,Shamli,Kairana APMC,Dusheri,Medium,Medium,Medium,55,16,Unverified
+Named variety and common grade label,Uttar Pradesh,Farukhabad,Kayamganj,Farukhabad,Kayamganj APMC,Dusheri,Medium,Medium,Medium,28,1,Unverified
+No common grade label,Uttar Pradesh,Mau(Maunathbhanjan),Kopaganj,Mau(Maunathbhanjan),Kopaganj APMC,Dusheri,Medium,Grade B,,1,17,Unverified
+No common grade label,Uttar Pradesh,Saharanpur,Rampurmaniharan,Saharanpur,Rampurmaniharan APMC,Langra,Medium | Small,Grade B | Grade C,,5,2,Unverified
+Generic variety,Uttar Pradesh,Badaun,Shahaswan,Badaun,Shahaswan APMC,Other,Medium,Medium,Medium,42,19,Unverified
+Generic variety,West Bengal,Kolkata,Mechua,Kolkata,Mechua APMC,Other,Large | Medium | Small,Grade A,,372,14,Unverified

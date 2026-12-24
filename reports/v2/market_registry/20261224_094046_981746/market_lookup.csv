@@ -1,0 +1,908 @@
+﻿period,raw_state,raw_district,raw_market,raw_variety,local_key,state,district,market,records
+historical,Andhra Pradesh,Chittor,Bangarupalem,Badami,local_81e9e677be914644,Andhra Pradesh,Chittor,Bangarupalem,17
+historical,Andhra Pradesh,Chittor,Chittoor,Badami,local_3f80a7767ff1059b,Andhra Pradesh,Chittor,Chittoor,34
+historical,Andhra Pradesh,Chittor,Chittoor,Neelam,local_3f80a7767ff1059b,Andhra Pradesh,Chittor,Chittoor,19
+historical,Andhra Pradesh,Chittor,Chittoor,Totapuri,local_3f80a7767ff1059b,Andhra Pradesh,Chittor,Chittoor,59
+historical,Andhra Pradesh,Chittor,Puttur,Badami,local_48e1e279b709a0f7,Andhra Pradesh,Chittor,Puttur,1
+historical,Andhra Pradesh,Chittor,Puttur,Other,local_48e1e279b709a0f7,Andhra Pradesh,Chittor,Puttur,41
+historical,Andhra Pradesh,Chittor,Puttur,Totapuri,local_48e1e279b709a0f7,Andhra Pradesh,Chittor,Puttur,43
+historical,Andhra Pradesh,Chittor,Tirupati,Badami,local_66e0f8b2497d9252,Andhra Pradesh,Chittor,Tirupati,30
+historical,Andhra Pradesh,Chittor,Tirupati,Other,local_66e0f8b2497d9252,Andhra Pradesh,Chittor,Tirupati,30
+historical,Andhra Pradesh,Chittor,Tirupati,Totapuri,local_66e0f8b2497d9252,Andhra Pradesh,Chittor,Tirupati,1
+historical,Andhra Pradesh,East Godavari,Rajahmundry,Other,local_75378e6691e9db8c,Andhra Pradesh,East Godavari,Rajahmundry,64
+historical,Andhra Pradesh,East Godavari,Rajahmundry,Raspuri,local_75378e6691e9db8c,Andhra Pradesh,East Godavari,Rajahmundry,63
+historical,Andhra Pradesh,East Godavari,Rajahmundry,Safeda,local_75378e6691e9db8c,Andhra Pradesh,East Godavari,Rajahmundry,66
+historical,Gujarat,Anand,Khambhat(Veg Yard Khambhat),Badami,local_1dc5ec23e90d9730,Gujarat,Anand,Khambhat(Veg Yard Khambhat),5
+historical,Gujarat,Banaskanth,Deesa(Deesa Veg Yard),Other,local_f47866bfe476dca2,Gujarat,Banaskanth,Deesa(Deesa Veg Yard),78
+historical,Gujarat,Bharuch,Ankleshwar,Badami,local_51dc3538d5daff60,Gujarat,Bharuch,Ankleshwar,3
+historical,Gujarat,Bharuch,Ankleshwar,Keshar,local_51dc3538d5daff60,Gujarat,Bharuch,Ankleshwar,33
+historical,Gujarat,Bharuch,Ankleshwar,Langra,local_51dc3538d5daff60,Gujarat,Bharuch,Ankleshwar,22
+historical,Gujarat,Bharuch,Ankleshwar,Raspuri,local_51dc3538d5daff60,Gujarat,Bharuch,Ankleshwar,8
+historical,Gujarat,Bharuch,Bharuch,Badami,local_92a97eec60b884d5,Gujarat,Bharuch,Bharuch,68
+historical,Gujarat,Bharuch,Bharuch,Hapus(Alphaso),local_92a97eec60b884d5,Gujarat,Bharuch,Bharuch,33
+historical,Gujarat,Bharuch,Bharuch,Keshar,local_92a97eec60b884d5,Gujarat,Bharuch,Bharuch,29
+historical,Gujarat,Bharuch,Bharuch,Langra,local_92a97eec60b884d5,Gujarat,Bharuch,Bharuch,61
+historical,Gujarat,Bharuch,Bharuch,Totapuri,local_92a97eec60b884d5,Gujarat,Bharuch,Bharuch,90
+historical,Gujarat,Gandhinagar,Mansa(Manas Veg Yard),Other,local_e029fbe2ede6bde1,Gujarat,Gandhinagar,Mansa(Manas Veg Yard),32
+historical,Gujarat,Gir Somnath,Talalagir,Keshar,local_dde48dd2a95ed1ab,Gujarat,Gir Somnath,Talalagir,121
+historical,Gujarat,Gir Somnath,Talalagir,Other,local_dde48dd2a95ed1ab,Gujarat,Gir Somnath,Talalagir,2
+historical,Gujarat,Kachchh,K.Mandvi,Keshar,local_571de60ba8d3e6ce,Gujarat,Kachchh,K.Mandvi,14
+historical,Gujarat,Kheda,Nadiyad(Piplag),Other,local_8c3b2f6695666245,Gujarat,Kheda,Nadiyad(Piplag),76
+historical,Gujarat,Mehsana,Mehsana(Mehsana Veg),Other,local_cdf9d4b8df8c5559,Gujarat,Mehsana,Mehsana(Mehsana Veg),39
+historical,Gujarat,Navsari,Navsari,Badami,local_bf65d8d8d1a1b3c8,Gujarat,Navsari,Navsari,46
+historical,Gujarat,Porbandar,Porbandar,Keshar,local_f4936708ddf8fd2f,Gujarat,Porbandar,Porbandar,72
+historical,Gujarat,Rajkot,Gondal(Veg.market Gondal),Keshar,local_7d6de8fc53ae0e55,Gujarat,Rajkot,Gondal(Veg.market Gondal),85
+historical,Gujarat,Surat,Mahuva(Anaval),Keshar,local_f6951ea12b2dc240,Gujarat,Surat,Mahuva(Anaval),30
+historical,Gujarat,Surat,Mahuva(Anaval),Other,local_f6951ea12b2dc240,Gujarat,Surat,Mahuva(Anaval),32
+historical,Gujarat,Surat,Mahuva(Anaval),Raspuri,local_f6951ea12b2dc240,Gujarat,Surat,Mahuva(Anaval),32
+historical,Gujarat,Surat,Mahuva(Anaval),Totapuri,local_f6951ea12b2dc240,Gujarat,Surat,Mahuva(Anaval),25
+historical,Gujarat,Surat,Songadh,Other,local_5e6f863bb8230561,Gujarat,Surat,Songadh,2
+historical,Gujarat,Surendranagar,Vadhvan,Badami,local_7fc653b98de132d0,Gujarat,Surendranagar,Vadhvan,41
+historical,Gujarat,Surendranagar,Vadhvan,Keshar,local_7fc653b98de132d0,Gujarat,Surendranagar,Vadhvan,10
+historical,Gujarat,Surendranagar,Vadhvan,Raspuri,local_7fc653b98de132d0,Gujarat,Surendranagar,Vadhvan,4
+historical,Gujarat,Vadodara(Baroda),Vadodara(Sayajipura),Other,local_828b6233ef2bd7cf,Gujarat,Vadodara(Baroda),Vadodara(Sayajipura),316
+historical,Gujarat,Valsad,Pardi,Keshar,local_2bd1dc53d1fa2d72,Gujarat,Valsad,Pardi,30
+historical,Gujarat,Valsad,Pardi,Other,local_2bd1dc53d1fa2d72,Gujarat,Valsad,Pardi,30
+historical,Gujarat,Valsad,Pardi,Raspuri,local_2bd1dc53d1fa2d72,Gujarat,Valsad,Pardi,14
+historical,Gujarat,Valsad,Pardi(Motavagachiya),Keshar,local_fb2c766379c2692d,Gujarat,Valsad,Pardi(Motavagachiya),29
+historical,Gujarat,Valsad,Pardi(Motavagachiya),Other,local_fb2c766379c2692d,Gujarat,Valsad,Pardi(Motavagachiya),29
+historical,Gujarat,Valsad,Pardi(Motavagachiya),Raspuri,local_fb2c766379c2692d,Gujarat,Valsad,Pardi(Motavagachiya),13
+historical,Gujarat,Valsad,Pardi(Rohinee),Keshar,local_6dc976d194442dd4,Gujarat,Valsad,Pardi(Rohinee),29
+historical,Gujarat,Valsad,Pardi(Rohinee),Other,local_6dc976d194442dd4,Gujarat,Valsad,Pardi(Rohinee),29
+historical,Gujarat,Valsad,Pardi(Rohinee),Raspuri,local_6dc976d194442dd4,Gujarat,Valsad,Pardi(Rohinee),13
+historical,Gujarat,Valsad,Pardi(Ugvada),Keshar,local_5832c73f9fc36fa0,Gujarat,Valsad,Pardi(Ugvada),29
+historical,Gujarat,Valsad,Pardi(Ugvada),Other,local_5832c73f9fc36fa0,Gujarat,Valsad,Pardi(Ugvada),28
+historical,Gujarat,Valsad,Pardi(Ugvada),Raspuri,local_5832c73f9fc36fa0,Gujarat,Valsad,Pardi(Ugvada),12
+historical,Gujarat,Valsad,Pardi(Vapi),Keshar,local_1510aa42670dcf3b,Gujarat,Valsad,Pardi(Vapi),28
+historical,Gujarat,Valsad,Pardi(Vapi),Other,local_1510aa42670dcf3b,Gujarat,Valsad,Pardi(Vapi),28
+historical,Gujarat,Valsad,Pardi(Vapi),Raspuri,local_1510aa42670dcf3b,Gujarat,Valsad,Pardi(Vapi),12
+historical,Gujarat,Valsad,Valsad,Hapus(Alphaso),local_46b49aacfb2ff7d0,Gujarat,Valsad,Valsad,32
+historical,Gujarat,Valsad,Valsad,Keshar,local_46b49aacfb2ff7d0,Gujarat,Valsad,Valsad,36
+historical,Gujarat,Valsad,Valsad,Langra,local_46b49aacfb2ff7d0,Gujarat,Valsad,Valsad,10
+historical,Gujarat,Valsad,Valsad,Other,local_46b49aacfb2ff7d0,Gujarat,Valsad,Valsad,33
+historical,Kerala,Alappuzha,Harippad,Other,local_9a93f50aa6ab73ad,Kerala,Alappuzha,Harippad,96
+historical,Kerala,Ernakulam,Piravam,Other,local_423bb7abb1622c77,Kerala,Ernakulam,Piravam,220
+historical,Kerala,Idukki,Adimali,Other,local_81dea50b82896b46,Kerala,Idukki,Adimali,85
+historical,Kerala,Idukki,Kattappana,Other,local_d96049065b828b25,Kerala,Idukki,Kattappana,184
+historical,Kerala,Idukki,Munnar,Other,local_4e2da933a6dd615c,Kerala,Idukki,Munnar,38
+historical,Kerala,Idukki,Thodupuzha,Other,local_5048822cf83ac9dd,Kerala,Idukki,Thodupuzha,111
+historical,Kerala,Kollam,Chathanoor,Other,local_6c8a01fc2c893f7f,Kerala,Kollam,Chathanoor,13
+historical,Kerala,Kollam,Kollam,Other,local_20bcc905657e53c9,Kerala,Kollam,Kollam,256
+historical,Kerala,Kollam,Kottarakkara,Other,local_e2c952d576f6149b,Kerala,Kollam,Kottarakkara,170
+historical,Kerala,Kollam,Nedumpaikulam  VFPCK,Amrapali,local_5860fb3dfd6f0fb6,Kerala,Kollam,Nedumpaikulam VFPCK,11
+historical,Kerala,Kollam,Punalur,Other,local_ee84dffc0be1f3bc,Kerala,Kollam,Punalur,96
+historical,Kerala,Kollam,Punalur VFPCK,Other,local_741cd46ef7c66827,Kerala,Kollam,Punalur VFPCK,18
+historical,Kerala,Kollam,Veliyam  VFPCK,Other,local_b5870cd5b47df2c7,Kerala,Kollam,Veliyam VFPCK,63
+historical,Kerala,Kottayam,AYMANAM VFPCK,Other,local_c9dc2fec19fa2523,Kerala,Kottayam,AYMANAM VFPCK,1
+historical,Kerala,Kottayam,Mutholy  VFPCK,Amrapali,local_036fd60d575883c3,Kerala,Kottayam,Mutholy VFPCK,1
+historical,Kerala,Kottayam,Mutholy  VFPCK,Other,local_036fd60d575883c3,Kerala,Kottayam,Mutholy VFPCK,1
+historical,Kerala,Kottayam,Thalayolaparambu,Other,local_10729d2402d938bb,Kerala,Kottayam,Thalayolaparambu,272
+historical,Kerala,Kottayam,VAKATHANAM VFPCK,Other,local_b4329238d4fca965,Kerala,Kottayam,VAKATHANAM VFPCK,2
+historical,Kerala,Kozhikode(Calicut),Mukkom,Other,local_322e6c9866fd0ba8,Kerala,Kozhikode(Calicut),Mukkom,1
+historical,Kerala,Malappuram,Kottakkal,Amrapali,local_1633bd0041d0ce71,Kerala,Malappuram,Kottakkal,199
+historical,Kerala,Malappuram,Manjeri,Other,local_8444764dc57f6425,Kerala,Malappuram,Manjeri,143
+historical,Kerala,Malappuram,Perinthalmanna,Other,local_cd2a1ee0be3e54d1,Kerala,Malappuram,Perinthalmanna,7
+historical,Kerala,Palakad,Koduvayoor,Other,local_3a197befe8cd3408,Kerala,Palakad,Koduvayoor,342
+historical,Kerala,Palakad,Kollengode,Other,local_f10a9c07d0022b60,Kerala,Palakad,Kollengode,289
+historical,Kerala,Palakad,PERUMATTY VFPCK,Neelam,local_79bb3039c028f01c,Kerala,Palakad,PERUMATTY VFPCK,1
+historical,Kerala,Palakad,PERUMATTY VFPCK,Other,local_79bb3039c028f01c,Kerala,Palakad,PERUMATTY VFPCK,5
+historical,Kerala,Palakad,Palakkad,Other,local_357c4ca53efc0fae,Kerala,Palakad,Palakkad,65
+historical,Kerala,Palakad,Pattambi,Other,local_ce7ff3fdd4cc6b35,Kerala,Palakad,Pattambi,313
+historical,Kerala,Palakad,vadakarapathy,Badami,local_9405f82a3937e65c,Kerala,Palakad,vadakarapathy,71
+historical,Kerala,Pathanamthitta,Mezhuveli  VFPCK,Other,local_7832920c9760c730,Kerala,Pathanamthitta,Mezhuveli VFPCK,11
+historical,Kerala,Thirssur,Irinjalakkuda,Other,local_4bed1eaec2826d15,Kerala,Thirssur,Irinjalakkuda,3
+historical,Kerala,Thirssur,KODASSERY VFPCK,Other,local_d5bd93c9f0791640,Kerala,Thirssur,KODASSERY VFPCK,1
+historical,Kerala,Thirssur,Pariyaram VFPCK,Badami,local_7d309a8bc2939bc2,Kerala,Thirssur,Pariyaram VFPCK,3
+historical,Kerala,Thirssur,VELOORKKARA VFPCK,Other,local_a08aacdfa17e2a28,Kerala,Thirssur,VELOORKKARA VFPCK,1
+historical,Kerala,Thiruvananthapuram,Balarampuram,Amrapali,local_243c711098352e71,Kerala,Thiruvananthapuram,Balarampuram,171
+historical,Madhya Pradesh,Bhopal,Bhopal(F&V),Other,local_1f4a9a0fb8ddb725,Madhya Pradesh,Bhopal,Bhopal(F&V),73
+historical,Madhya Pradesh,Gwalior,Lashkar(F&V),Dusheri,local_f0bbef671f4e5577,Madhya Pradesh,Gwalior,Lashkar(F&V),23
+historical,Madhya Pradesh,Gwalior,Lashkar(F&V),Other,local_f0bbef671f4e5577,Madhya Pradesh,Gwalior,Lashkar(F&V),28
+historical,Madhya Pradesh,Harda,Timarni(F&V),Dusheri,local_9828bb61ecd04d7d,Madhya Pradesh,Harda,Timarni(F&V),15
+historical,Madhya Pradesh,Hoshangabad,Hoshangabad(F&V),Other,local_a97ae376efc1a1b1,Madhya Pradesh,Hoshangabad,Hoshangabad(F&V),15
+historical,Madhya Pradesh,Indore,Indore(F&V),Other,local_2fb40996d05dfd03,Madhya Pradesh,Indore,Indore(F&V),121
+historical,Madhya Pradesh,Jhabua,Petlawad(F&V),Badami,local_6919094dd769dcd4,Madhya Pradesh,Jhabua,Petlawad(F&V),1
+historical,Madhya Pradesh,Rewa,Rewa(F&V),Badami,local_db9928f6777e240b,Madhya Pradesh,Rewa,Rewa(F&V),3
+historical,Madhya Pradesh,Rewa,Rewa(F&V),Dusheri,local_db9928f6777e240b,Madhya Pradesh,Rewa,Rewa(F&V),19
+historical,Madhya Pradesh,Sagar,Sagar(F&V),Badami,local_093afdb61568c36f,Madhya Pradesh,Sagar,Sagar(F&V),1
+historical,Madhya Pradesh,Sagar,Sagar(F&V),Other,local_093afdb61568c36f,Madhya Pradesh,Sagar,Sagar(F&V),81
+historical,Madhya Pradesh,Sheopur,Sheopurkalan(F&V),Badami,local_83d574d9c29aa50a,Madhya Pradesh,Sheopur,Sheopurkalan(F&V),15
+historical,Madhya Pradesh,Sheopur,Sheopurkalan(F&V),Chausa,local_83d574d9c29aa50a,Madhya Pradesh,Sheopur,Sheopurkalan(F&V),6
+historical,Madhya Pradesh,Sheopur,Sheopurkalan(F&V),Dusheri,local_83d574d9c29aa50a,Madhya Pradesh,Sheopur,Sheopurkalan(F&V),35
+historical,Madhya Pradesh,Sheopur,Sheopurkalan(F&V),Other,local_83d574d9c29aa50a,Madhya Pradesh,Sheopur,Sheopurkalan(F&V),14
+historical,Madhya Pradesh,Singroli,Singroli(F&V),Other,local_4265d77db9f6527d,Madhya Pradesh,Singroli,Singroli(F&V),8
+historical,Punjab,Amritsar,Amritsar(Amritsar Mewa Mandi),Other,local_4f733e1fe91c946c,Punjab,Amritsar,Amritsar(Amritsar Mewa Mandi),77
+historical,Punjab,Barnala,Barnala,Other,local_24d57d994b359cf4,Punjab,Barnala,Barnala,29
+historical,Punjab,Bhatinda,Bathinda,Other,local_745613777011d4b3,Punjab,Bhatinda,Bathinda,59
+historical,Punjab,Bhatinda,Bhagta Bhai Ka,Other,local_d51d5b39f5317fad,Punjab,Bhatinda,Bhagta Bhai Ka,25
+historical,Punjab,Bhatinda,Maur,Other,local_528445076395a846,Punjab,Bhatinda,Maur,2
+historical,Punjab,Bhatinda,Raman,Other,local_911d0dfac3b9fe58,Punjab,Bhatinda,Raman,84
+historical,Punjab,Bhatinda,Rampuraphul(Nabha Mandi),Other,local_837cc68997cc345a,Punjab,Bhatinda,Rampuraphul(Nabha Mandi),67
+historical,Punjab,Bhatinda,Talwandi Sabo,Other,local_dbc25bc24a4539bc,Punjab,Bhatinda,Talwandi Sabo,30
+historical,Punjab,Faridkot,Faridkot,Dusheri,local_9216c8310b16d780,Punjab,Faridkot,Faridkot,8
+historical,Punjab,Fatehgarh,Bassi Pathana,Other,local_57d1cddacadb2d94,Punjab,Fatehgarh,Bassi Pathana,2
+historical,Punjab,Fatehgarh,Bassi Pathana,Safeda,local_57d1cddacadb2d94,Punjab,Fatehgarh,Bassi Pathana,15
+historical,Punjab,Fatehgarh,Sirhind,Other,local_5d71b57cc38fea52,Punjab,Fatehgarh,Sirhind,41
+historical,Punjab,Fazilka,Abohar,Other,local_8d4dc69a4d3b3af4,Punjab,Fazilka,Abohar,40
+historical,Punjab,Fazilka,Fazilka,Other,local_e6aec47b936373fd,Punjab,Fazilka,Fazilka,124
+historical,Punjab,Fazilka,Jalalabad,Other,local_a2c2b2600ebf95cd,Punjab,Fazilka,Jalalabad,128
+historical,Punjab,Ferozpur,Firozepur City,Other,local_57cf0613641d6334,Punjab,Ferozpur,Firozepur City,95
+historical,Punjab,Ferozpur,Guru Har Sahai,Dusheri,local_c978ce670ead7f97,Punjab,Ferozpur,Guru Har Sahai,15
+historical,Punjab,Ferozpur,Guru Har Sahai,Other,local_c978ce670ead7f97,Punjab,Ferozpur,Guru Har Sahai,13
+historical,Punjab,Ferozpur,Zira,Other,local_326055ac64affb7b,Punjab,Ferozpur,Zira,90
+historical,Punjab,Gurdaspur,Batala,Other,local_09adc06ccedaf9ba,Punjab,Gurdaspur,Batala,5
+historical,Punjab,Gurdaspur,Dinanagar,Dusheri,local_15529ebf5eb5fada,Punjab,Gurdaspur,Dinanagar,30
+historical,Punjab,Gurdaspur,Dinanagar,Totapuri,local_15529ebf5eb5fada,Punjab,Gurdaspur,Dinanagar,7
+historical,Punjab,Gurdaspur,Gurdaspur,Other,local_aed6dc73c6b20576,Punjab,Gurdaspur,Gurdaspur,86
+historical,Punjab,Hoshiarpur,Dasuya,Other,local_c2c6bbacd269cbbc,Punjab,Hoshiarpur,Dasuya,3
+historical,Punjab,Hoshiarpur,Garh Shankar,Other,local_1e5e7affa168eef0,Punjab,Hoshiarpur,Garh Shankar,109
+historical,Punjab,Hoshiarpur,Garh Shankar(Mahalpur),Dusheri,local_9323c4989a944700,Punjab,Hoshiarpur,Garh Shankar(Mahalpur),14
+historical,Punjab,Hoshiarpur,Garh Shankar(Mahalpur),Safeda,local_9323c4989a944700,Punjab,Hoshiarpur,Garh Shankar(Mahalpur),25
+historical,Punjab,Hoshiarpur,Mukerian(Talwara),Dusheri,local_9a71bd7122273bcf,Punjab,Hoshiarpur,Mukerian(Talwara),15
+historical,Punjab,Hoshiarpur,Mukerian(Talwara),Other,local_9a71bd7122273bcf,Punjab,Hoshiarpur,Mukerian(Talwara),21
+historical,Punjab,Hoshiarpur,Mukerian(Talwara),Safeda,local_9a71bd7122273bcf,Punjab,Hoshiarpur,Mukerian(Talwara),8
+historical,Punjab,Hoshiarpur,Tanda Urmur,Other,local_f0c3d772fee655bf,Punjab,Hoshiarpur,Tanda Urmur,42
+historical,Punjab,Jalandhar,Bhogpur,Other,local_c512e865642ab77e,Punjab,Jalandhar,Bhogpur,1
+historical,Punjab,Jalandhar,Jalandhar City(Jalandhar),Other,local_eaa423a1c2410bbb,Punjab,Jalandhar,Jalandhar City(Jalandhar),135
+historical,Punjab,Jalandhar,Nakodar,Other,local_4268cf784c0f61e5,Punjab,Jalandhar,Nakodar,2
+historical,Punjab,Ludhiana,Jagraon,Other,local_0f90160d9b3e973c,Punjab,Ludhiana,Jagraon,56
+historical,Punjab,Ludhiana,Khanna,Other,local_13cfa6575029ac25,Punjab,Ludhiana,Khanna,66
+historical,Punjab,Ludhiana,Ludhiana,Other,local_2f9bdea8fcac0d83,Punjab,Ludhiana,Ludhiana,133
+historical,Punjab,Mansa,Budalada,Other,local_6615a09af7dc9bf7,Punjab,Mansa,Budalada,75
+historical,Punjab,Mansa,Mansa,Other,local_4fc7c7141dd86510,Punjab,Mansa,Mansa,109
+historical,Punjab,Moga,Baghapurana,Badami,local_c26cd5b2d4a4c587,Punjab,Moga,Baghapurana,9
+historical,Punjab,Moga,Moga,Other,local_fbfff96a82c3fab2,Punjab,Moga,Moga,20
+historical,Punjab,Mohali,Banur,Other,local_d339130d78c7198d,Punjab,Mohali,Banur,87
+historical,Punjab,Mohali,Kharar,Other,local_00aeb4db427f17c6,Punjab,Mohali,Kharar,83
+historical,Punjab,Mohali,Kurali,Other,local_a5597029ebc4287b,Punjab,Mohali,Kurali,34
+historical,Punjab,Muktsar,Bariwala,Dusheri,local_db6a0c790d2ab70e,Punjab,Muktsar,Bariwala,20
+historical,Punjab,Muktsar,Bariwala,Other,local_db6a0c790d2ab70e,Punjab,Muktsar,Bariwala,4
+historical,Punjab,Muktsar,Bariwala,Safeda,local_db6a0c790d2ab70e,Punjab,Muktsar,Bariwala,5
+historical,Punjab,Muktsar,Giddarbaha,Other,local_e1c67d9367dc2e2d,Punjab,Muktsar,Giddarbaha,5
+historical,Punjab,Muktsar,Malout,Other,local_83f37c6894e1f500,Punjab,Muktsar,Malout,104
+historical,Punjab,Muktsar,Muktsar,Dusheri,local_686cade8c05711f1,Punjab,Muktsar,Muktsar,59
+historical,Punjab,Nawanshahr,Banga,Other,local_95999742d2f05112,Punjab,Nawanshahr,Banga,13
+historical,Punjab,Nawanshahr,Nawan Shahar(Subzi Mandi),Dusheri,local_4962881ef7b69ead,Punjab,Nawanshahr,Nawan Shahar(Subzi Mandi),2
+historical,Punjab,Nawanshahr,Nawan Shahar(Subzi Mandi),Other,local_4962881ef7b69ead,Punjab,Nawanshahr,Nawan Shahar(Subzi Mandi),130
+historical,Punjab,Pathankot,Pathankot,Other,local_9e43754fc0d6374e,Punjab,Pathankot,Pathankot,38
+historical,Punjab,Patiala,Dudhansadhan,Other,local_d423622b753b60ab,Punjab,Patiala,Dudhansadhan,8
+historical,Punjab,Patiala,Nabha,Other,local_052477a26251d52d,Punjab,Patiala,Nabha,112
+historical,Punjab,Patiala,Patiala,Other,local_38af0f13e91e5f86,Punjab,Patiala,Patiala,71
+historical,Punjab,Patiala,Patran,Other,local_005b3922d333a7b8,Punjab,Patiala,Patran,124
+historical,Punjab,Patiala,Rajpura,Other,local_5847375882f57749,Punjab,Patiala,Rajpura,176
+historical,Punjab,Patiala,Samana,Dusheri,local_940d80cdfbb1ebbd,Punjab,Patiala,Samana,50
+historical,Punjab,Patiala,Samana,Langra,local_940d80cdfbb1ebbd,Punjab,Patiala,Samana,1
+historical,Punjab,Ropar (Rupnagar),Chamkaur Sahib,Other,local_89544c0258606533,Punjab,Ropar (Rupnagar),Chamkaur Sahib,94
+historical,Punjab,Ropar (Rupnagar),Morinda,Dusheri,local_96c0d5cf950e190c,Punjab,Ropar (Rupnagar),Morinda,37
+historical,Punjab,Ropar (Rupnagar),Morinda,Safeda,local_96c0d5cf950e190c,Punjab,Ropar (Rupnagar),Morinda,3
+historical,Punjab,Ropar (Rupnagar),Ropar,Dusheri,local_263386be38de832e,Punjab,Ropar (Rupnagar),Ropar,39
+historical,Punjab,Ropar (Rupnagar),Ropar,Keshar,local_263386be38de832e,Punjab,Ropar (Rupnagar),Ropar,5
+historical,Punjab,Ropar (Rupnagar),Ropar,Langra,local_263386be38de832e,Punjab,Ropar (Rupnagar),Ropar,34
+historical,Punjab,Ropar (Rupnagar),Ropar,Other,local_263386be38de832e,Punjab,Ropar (Rupnagar),Ropar,27
+historical,Punjab,Ropar (Rupnagar),Ropar,Safeda,local_263386be38de832e,Punjab,Ropar (Rupnagar),Ropar,77
+historical,Punjab,Ropar (Rupnagar),Ropar,Totapuri,local_263386be38de832e,Punjab,Ropar (Rupnagar),Ropar,46
+historical,Punjab,Sangrur,Ahmedgarh,Badami,local_225fe4599a9a9a59,Punjab,Sangrur,Ahmedgarh,6
+historical,Punjab,Sangrur,Bhawanigarh,Other,local_194ffef2940411d7,Punjab,Sangrur,Bhawanigarh,124
+historical,Punjab,Sangrur,Dhuri,Other,local_6ea786417c30ebd6,Punjab,Sangrur,Dhuri,54
+historical,Punjab,Sangrur,Dhuri,Safeda,local_6ea786417c30ebd6,Punjab,Sangrur,Dhuri,32
+historical,Punjab,Sangrur,Lehra Gaga,Other,local_df4612f9ac1c2989,Punjab,Sangrur,Lehra Gaga,86
+historical,Punjab,Sangrur,Malerkotla,Badami,local_534158d428ad86fd,Punjab,Sangrur,Malerkotla,8
+historical,Punjab,Sangrur,Sangrur,Other,local_da88eba8bfb81950,Punjab,Sangrur,Sangrur,1
+historical,Punjab,Sangrur,Sunam,Dusheri,local_a83caddb986335e6,Punjab,Sangrur,Sunam,2
+historical,Punjab,Sangrur,Sunam,Other,local_a83caddb986335e6,Punjab,Sangrur,Sunam,50
+historical,Punjab,Tarntaran,Patti,Other,local_4d00383cab26483e,Punjab,Tarntaran,Patti,5
+historical,Punjab,kapurthala,Phagwara,Other,local_bf6b0c1c09bcb527,Punjab,kapurthala,Phagwara,92
+historical,Rajasthan,Ajmer,Ajmer(F&V),Other,local_e2b84b749a0123a5,Rajasthan,Ajmer,Ajmer(F&V),169
+historical,Rajasthan,Alwar,Alwar (F&V),Other,local_a92047351e5225df,Rajasthan,Alwar,Alwar (F&V),120
+historical,Rajasthan,Bikaner,Bikaner (F&V),Other,local_3444c38e2ddf8615,Rajasthan,Bikaner,Bikaner (F&V),86
+historical,Rajasthan,Bikaner,Nokha,Other,local_0f60c26a61355b99,Rajasthan,Bikaner,Nokha,2
+historical,Rajasthan,Ganganagar,Sriganganagar (F&V),Other,local_08c952a898e4c4a3,Rajasthan,Ganganagar,Sriganganagar (F&V),183
+historical,Rajasthan,Jaipur,Jaipur (F&V),Badami,local_9363d97e32e81bdd,Rajasthan,Jaipur,Jaipur (F&V),75
+historical,Rajasthan,Jaipur Rural,Chomu (F&V),Other,local_99c03dd299971634,Rajasthan,Jaipur Rural,Chomu (F&V),9
+historical,Rajasthan,Jalore,Jalore,Badami,local_c9de475ddeb54e18,Rajasthan,Jalore,Jalore,1
+historical,Rajasthan,Jalore,Jalore,Other,local_c9de475ddeb54e18,Rajasthan,Jalore,Jalore,3
+historical,Rajasthan,Jodhpur,Jodhpur (F&V),Badami,local_26067d567ea6aae1,Rajasthan,Jodhpur,Jodhpur (F&V),94
+historical,Rajasthan,Jodhpur,Jodhpur (F&V),Hapus(Alphaso),local_26067d567ea6aae1,Rajasthan,Jodhpur,Jodhpur (F&V),48
+historical,Rajasthan,Jodhpur,Jodhpur (F&V),Keshar,local_26067d567ea6aae1,Rajasthan,Jodhpur,Jodhpur (F&V),48
+historical,Rajasthan,Jodhpur,Jodhpur (F&V),Langra,local_26067d567ea6aae1,Rajasthan,Jodhpur,Jodhpur (F&V),92
+historical,Rajasthan,Jodhpur,Jodhpur (F&V),Other,local_26067d567ea6aae1,Rajasthan,Jodhpur,Jodhpur (F&V),2
+historical,Rajasthan,Kota,Kota (F&V),Other,local_2ea4078cd4768c74,Rajasthan,Kota,Kota (F&V),116
+historical,Rajasthan,Udaipur,Udaipur (F&V),Other,local_6012902206fe0e38,Rajasthan,Udaipur,Udaipur (F&V),106
+historical,Uttar Pradesh,Agra,Agra,Chausa,local_722c0e65055516c1,Uttar Pradesh,Agra,Agra,17
+historical,Uttar Pradesh,Agra,Agra,Dusheri,local_722c0e65055516c1,Uttar Pradesh,Agra,Agra,18
+historical,Uttar Pradesh,Agra,Agra,Langra,local_722c0e65055516c1,Uttar Pradesh,Agra,Agra,12
+historical,Uttar Pradesh,Agra,Agra,Safeda,local_722c0e65055516c1,Uttar Pradesh,Agra,Agra,32
+historical,Uttar Pradesh,Agra,Fatehpur Sikri,Dusheri,local_310e8cfb7dd43a37,Uttar Pradesh,Agra,Fatehpur Sikri,2
+historical,Uttar Pradesh,Aligarh,Aligarh,Dusheri,local_e28cadd4a4aa275c,Uttar Pradesh,Aligarh,Aligarh,55
+historical,Uttar Pradesh,Aligarh,Atrauli,Other,local_6d1666f86ee300c8,Uttar Pradesh,Aligarh,Atrauli,15
+historical,Uttar Pradesh,Aligarh,Khair,Dusheri,local_1d89160ed8f9f235,Uttar Pradesh,Aligarh,Khair,35
+historical,Uttar Pradesh,Ambedkarnagar,Akbarpur,Chausa,local_3b312e155b13e383,Uttar Pradesh,Ambedkarnagar,Akbarpur,7
+historical,Uttar Pradesh,Ambedkarnagar,Akbarpur,Dusheri,local_3b312e155b13e383,Uttar Pradesh,Ambedkarnagar,Akbarpur,21
+historical,Uttar Pradesh,Amethi,Jafarganj,Dusheri,local_d39872f3888d1934,Uttar Pradesh,Amethi,Jafarganj,2
+historical,Uttar Pradesh,Amethi,Jafarganj,Langra,local_d39872f3888d1934,Uttar Pradesh,Amethi,Jafarganj,1
+historical,Uttar Pradesh,Amroha,Amroha,Other,local_8deb7a3e2a54cf2f,Uttar Pradesh,Amroha,Amroha,36
+historical,Uttar Pradesh,Amroha,Dhanaura,Badami,local_6672ed710e5509d2,Uttar Pradesh,Amroha,Dhanaura,4
+historical,Uttar Pradesh,Amroha,Hasanpur,Badami,local_056879218af5e2d0,Uttar Pradesh,Amroha,Hasanpur,64
+historical,Uttar Pradesh,Ayodhya,Rudauli,Chausa,local_00086f1695e43f24,Uttar Pradesh,Ayodhya,Rudauli,14
+historical,Uttar Pradesh,Ayodhya,Rudauli,Dusheri,local_00086f1695e43f24,Uttar Pradesh,Ayodhya,Rudauli,30
+historical,Uttar Pradesh,Ayodhya,Rudauli,Safeda,local_00086f1695e43f24,Uttar Pradesh,Ayodhya,Rudauli,2
+historical,Uttar Pradesh,Azamgarh,Azamgarh,Dusheri,local_56ade689f2ebd41c,Uttar Pradesh,Azamgarh,Azamgarh,1
+historical,Uttar Pradesh,Badaun,Shahaswan,Other,local_88a0e0e8ea22472e,Uttar Pradesh,Badaun,Shahaswan,42
+historical,Uttar Pradesh,Badaun,Wazirganj,Dusheri,local_8c01216eb38843e5,Uttar Pradesh,Badaun,Wazirganj,38
+historical,Uttar Pradesh,Bahraich,Bahraich,Badami,local_620a6c53c575b8aa,Uttar Pradesh,Bahraich,Bahraich,20
+historical,Uttar Pradesh,Bahraich,Bahraich,Dusheri,local_620a6c53c575b8aa,Uttar Pradesh,Bahraich,Bahraich,70
+historical,Uttar Pradesh,Bahraich,Naanpara,Dusheri,local_5e6609ea943a87dc,Uttar Pradesh,Bahraich,Naanpara,51
+historical,Uttar Pradesh,Banda,Banda,Chausa,local_e0ec49aa7a77e51b,Uttar Pradesh,Banda,Banda,6
+historical,Uttar Pradesh,Barabanki,Barabanki,Dusheri,local_93caa79b7911d699,Uttar Pradesh,Barabanki,Barabanki,28
+historical,Uttar Pradesh,Barabanki,Safdarganj,Chausa,local_7af6fb2826c59235,Uttar Pradesh,Barabanki,Safdarganj,11
+historical,Uttar Pradesh,Barabanki,Safdarganj,Dusheri,local_7af6fb2826c59235,Uttar Pradesh,Barabanki,Safdarganj,19
+historical,Uttar Pradesh,Bijnor,Bijnaur,Dusheri,local_650dd7b4263dc019,Uttar Pradesh,Bijnor,Bijnaur,31
+historical,Uttar Pradesh,Bulandshahar,Anoop Shahar,Dusheri,local_dd7d751a065a0ea7,Uttar Pradesh,Bulandshahar,Anoop Shahar,44
+historical,Uttar Pradesh,Bulandshahar,Buland Shahr,Chausa,local_acb6ea24b074a851,Uttar Pradesh,Bulandshahar,Buland Shahr,7
+historical,Uttar Pradesh,Bulandshahar,Buland Shahr,Dusheri,local_acb6ea24b074a851,Uttar Pradesh,Bulandshahar,Buland Shahr,28
+historical,Uttar Pradesh,Bulandshahar,Jahangirabad,Dusheri,local_0f368c7fc4c3f67a,Uttar Pradesh,Bulandshahar,Jahangirabad,10
+historical,Uttar Pradesh,Bulandshahar,Khurja,Dusheri,local_73af7fa294d2659b,Uttar Pradesh,Bulandshahar,Khurja,28
+historical,Uttar Pradesh,Bulandshahar,Sikanderabad,Chausa,local_a4a1785b0521ba14,Uttar Pradesh,Bulandshahar,Sikanderabad,22
+historical,Uttar Pradesh,Bulandshahar,Siyana,Dusheri,local_c6965754e97e98a9,Uttar Pradesh,Bulandshahar,Siyana,82
+historical,Uttar Pradesh,Deoria,Devariya,Dusheri,local_cb4ab138985d12ec,Uttar Pradesh,Deoria,Devariya,35
+historical,Uttar Pradesh,Etah,Aliganj,Badami,local_69ed4c10af804fec,Uttar Pradesh,Etah,Aliganj,1
+historical,Uttar Pradesh,Etah,Etah,Dusheri,local_2e8e3a44817bbbe0,Uttar Pradesh,Etah,Etah,46
+historical,Uttar Pradesh,Farukhabad,Farukhabad,Dusheri,local_ce1278e5341a90d9,Uttar Pradesh,Farukhabad,Farukhabad,53
+historical,Uttar Pradesh,Farukhabad,Kamlaganj,Dusheri,local_d08120c0a764d8fb,Uttar Pradesh,Farukhabad,Kamlaganj,15
+historical,Uttar Pradesh,Farukhabad,Kayamganj,Dusheri,local_ea8ba60acd2d2c1e,Uttar Pradesh,Farukhabad,Kayamganj,28
+historical,Uttar Pradesh,Farukhabad,Mohamadabad,Dusheri,local_892eb8c7ed4a0ccb,Uttar Pradesh,Farukhabad,Mohamadabad,35
+historical,Uttar Pradesh,Fatehpur,Khaga,Chausa,local_ca289229b9b4484e,Uttar Pradesh,Fatehpur,Khaga,10
+historical,Uttar Pradesh,Fatehpur,Khaga,Dusheri,local_ca289229b9b4484e,Uttar Pradesh,Fatehpur,Khaga,33
+historical,Uttar Pradesh,Fatehpur,Khaga,Fazli,local_ca289229b9b4484e,Uttar Pradesh,Fatehpur,Khaga,12
+historical,Uttar Pradesh,Firozabad,Shikohabad,Chausa,local_c3e0a725687df3d6,Uttar Pradesh,Firozabad,Shikohabad,6
+historical,Uttar Pradesh,Firozabad,Tundla,Dusheri,local_716fd0cea1d61cf7,Uttar Pradesh,Firozabad,Tundla,9
+historical,Uttar Pradesh,Gautam Budh Nagar,Dadri,Chausa,local_78d847f8a6f90228,Uttar Pradesh,Gautam Budh Nagar,Dadri,42
+historical,Uttar Pradesh,Gautam Budh Nagar,Dadri,Dusheri,local_78d847f8a6f90228,Uttar Pradesh,Gautam Budh Nagar,Dadri,25
+historical,Uttar Pradesh,Gautam Budh Nagar,Dadri,Safeda,local_78d847f8a6f90228,Uttar Pradesh,Gautam Budh Nagar,Dadri,41
+historical,Uttar Pradesh,Ghaziabad,Ghaziabad,Chausa,local_1d21efd9f9ff3c50,Uttar Pradesh,Ghaziabad,Ghaziabad,52
+historical,Uttar Pradesh,Ghaziabad,Ghaziabad,Dusheri,local_1d21efd9f9ff3c50,Uttar Pradesh,Ghaziabad,Ghaziabad,25
+historical,Uttar Pradesh,Ghaziabad,Ghaziabad,Safeda,local_1d21efd9f9ff3c50,Uttar Pradesh,Ghaziabad,Ghaziabad,48
+historical,Uttar Pradesh,Ghaziabad,Muradnagar,Chausa,local_b4ac1ce4a4bbb81d,Uttar Pradesh,Ghaziabad,Muradnagar,9
+historical,Uttar Pradesh,Ghaziabad,Muradnagar,Dusheri,local_b4ac1ce4a4bbb81d,Uttar Pradesh,Ghaziabad,Muradnagar,30
+historical,Uttar Pradesh,Ghaziabad,Muradnagar,Safeda,local_b4ac1ce4a4bbb81d,Uttar Pradesh,Ghaziabad,Muradnagar,2
+historical,Uttar Pradesh,Ghaziabad,Noida,Chausa,local_c820e8fa1a4c8c6f,Uttar Pradesh,Ghaziabad,Noida,3
+historical,Uttar Pradesh,Ghazipur,Gazipur,Dusheri,local_6e8019c41b015c7c,Uttar Pradesh,Ghazipur,Gazipur,40
+historical,Uttar Pradesh,Gonda,Gonda,Badami,local_f5348d4851bb0b9e,Uttar Pradesh,Gonda,Gonda,26
+historical,Uttar Pradesh,Gonda,Gonda,Chausa,local_f5348d4851bb0b9e,Uttar Pradesh,Gonda,Gonda,29
+historical,Uttar Pradesh,Gonda,Gonda,Dusheri,local_f5348d4851bb0b9e,Uttar Pradesh,Gonda,Gonda,50
+historical,Uttar Pradesh,Gonda,Gonda,Safeda,local_f5348d4851bb0b9e,Uttar Pradesh,Gonda,Gonda,16
+historical,Uttar Pradesh,Gonda,Nawabganj,Chausa,local_d70532bb1cf2c2fe,Uttar Pradesh,Gonda,Nawabganj,8
+historical,Uttar Pradesh,Gonda,Nawabganj,Dusheri,local_d70532bb1cf2c2fe,Uttar Pradesh,Gonda,Nawabganj,57
+historical,Uttar Pradesh,Gorakhpur,Gorakhpur,Dusheri,local_3a6a1138fb576584,Uttar Pradesh,Gorakhpur,Gorakhpur,85
+historical,Uttar Pradesh,Hamirpur,Bharuasumerpur,Chausa,local_9b8db8960dc2b5fa,Uttar Pradesh,Hamirpur,Bharuasumerpur,1
+historical,Uttar Pradesh,Hamirpur,Bharuasumerpur,Dusheri,local_9b8db8960dc2b5fa,Uttar Pradesh,Hamirpur,Bharuasumerpur,11
+historical,Uttar Pradesh,Hamirpur,Bharuasumerpur,Langra,local_9b8db8960dc2b5fa,Uttar Pradesh,Hamirpur,Bharuasumerpur,1
+historical,Uttar Pradesh,Hamirpur,Bharuasumerpur,Safeda,local_9b8db8960dc2b5fa,Uttar Pradesh,Hamirpur,Bharuasumerpur,1
+historical,Uttar Pradesh,Hardoi,Sandila,Chausa,local_4180836843e07488,Uttar Pradesh,Hardoi,Sandila,8
+historical,Uttar Pradesh,Hardoi,Sandila,Dusheri,local_4180836843e07488,Uttar Pradesh,Hardoi,Sandila,48
+historical,Uttar Pradesh,Hathras,Haathras,Chausa,local_87852e3bd5a2ad1c,Uttar Pradesh,Hathras,Haathras,35
+historical,Uttar Pradesh,Jalaun (Orai),Jalaun,Badami,local_395ed56442ad74d8,Uttar Pradesh,Jalaun (Orai),Jalaun,25
+historical,Uttar Pradesh,Jalaun (Orai),Jalaun,Chausa,local_395ed56442ad74d8,Uttar Pradesh,Jalaun (Orai),Jalaun,7
+historical,Uttar Pradesh,Jalaun (Orai),Jalaun,Dusheri,local_395ed56442ad74d8,Uttar Pradesh,Jalaun (Orai),Jalaun,76
+historical,Uttar Pradesh,Jalaun (Orai),Jalaun,Neelam,local_395ed56442ad74d8,Uttar Pradesh,Jalaun (Orai),Jalaun,3
+historical,Uttar Pradesh,Jalaun (Orai),Jalaun,Safeda,local_395ed56442ad74d8,Uttar Pradesh,Jalaun (Orai),Jalaun,9
+historical,Uttar Pradesh,Jalaun (Orai),Orai,Dusheri,local_9b30b08676f023f0,Uttar Pradesh,Jalaun (Orai),Orai,40
+historical,Uttar Pradesh,Jalaun (Orai),Orai,Other,local_9b30b08676f023f0,Uttar Pradesh,Jalaun (Orai),Orai,25
+historical,Uttar Pradesh,Jaunpur,Jaunpur,Dusheri,local_e6ebbd0e25fa3fb7,Uttar Pradesh,Jaunpur,Jaunpur,46
+historical,Uttar Pradesh,Jaunpur,Shahganj,Other,local_9b2eb2b3909f43f9,Uttar Pradesh,Jaunpur,Shahganj,21
+historical,Uttar Pradesh,Jhansi,Jhansi,Badami,local_c494af40ab97ad90,Uttar Pradesh,Jhansi,Jhansi,15
+historical,Uttar Pradesh,Jhansi,Jhansi,Chausa,local_c494af40ab97ad90,Uttar Pradesh,Jhansi,Jhansi,3
+historical,Uttar Pradesh,Jhansi,Jhansi,Dusheri,local_c494af40ab97ad90,Uttar Pradesh,Jhansi,Jhansi,5
+historical,Uttar Pradesh,Kannuj,Chhibramau,Dusheri,local_effe4e1ef5b05649,Uttar Pradesh,Kannuj,Chhibramau,23
+historical,Uttar Pradesh,Kannuj,Chhibramau,Safeda,local_effe4e1ef5b05649,Uttar Pradesh,Kannuj,Chhibramau,15
+historical,Uttar Pradesh,Kanpur,Varipaal,Dusheri,local_6a137d9ecf714656,Uttar Pradesh,Kanpur,Varipaal,22
+historical,Uttar Pradesh,Kanpur,Varipaal,Langra,local_6a137d9ecf714656,Uttar Pradesh,Kanpur,Varipaal,36
+historical,Uttar Pradesh,Kanpur,Varipaal,Safeda,local_6a137d9ecf714656,Uttar Pradesh,Kanpur,Varipaal,2
+historical,Uttar Pradesh,Kanpur Dehat,Pukharayan,Dusheri,local_9f81574cbab6c624,Uttar Pradesh,Kanpur Dehat,Pukharayan,51
+historical,Uttar Pradesh,Khiri (Lakhimpur),Maigalganj,Dusheri,local_f4f2aa2b25fe8c78,Uttar Pradesh,Khiri (Lakhimpur),Maigalganj,29
+historical,Uttar Pradesh,Lucknow,Lucknow,Dusheri,local_2fb0dc9d715c26b5,Uttar Pradesh,Lucknow,Lucknow,52
+historical,Uttar Pradesh,Maharajganj,Nautnava,Dusheri,local_c611e8805fa60ef0,Uttar Pradesh,Maharajganj,Nautnava,56
+historical,Uttar Pradesh,Mahoba,Mahoba,Dusheri,local_a5eb7f83560ece6a,Uttar Pradesh,Mahoba,Mahoba,2
+historical,Uttar Pradesh,Mainpuri,Ghiraur,Dusheri,local_e986bed03e9c2341,Uttar Pradesh,Mainpuri,Ghiraur,34
+historical,Uttar Pradesh,Mainpuri,Ghiraur,Safeda,local_e986bed03e9c2341,Uttar Pradesh,Mainpuri,Ghiraur,20
+historical,Uttar Pradesh,Mainpuri,Mainpuri,Dusheri,local_4f7fbb93c30f4bb1,Uttar Pradesh,Mainpuri,Mainpuri,44
+historical,Uttar Pradesh,Mainpuri,Mainpuri,Safeda,local_4f7fbb93c30f4bb1,Uttar Pradesh,Mainpuri,Mainpuri,29
+historical,Uttar Pradesh,Mathura,Mathura,Chausa,local_4dad50d045366952,Uttar Pradesh,Mathura,Mathura,10
+historical,Uttar Pradesh,Mathura,Mathura,Dusheri,local_4dad50d045366952,Uttar Pradesh,Mathura,Mathura,21
+historical,Uttar Pradesh,Mathura,Mathura,Langra,local_4dad50d045366952,Uttar Pradesh,Mathura,Mathura,17
+historical,Uttar Pradesh,Mathura,Mathura,Safeda,local_4dad50d045366952,Uttar Pradesh,Mathura,Mathura,24
+historical,Uttar Pradesh,Mau(Maunathbhanjan),Kopaganj,Dusheri,local_0e3ee12c5de02a72,Uttar Pradesh,Mau(Maunathbhanjan),Kopaganj,1
+historical,Uttar Pradesh,Meerut,Sardhana,Dusheri,local_e54afdf26e3f2766,Uttar Pradesh,Meerut,Sardhana,18
+historical,Uttar Pradesh,Meerut,Sardhana,Other,local_e54afdf26e3f2766,Uttar Pradesh,Meerut,Sardhana,15
+historical,Uttar Pradesh,Mirzapur,Ahirora,Chausa,local_ac0f83d2f655c109,Uttar Pradesh,Mirzapur,Ahirora,3
+historical,Uttar Pradesh,Mirzapur,Ahirora,Dusheri,local_ac0f83d2f655c109,Uttar Pradesh,Mirzapur,Ahirora,6
+historical,Uttar Pradesh,Mirzapur,Ahirora,Langra,local_ac0f83d2f655c109,Uttar Pradesh,Mirzapur,Ahirora,18
+historical,Uttar Pradesh,Muzaffarnagar,Khatauli,Dusheri,local_656aa38fa9c5d2c7,Uttar Pradesh,Muzaffarnagar,Khatauli,2
+historical,Uttar Pradesh,Muzaffarnagar,Khatauli,Safeda,local_656aa38fa9c5d2c7,Uttar Pradesh,Muzaffarnagar,Khatauli,1
+historical,Uttar Pradesh,Muzaffarnagar,Shahpur,Chausa,local_afafb020efa3f2c0,Uttar Pradesh,Muzaffarnagar,Shahpur,17
+historical,Uttar Pradesh,Muzaffarnagar,Shahpur,Dusheri,local_afafb020efa3f2c0,Uttar Pradesh,Muzaffarnagar,Shahpur,14
+historical,Uttar Pradesh,Muzaffarnagar,Shahpur,Other,local_afafb020efa3f2c0,Uttar Pradesh,Muzaffarnagar,Shahpur,1
+historical,Uttar Pradesh,Prayagraj,Allahabad,Badami,local_c4c478f671c67185,Uttar Pradesh,Prayagraj,Allahabad,32
+historical,Uttar Pradesh,Prayagraj,Allahabad,Chausa,local_c4c478f671c67185,Uttar Pradesh,Prayagraj,Allahabad,20
+historical,Uttar Pradesh,Prayagraj,Allahabad,Dusheri,local_c4c478f671c67185,Uttar Pradesh,Prayagraj,Allahabad,1
+historical,Uttar Pradesh,Prayagraj,Allahabad,Fazli,local_c4c478f671c67185,Uttar Pradesh,Prayagraj,Allahabad,2
+historical,Uttar Pradesh,Prayagraj,Allahabad,Langra,local_c4c478f671c67185,Uttar Pradesh,Prayagraj,Allahabad,14
+historical,Uttar Pradesh,Prayagraj,Allahabad,Safeda,local_c4c478f671c67185,Uttar Pradesh,Prayagraj,Allahabad,7
+historical,Uttar Pradesh,Raebarelli,Lalganj,Dusheri,local_e5ac8a6eab956ceb,Uttar Pradesh,Raebarelli,Lalganj,37
+historical,Uttar Pradesh,Raebarelli,Raibareilly,Dusheri,local_57c3508b6b233789,Uttar Pradesh,Raebarelli,Raibareilly,49
+historical,Uttar Pradesh,Rampur,Vilaspur,Chausa,local_6b872812b249de85,Uttar Pradesh,Rampur,Vilaspur,47
+historical,Uttar Pradesh,Rampur,Vilaspur,Dusheri,local_6b872812b249de85,Uttar Pradesh,Rampur,Vilaspur,38
+historical,Uttar Pradesh,Saharanpur,Deoband,Chausa,local_ae01126f351142e8,Uttar Pradesh,Saharanpur,Deoband,4
+historical,Uttar Pradesh,Saharanpur,Rampurmaniharan,Chausa,local_a263864b91550dbe,Uttar Pradesh,Saharanpur,Rampurmaniharan,9
+historical,Uttar Pradesh,Saharanpur,Rampurmaniharan,Dusheri,local_a263864b91550dbe,Uttar Pradesh,Saharanpur,Rampurmaniharan,5
+historical,Uttar Pradesh,Saharanpur,Rampurmaniharan,Langra,local_a263864b91550dbe,Uttar Pradesh,Saharanpur,Rampurmaniharan,5
+historical,Uttar Pradesh,Saharanpur,Saharanpur,Chausa,local_b501e5e471c4e1a0,Uttar Pradesh,Saharanpur,Saharanpur,18
+historical,Uttar Pradesh,Saharanpur,Saharanpur,Langra,local_b501e5e471c4e1a0,Uttar Pradesh,Saharanpur,Saharanpur,1
+historical,Uttar Pradesh,Sambhal,Chandausi,Dusheri,local_ee9fdf7cabb1b394,Uttar Pradesh,Sambhal,Chandausi,4
+historical,Uttar Pradesh,Sambhal,Muradabad,Dusheri,local_756af58c0548aedc,Uttar Pradesh,Sambhal,Muradabad,19
+historical,Uttar Pradesh,Sant Kabir Nagar,Khalilabad,Other,local_417cf2218856fa6a,Uttar Pradesh,Sant Kabir Nagar,Khalilabad,15
+historical,Uttar Pradesh,Shahjahanpur,Puwaha,Dusheri,local_8771d328d983d87f,Uttar Pradesh,Shahjahanpur,Puwaha,31
+historical,Uttar Pradesh,Shahjahanpur,Shahjahanpur,Dusheri,local_7b6be3befd5a3f91,Uttar Pradesh,Shahjahanpur,Shahjahanpur,8
+historical,Uttar Pradesh,Shamli,Kairana,Dusheri,local_e9ce3a34f3d1f383,Uttar Pradesh,Shamli,Kairana,55
+historical,Uttar Pradesh,Shamli,Shamli,Chausa,local_1797cede308c499a,Uttar Pradesh,Shamli,Shamli,19
+historical,Uttar Pradesh,Shamli,Shamli,Dusheri,local_1797cede308c499a,Uttar Pradesh,Shamli,Shamli,34
+historical,Uttar Pradesh,Shamli,Thanabhavan,Chausa,local_a9adb53a9b7c7339,Uttar Pradesh,Shamli,Thanabhavan,5
+historical,Uttar Pradesh,Shamli,Thanabhavan,Dusheri,local_a9adb53a9b7c7339,Uttar Pradesh,Shamli,Thanabhavan,20
+historical,Uttar Pradesh,Shamli,Thanabhavan,Langra,local_a9adb53a9b7c7339,Uttar Pradesh,Shamli,Thanabhavan,4
+historical,Uttar Pradesh,Shravasti,Bhinga,Dusheri,local_1e5999825c3d1eaf,Uttar Pradesh,Shravasti,Bhinga,31
+historical,Uttar Pradesh,Shravasti,Bhinga,Fazli,local_1e5999825c3d1eaf,Uttar Pradesh,Shravasti,Bhinga,4
+historical,Uttar Pradesh,Siddharth Nagar,Sahiyapur,Badami,local_35d45622b9236bc3,Uttar Pradesh,Siddharth Nagar,Sahiyapur,3
+historical,Uttar Pradesh,Sitapur,Hargaon (Laharpur),Dusheri,local_81075692ee8325b2,Uttar Pradesh,Sitapur,Hargaon (Laharpur),65
+historical,Uttar Pradesh,Sitapur,Sitapur,Dusheri,local_c8ff83557b71a05b,Uttar Pradesh,Sitapur,Sitapur,1
+historical,Uttar Pradesh,Sitapur,Viswan,Chausa,local_78931d8a10552f48,Uttar Pradesh,Sitapur,Viswan,8
+historical,Uttar Pradesh,Sitapur,Viswan,Dusheri,local_78931d8a10552f48,Uttar Pradesh,Sitapur,Viswan,29
+historical,Uttar Pradesh,Sonbhadra,Dudhi,Dusheri,local_0b1d2b7336dba43e,Uttar Pradesh,Sonbhadra,Dudhi,28
+historical,Uttar Pradesh,Unnao,Purwa,Dusheri,local_f2bbd938f568ccc1,Uttar Pradesh,Unnao,Purwa,28
+historical,Uttar Pradesh,Unnao,Purwa,Safeda,local_f2bbd938f568ccc1,Uttar Pradesh,Unnao,Purwa,12
+historical,Uttar Pradesh,Unnao,Unnao,Dusheri,local_bc2c296399286002,Uttar Pradesh,Unnao,Unnao,39
+historical,Uttar Pradesh,Unnao,Unnao,Safeda,local_bc2c296399286002,Uttar Pradesh,Unnao,Unnao,22
+historical,West Bengal,Kolkata,Mechua,Other,local_0859c388cea73439,West Bengal,Kolkata,Mechua,372
+historical,West Bengal,Malda,Gajol,Other,local_7faefbc23c5e2e87,West Bengal,Malda,Gajol,38
+current,Andhra Pradesh,Anakapally,Payakaraopeta APMC,Other,local_acf56fed3afae7fb,Andhra Pradesh,Anakapally,Payakaraopeta APMC,7
+current,Andhra Pradesh,Chittor,Bangarupalyam APMC,Badami,local_46859922a516b4d6,Andhra Pradesh,Chittor,Bangarupalyam APMC,14
+current,Andhra Pradesh,Chittor,Bangarupalyam APMC,Neelam,local_46859922a516b4d6,Andhra Pradesh,Chittor,Bangarupalyam APMC,8
+current,Andhra Pradesh,Chittor,Chittoor APMC,Neelam,local_cfbf598765d66776,Andhra Pradesh,Chittor,Chittoor APMC,17
+current,Andhra Pradesh,Chittor,Chittoor APMC,Totapuri,local_cfbf598765d66776,Andhra Pradesh,Chittor,Chittoor APMC,13
+current,Andhra Pradesh,East Godavari,Rajahmundry APMC,Other,local_2c03e96b5daec0e9,Andhra Pradesh,East Godavari,Rajahmundry APMC,3
+current,Andhra Pradesh,East Godavari,Rajahmundry APMC,Safeda,local_2c03e96b5daec0e9,Andhra Pradesh,East Godavari,Rajahmundry APMC,3
+current,Andhra Pradesh,Tirupathi,Puttur APMC,Other,local_f1d37b41029d538c,Andhra Pradesh,Tirupathi,Puttur APMC,5
+current,Andhra Pradesh,Tirupathi,Railway Koduru APMC,Neelam,local_fb42ea609e08f883,Andhra Pradesh,Tirupathi,Railway Koduru APMC,1
+current,Andhra Pradesh,Tirupathi,Thiruchanur APMC,Badami,local_5567d51f16d16a0c,Andhra Pradesh,Tirupathi,Thiruchanur APMC,5
+current,Andhra Pradesh,Tirupathi,Thiruchanur APMC,Other,local_5567d51f16d16a0c,Andhra Pradesh,Tirupathi,Thiruchanur APMC,9
+current,Andhra Pradesh,Tirupathi,Thiruchanur APMC,Totapuri,local_5567d51f16d16a0c,Andhra Pradesh,Tirupathi,Thiruchanur APMC,8
+current,Andhra Pradesh,YSR Kadapa,Rajampet APMC,Neelam,local_39594fd2ad135fb2,Andhra Pradesh,YSR Kadapa,Rajampet APMC,4
+current,Bihar,Chhapra,Chhapra APMC,Dusheri,local_5a4035f914f5c8c7,Bihar,Chhapra,Chhapra APMC,2
+current,Bihar,East Champaran/ Motihari,Motihari APMC,Other,local_c2131ef6b393cbe5,Bihar,East Champaran/ Motihari,Motihari APMC,12
+current,Chandigarh,Chandigarh,Chandigarh (Grain/F&V) APMC,Other,local_fcb087a3efbe6c0c,Chandigarh,Chandigarh,Chandigarh (Grain/F&V) APMC,19
+current,Chattisgarh,Bilaspur,Tiphra APMC,Dusheri,local_55e94d0dc7f2a14f,Chhattisgarh,Bilaspur,Tiphra APMC,9
+current,Chattisgarh,Durg,Durg APMC,Dusheri,local_1a9b3aa2bfe1c945,Chhattisgarh,Durg,Durg APMC,16
+current,Chattisgarh,Rajnandgaon,Rajnandgaon APMC,Badami,local_39ceca532b4fb2af,Chhattisgarh,Rajnandgaon,Rajnandgaon APMC,2
+current,Goa,North Goa,Mapusa APMC,Neelam,local_da6330b893c0d1bf,Goa,North Goa,Mapusa APMC,14
+current,Goa,North Goa,Mapusa APMC,Other,local_da6330b893c0d1bf,Goa,North Goa,Mapusa APMC,2
+current,Goa,North Goa,Mapusa APMC,Totapuri,local_da6330b893c0d1bf,Goa,North Goa,Mapusa APMC,2
+current,Gujarat,Banaskanth,Deesa(Deesa Veg Yard) APMC,Other,local_e224031a8f7028ff,Gujarat,Banaskanth,Deesa(Deesa Veg Yard) APMC,7
+current,Gujarat,Bharuch,Bharuch APMC,Dusheri,local_fe3034702b9d7c2e,Gujarat,Bharuch,Bharuch APMC,2
+current,Gujarat,Bharuch,Bharuch APMC,Langra,local_fe3034702b9d7c2e,Gujarat,Bharuch,Bharuch APMC,11
+current,Gujarat,Bharuch,Bharuch APMC,Totapuri,local_fe3034702b9d7c2e,Gujarat,Bharuch,Bharuch APMC,9
+current,Gujarat,Mehsana,Mehsana(Mehsana Veg) APMC,Badami,local_1028c12b95c5dba8,Gujarat,Mehsana,Mehsana(Mehsana Veg) APMC,17
+current,Gujarat,Mehsana,Mehsana(Mehsana Veg) APMC,Keshar,local_1028c12b95c5dba8,Gujarat,Mehsana,Mehsana(Mehsana Veg) APMC,3
+current,Gujarat,Mehsana,Mehsana(Mehsana Veg) APMC,Other,local_1028c12b95c5dba8,Gujarat,Mehsana,Mehsana(Mehsana Veg) APMC,3
+current,Gujarat,Surendranagar,Vadhvan APMC,Badami,local_d74a15e03186ac9f,Gujarat,Surendranagar,Vadhvan APMC,1
+current,Gujarat,Surendranagar,Vadhvan APMC,Keshar,local_d74a15e03186ac9f,Gujarat,Surendranagar,Vadhvan APMC,4
+current,Haryana,Ambala,Barara APMC,Other,local_12f0c9cdf8119ff1,Haryana,Ambala,Barara APMC,1
+current,Haryana,Ambala,Naraingarh APMC,Mango,local_8e895d6ead89ab9b,Haryana,Ambala,Naraingarh APMC,19
+current,Haryana,Ambala,Shahzadpur APMC,Langra,local_ccb76cb45cec64eb,Haryana,Ambala,Shahzadpur APMC,11
+current,Haryana,Bhiwani,Bhiwani APMC,Dusheri,local_efb0b7871518f7a1,Haryana,Bhiwani,Bhiwani APMC,3
+current,Haryana,Faridabad,Ballabhgarh APMC,Other,local_52ebb709f17de9f0,Haryana,Faridabad,Ballabhgarh APMC,13
+current,Haryana,Faridabad,Faridabad APMC,Other,local_f0a6f5e9cffd335b,Haryana,Faridabad,Faridabad APMC,13
+current,Haryana,Fatehabad,Fatehabad APMC,Other,local_22cf9e2cb95f01b0,Haryana,Fatehabad,Fatehabad APMC,12
+current,Haryana,Gurgaon,Gurgaon APMC,Other,local_071119f81032eb1b,Haryana,Gurgaon,Gurgaon APMC,17
+current,Haryana,Gurgaon,Pataudi APMC,Other,local_b296e80bfab71da4,Haryana,Gurgaon,Pataudi APMC,8
+current,Haryana,Gurgaon,Sohna APMC,Other,local_abf41ce9f5d10d8a,Haryana,Gurgaon,Sohna APMC,6
+current,Haryana,Hissar,Barwala(Hisar) APMC,Other,local_b896fa38ebe2c567,Haryana,Hissar,Barwala(Hisar) APMC,19
+current,Haryana,Hissar,Hansi APMC,Other,local_f2b72f2a989c256c,Haryana,Hissar,Hansi APMC,21
+current,Haryana,Hissar,Uklana APMC,Other,local_03c176bc3b431b89,Haryana,Hissar,Uklana APMC,16
+current,Haryana,Jhajar,Bahadurgarh APMC,Other,local_d6cccdb2a982280a,Haryana,Jhajar,Bahadurgarh APMC,2
+current,Haryana,Jhajar,Jhajjar APMC,Other,local_05dc8168fbea1bf6,Haryana,Jhajar,Jhajjar APMC,12
+current,Haryana,Jind,Narwana APMC,Other,local_a01c790d66105b91,Haryana,Jind,Narwana APMC,17
+current,Haryana,Jind,Safidon APMC,Other,local_08c598104eb691e3,Haryana,Jind,Safidon APMC,15
+current,Haryana,Kaithal,Pundri APMC,Other,local_49765760245f6b08,Haryana,Kaithal,Pundri APMC,1
+current,Haryana,Karnal,Tarori APMC,Chausa,local_b4f79a9aaada44a0,Haryana,Karnal,Tarori APMC,15
+current,Haryana,Karnal,Tarori APMC,Other,local_b4f79a9aaada44a0,Haryana,Karnal,Tarori APMC,3
+current,Haryana,Kurukshetra,Ladwa APMC,Dusheri,local_1e4b2939fab81ece,Haryana,Kurukshetra,Ladwa APMC,14
+current,Haryana,Kurukshetra,Ladwa APMC,Other,local_1e4b2939fab81ece,Haryana,Kurukshetra,Ladwa APMC,4
+current,Haryana,Kurukshetra,Shahabad APMC,Other,local_20379f2322954769,Haryana,Kurukshetra,Shahabad APMC,20
+current,Haryana,Kurukshetra,Thanesar APMC,Other,local_3c4c536644391cd5,Haryana,Kurukshetra,Thanesar APMC,14
+current,Haryana,Mahendragarh-Narnaul,Mohindergarh APMC,Other,local_1fa8fdb1cc0f25a3,Haryana,Mahendragarh-Narnaul,Mohindergarh APMC,8
+current,Haryana,Mahendragarh-Narnaul,Narnaul APMC,Mango,local_6ca48af9c2416a79,Haryana,Mahendragarh-Narnaul,Narnaul APMC,20
+current,Haryana,Mewat,FerozpurZirkha(Nagina) APMC,Other,local_efb2dceb009ea5ba,Haryana,Mewat,FerozpurZirkha(Nagina) APMC,2
+current,Haryana,Mewat,Punhana APMC,Other,local_10b04b9f771172ec,Haryana,Mewat,Punhana APMC,9
+current,Haryana,Mewat,Tauru APMC,Other,local_81ea86d71c153d1d,Haryana,Mewat,Tauru APMC,8
+current,Haryana,Panipat,Panipat APMC,Other,local_37a99b3be4070fae,Haryana,Panipat,Panipat APMC,18
+current,Haryana,Panipat,Samalkha APMC,Other,local_8a991d3be1478d56,Haryana,Panipat,Samalkha APMC,18
+current,Haryana,Rewari,Kosli APMC,Other,local_e3a2f6cc399e98d6,Haryana,Rewari,Kosli APMC,14
+current,Haryana,Rohtak,Meham APMC,Other,local_fb803633af7eb79a,Haryana,Rohtak,Meham APMC,17
+current,Haryana,Rohtak,Rohtak APMC,Other,local_86a464888c53b8d3,Haryana,Rohtak,Rohtak APMC,16
+current,Haryana,Rohtak,Sampla APMC,Other,local_ba9624573fbd358a,Haryana,Rohtak,Sampla APMC,13
+current,Haryana,Sirsa,Sirsa APMC,Other,local_d3ca5cbaf9b6530b,Haryana,Sirsa,Sirsa APMC,10
+current,Haryana,Sirsa,kalanwali APMC,Other,local_83a37c1c7a1e4515,Haryana,Sirsa,kalanwali APMC,3
+current,Haryana,Sonipat,Ganaur APMC,Other,local_a828582022960e81,Haryana,Sonipat,Ganaur APMC,16
+current,Haryana,Sonipat,Gohana APMC,Other,local_634adaf562d22bad,Haryana,Sonipat,Gohana APMC,17
+current,Haryana,Sonipat,Sonepat APMC,Dusheri,local_42109fbb244d47ac,Haryana,Sonipat,Sonepat APMC,9
+current,Haryana,Sonipat,Sonepat APMC,Langra,local_42109fbb244d47ac,Haryana,Sonipat,Sonepat APMC,3
+current,Haryana,Sonipat,Sonepat APMC,Other,local_42109fbb244d47ac,Haryana,Sonipat,Sonepat APMC,10
+current,Haryana,Sonipat,Sonepat APMC,Safeda,local_42109fbb244d47ac,Haryana,Sonipat,Sonepat APMC,6
+current,Haryana,Sonipat,Sonepat(Kharkhoda) APMC,Other,local_33dcd5f1d1fde81f,Haryana,Sonipat,Sonepat(Kharkhoda) APMC,15
+current,Haryana,Yamuna Nagar,Chhachrauli APMC,Other,local_697783f8ee91318d,Haryana,Yamuna Nagar,Chhachrauli APMC,8
+current,Haryana,Yamuna Nagar,Jagadhri APMC,Other,local_ecd3a20710ce6bee,Haryana,Yamuna Nagar,Jagadhri APMC,19
+current,Haryana,Yamuna Nagar,Radaur APMC,Other,local_14116089edfd7235,Haryana,Yamuna Nagar,Radaur APMC,10
+current,Haryana,Yamuna Nagar,Sadhaura APMC,Other,local_7ee7bb2179b01d49,Haryana,Yamuna Nagar,Sadhaura APMC,4
+current,Himachal Pradesh,Bilaspur,PMY Bilaspur,Other,local_acd5f4818d8df8fa,Himachal Pradesh,Bilaspur,PMY Bilaspur,17
+current,Himachal Pradesh,Chamba,PMY Chamba,Dusheri,local_f996cb793a082a73,Himachal Pradesh,Chamba,PMY Chamba,17
+current,Himachal Pradesh,Chamba,PMY Chamba,Totapuri,local_f996cb793a082a73,Himachal Pradesh,Chamba,PMY Chamba,1
+current,Himachal Pradesh,Hamirpur,PMY Hamirpur,Other,local_4e6a44af7c321803,Himachal Pradesh,Hamirpur,PMY Hamirpur,19
+current,Himachal Pradesh,Hamirpur,SMY Nadaun,Other,local_4a6915854d366b68,Himachal Pradesh,Hamirpur,SMY Nadaun,19
+current,Himachal Pradesh,Kangra,PMY Kangra,Dusheri,local_324bf42ff9869b73,Himachal Pradesh,Kangra,PMY Kangra,3
+current,Himachal Pradesh,Kangra,PMY Kangra,Other,local_324bf42ff9869b73,Himachal Pradesh,Kangra,PMY Kangra,16
+current,Himachal Pradesh,Kangra,PMY Kangra,Safeda,local_324bf42ff9869b73,Himachal Pradesh,Kangra,PMY Kangra,1
+current,Himachal Pradesh,Kangra,SMY Baijnath,Chausa,local_574147642b0047c6,Himachal Pradesh,Kangra,SMY Baijnath,1
+current,Himachal Pradesh,Kangra,SMY Baijnath,Dusheri,local_574147642b0047c6,Himachal Pradesh,Kangra,SMY Baijnath,9
+current,Himachal Pradesh,Kangra,SMY Baijnath,Other,local_574147642b0047c6,Himachal Pradesh,Kangra,SMY Baijnath,1
+current,Himachal Pradesh,Kangra,SMY Baijnath,Safeda,local_574147642b0047c6,Himachal Pradesh,Kangra,SMY Baijnath,4
+current,Himachal Pradesh,Kangra,SMY Jaisinghpur,Dusheri,local_e698610b3b82cb7a,Himachal Pradesh,Kangra,SMY Jaisinghpur,5
+current,Himachal Pradesh,Kangra,SMY Jaisinghpur,Other,local_e698610b3b82cb7a,Himachal Pradesh,Kangra,SMY Jaisinghpur,16
+current,Himachal Pradesh,Kangra,SMY Jaisinghpur,Totapuri,local_e698610b3b82cb7a,Himachal Pradesh,Kangra,SMY Jaisinghpur,2
+current,Himachal Pradesh,Kangra,SMY Jassur,Dusheri,local_0008bceb0986cb36,Himachal Pradesh,Kangra,SMY Jassur,1
+current,Himachal Pradesh,Kangra,SMY Jassur,Other,local_0008bceb0986cb36,Himachal Pradesh,Kangra,SMY Jassur,6
+current,Himachal Pradesh,Kangra,SMY Jwalaji,Badami,local_fa1349a492274ec0,Himachal Pradesh,Kangra,SMY Jwalaji,2
+current,Himachal Pradesh,Kangra,SMY Nagrota Bagwan,Other,local_383f2a604f3d7d8d,Himachal Pradesh,Kangra,SMY Nagrota Bagwan,16
+current,Himachal Pradesh,Kangra,SMY Palampur,Dusheri,local_1ece3118fb59f43b,Himachal Pradesh,Kangra,SMY Palampur,3
+current,Himachal Pradesh,Kangra,SMY Palampur,Other,local_1ece3118fb59f43b,Himachal Pradesh,Kangra,SMY Palampur,20
+current,Himachal Pradesh,Kangra,SMY Palampur,Safeda,local_1ece3118fb59f43b,Himachal Pradesh,Kangra,SMY Palampur,2
+current,Himachal Pradesh,Kangra,SMY Palampur,Totapuri,local_1ece3118fb59f43b,Himachal Pradesh,Kangra,SMY Palampur,1
+current,Himachal Pradesh,Kullu,PMY Kullu,Other,local_50207606f68d0a70,Himachal Pradesh,Kullu,PMY Kullu,16
+current,Himachal Pradesh,Kullu,SMY Bhuntar,Other,local_09892011fb2e8962,Himachal Pradesh,Kullu,SMY Bhuntar,17
+current,Himachal Pradesh,Mandi,PMY Kangni Mandi,Dusheri,local_b0eba93e91baf1fe,Himachal Pradesh,Mandi,PMY Kangni Mandi,4
+current,Himachal Pradesh,Mandi,PMY Kangni Mandi,Other,local_b0eba93e91baf1fe,Himachal Pradesh,Mandi,PMY Kangni Mandi,12
+current,Himachal Pradesh,Mandi,SMY Dhanotu,Other,local_847599be0d551759,Himachal Pradesh,Mandi,SMY Dhanotu,16
+current,Himachal Pradesh,Shimla,PMY Dhalli Shimla,Other,local_c2212ca6f917a967,Himachal Pradesh,Shimla,PMY Dhalli Shimla,6
+current,Himachal Pradesh,Shimla,SMY Rampur,Other,local_1a2ea5b8c0438cb5,Himachal Pradesh,Shimla,SMY Rampur,8
+current,Himachal Pradesh,Shimla,SMY Rohroo,Other,local_0f38b6c7bd51cffa,Himachal Pradesh,Shimla,SMY Rohroo,18
+current,Himachal Pradesh,Sirmore,PMY Paonta Sahib,Dusheri,local_a358a1b4b0b8c8e1,Himachal Pradesh,Sirmore,PMY Paonta Sahib,1
+current,Himachal Pradesh,Sirmore,PMY Paonta Sahib,Safeda,local_a358a1b4b0b8c8e1,Himachal Pradesh,Sirmore,PMY Paonta Sahib,1
+current,Himachal Pradesh,Sirmore,SMY Nahan,Dusheri,local_898a69232e7e3ce0,Himachal Pradesh,Sirmore,SMY Nahan,1
+current,Himachal Pradesh,Solan,PMY Kather Solan,Other,local_f3fd5778ba60e0af,Himachal Pradesh,Solan,PMY Kather Solan,17
+current,Himachal Pradesh,Solan,SMY Nalagarh,Other,local_a9f26295885ad256,Himachal Pradesh,Solan,SMY Nalagarh,18
+current,Himachal Pradesh,Una,PMY Una,Dusheri,local_c55705eeed16c73e,Himachal Pradesh,Una,PMY Una,19
+current,Himachal Pradesh,Una,PMY Una,Other,local_c55705eeed16c73e,Himachal Pradesh,Una,PMY Una,14
+current,Himachal Pradesh,Una,PMY Una,Safeda,local_c55705eeed16c73e,Himachal Pradesh,Una,PMY Una,6
+current,Himachal Pradesh,Una,SMY Santoshgarh,Dusheri,local_53fb249af1398ba8,Himachal Pradesh,Una,SMY Santoshgarh,6
+current,Himachal Pradesh,Una,SMY Takarla,Other,local_088eb1c5a6fb2fdd,Himachal Pradesh,Una,SMY Takarla,17
+current,Jammu and Kashmir,Anantnag,Batengoo Anantnag (F&V),Other,local_d04a7f77e77cafba,Jammu and Kashmir,Anantnag,Batengoo Anantnag (F&V),1
+current,Jammu and Kashmir,Jammu,MAC F&V Market Narwal Jammu,Chausa,local_5e5fde9a57d90650,Jammu and Kashmir,Jammu,MAC F&V Market Narwal Jammu,5
+current,Jammu and Kashmir,Jammu,MAC F&V Market Narwal Jammu,Dusheri,local_5e5fde9a57d90650,Jammu and Kashmir,Jammu,MAC F&V Market Narwal Jammu,2
+current,Jammu and Kashmir,Jammu,MAC F&V Market Narwal Jammu,Langra,local_5e5fde9a57d90650,Jammu and Kashmir,Jammu,MAC F&V Market Narwal Jammu,4
+current,Jammu and Kashmir,Jammu,MAC F&V Market Narwal Jammu,Totapuri,local_5e5fde9a57d90650,Jammu and Kashmir,Jammu,MAC F&V Market Narwal Jammu,2
+current,Jammu and Kashmir,Jammu,Narwal Jammu (F&V),Chausa,local_8782b21b5e0cc3b0,Jammu and Kashmir,Jammu,Narwal Jammu (F&V),9
+current,Jammu and Kashmir,Jammu,Narwal Jammu (F&V),Dusheri,local_8782b21b5e0cc3b0,Jammu and Kashmir,Jammu,Narwal Jammu (F&V),10
+current,Jammu and Kashmir,Jammu,Narwal Jammu (F&V),Langra,local_8782b21b5e0cc3b0,Jammu and Kashmir,Jammu,Narwal Jammu (F&V),9
+current,Jammu and Kashmir,Jammu,Narwal Jammu (F&V),Safeda,local_8782b21b5e0cc3b0,Jammu and Kashmir,Jammu,Narwal Jammu (F&V),5
+current,Jammu and Kashmir,Jammu,Narwal Jammu (F&V),Totapuri,local_8782b21b5e0cc3b0,Jammu and Kashmir,Jammu,Narwal Jammu (F&V),10
+current,Jammu and Kashmir,Kathua,Kathua (F&V),Dusheri,local_4e8ddb75d00a4b28,Jammu and Kashmir,Kathua,Kathua (F&V),15
+current,Jammu and Kashmir,Kathua,Kathua (F&V),Safeda,local_4e8ddb75d00a4b28,Jammu and Kashmir,Kathua,Kathua (F&V),2
+current,Jammu and Kashmir,Kathua,Kathua (F&V),Totapuri,local_4e8ddb75d00a4b28,Jammu and Kashmir,Kathua,Kathua (F&V),11
+current,Jammu and Kashmir,Rajouri,Rajouri (Phaliana) (F&V),Chausa,local_edd0a8bdb8acd707,Jammu and Kashmir,Rajouri,Rajouri (Phaliana) (F&V),8
+current,Jammu and Kashmir,Rajouri,Rajouri (Phaliana) (F&V),Dusheri,local_edd0a8bdb8acd707,Jammu and Kashmir,Rajouri,Rajouri (Phaliana) (F&V),2
+current,Jammu and Kashmir,Rajouri,Rajouri (Phaliana) (F&V),Safeda,local_edd0a8bdb8acd707,Jammu and Kashmir,Rajouri,Rajouri (Phaliana) (F&V),1
+current,Jammu and Kashmir,Rajouri,Rajouri (Phaliana) (F&V),Totapuri,local_edd0a8bdb8acd707,Jammu and Kashmir,Rajouri,Rajouri (Phaliana) (F&V),8
+current,Jammu and Kashmir,Srinagar,Parimpore Srinagar (F&V),Dusheri,local_cea30605860ad9b9,Jammu and Kashmir,Srinagar,Parimpore Srinagar (F&V),5
+current,Jammu and Kashmir,Srinagar,Parimpore Srinagar (F&V),Safeda,local_cea30605860ad9b9,Jammu and Kashmir,Srinagar,Parimpore Srinagar (F&V),5
+current,Jammu and Kashmir,Srinagar,Parimpore Srinagar (F&V),Totapuri,local_cea30605860ad9b9,Jammu and Kashmir,Srinagar,Parimpore Srinagar (F&V),5
+current,Karnataka,Bengaluru,"Binny Mill (F&V), Bengaluru APMC",Badami,local_9e20110c3d26b8bf,Karnataka,Bengaluru,"Binny Mill (F&V), Bengaluru APMC",5
+current,Karnataka,Bengaluru,"Binny Mill (F&V), Bengaluru APMC",Neelam,local_9e20110c3d26b8bf,Karnataka,Bengaluru,"Binny Mill (F&V), Bengaluru APMC",11
+current,Karnataka,Bengaluru,"Binny Mill (F&V), Bengaluru APMC",Totapuri,local_9e20110c3d26b8bf,Karnataka,Bengaluru,"Binny Mill (F&V), Bengaluru APMC",9
+current,Karnataka,Bengaluru,Binny Mill (FF&V) Bengaluru APMC,Neelam,local_2387165ebad0d6c2,Karnataka,Bengaluru,Binny Mill (FF&V) Bengaluru APMC,5
+current,Karnataka,Bengaluru,Binny Mill (FF&V) Bengaluru APMC,Totapuri,local_2387165ebad0d6c2,Karnataka,Bengaluru,Binny Mill (FF&V) Bengaluru APMC,5
+current,Karnataka,Davangere,Davangere APMC,Mango,local_95d8165d3406c6ad,Karnataka,Davangere,Davangere APMC,14
+current,Karnataka,Kalaburagi,Kalaburagi APMC,Mango,local_5d67158b2bbbeb86,Karnataka,Kalaburagi,Kalaburagi APMC,2
+current,Karnataka,Kolar,Mulbagal APMC,Totapuri,local_5d0b8c9b541fb173,Karnataka,Kolar,Mulbagal APMC,2
+current,Karnataka,Mysuru,Mysuru APMC,Other,local_4308e63c3f5868b4,Karnataka,Mysuru,Mysuru APMC,6
+current,Keralam,Idukki,Kattappana Market,Other,local_b50367aaf6597b8c,Kerala,Idukki,Kattappana Market,27
+current,Keralam,Idukki,Munnar Market,Other,local_8653f5a35348d8bb,Kerala,Idukki,Munnar Market,1
+current,Keralam,Idukki,Thodupuzha Market,Other,local_b590648665cd038b,Kerala,Idukki,Thodupuzha Market,2
+current,Keralam,Malappuram,Kottakkal Market,Neelam,local_a982f7e54d4aa17e,Kerala,Malappuram,Kottakkal Market,2
+current,Keralam,Malappuram,Kottakkal Market,Other,local_a982f7e54d4aa17e,Kerala,Malappuram,Kottakkal Market,2
+current,Keralam,Malappuram,Manjeri Market,Other,local_79e464f36caa4d01,Kerala,Malappuram,Manjeri Market,7
+current,Keralam,Palakad,Palakkad Market,Other,local_b707ae7ab5550f4a,Kerala,Palakad,Palakkad Market,4
+current,Keralam,Palakad,vadakarapathy Market,Other,local_a3ac6225623a288e,Kerala,Palakad,vadakarapathy Market,3
+current,Madhya Pradesh,Bhopal,Bhopal(F&V) APMC,Other,local_99a20d9f9e56d792,Madhya Pradesh,Bhopal,Bhopal(F&V) APMC,1
+current,Madhya Pradesh,Burhanpur,Burhanpur(F&V) APMC,Badami,local_2be569cd31cdd2a1,Madhya Pradesh,Burhanpur,Burhanpur(F&V) APMC,8
+current,Madhya Pradesh,Gwalior,Lashkar(F&V) APMC,Dusheri,local_53e17db3873f44fa,Madhya Pradesh,Gwalior,Lashkar(F&V) APMC,1
+current,Madhya Pradesh,Gwalior,Lashkar(F&V) APMC,Other,local_53e17db3873f44fa,Madhya Pradesh,Gwalior,Lashkar(F&V) APMC,2
+current,Madhya Pradesh,Harda,Harda(F&V) APMC,Badami,local_d5c3c5034aa52799,Madhya Pradesh,Harda,Harda(F&V) APMC,1
+current,Madhya Pradesh,Harda,Harda(F&V) APMC,Neelam,local_d5c3c5034aa52799,Madhya Pradesh,Harda,Harda(F&V) APMC,10
+current,Madhya Pradesh,Harda,Harda(F&V) APMC,Totapuri,local_d5c3c5034aa52799,Madhya Pradesh,Harda,Harda(F&V) APMC,3
+current,Madhya Pradesh,Indore,Indore(F&V) APMC,Other,local_12ad03e1fdc7bc66,Madhya Pradesh,Indore,Indore(F&V) APMC,18
+current,Madhya Pradesh,Katni,Katni(F&V) APMC,Other,local_25e041a4e1b6c93e,Madhya Pradesh,Katni,Katni(F&V) APMC,1
+current,Madhya Pradesh,Morena,Morena APMC,Other,local_c88235bbe03522c4,Madhya Pradesh,Morena,Morena APMC,9
+current,Madhya Pradesh,Morena,Morena(F&V) APMC,Dusheri,local_3fd754f0d643ffc9,Madhya Pradesh,Morena,Morena(F&V) APMC,1
+current,Madhya Pradesh,Rewa,Rewa(F&V) APMC,Dusheri,local_7851e2be09f9dfdf,Madhya Pradesh,Rewa,Rewa(F&V) APMC,3
+current,Madhya Pradesh,Sagar,Sagar(F&V) APMC,Other,local_0e8755d6b0340ea9,Madhya Pradesh,Sagar,Sagar(F&V) APMC,8
+current,Madhya Pradesh,Satna,Satna(F&V) APMC,Dusheri,local_6388f29ebc2d3140,Madhya Pradesh,Satna,Satna(F&V) APMC,5
+current,Madhya Pradesh,Sehore,Sehore(F&V) APMC,Badami,local_0f8fb8624ce2fb43,Madhya Pradesh,Sehore,Sehore(F&V) APMC,12
+current,Madhya Pradesh,Sehore,Sehore(F&V) APMC,Neelam,local_0f8fb8624ce2fb43,Madhya Pradesh,Sehore,Sehore(F&V) APMC,1
+current,Madhya Pradesh,Sehore,Sehore(F&V) APMC,Safeda,local_0f8fb8624ce2fb43,Madhya Pradesh,Sehore,Sehore(F&V) APMC,1
+current,Madhya Pradesh,Sheopur,Sheopurkalan(F&V) APMC,Dusheri,local_7a65dcc89ad8d84f,Madhya Pradesh,Sheopur,Sheopurkalan(F&V) APMC,4
+current,Madhya Pradesh,Sheopur,Sheopurkalan(F&V) APMC,Other,local_7a65dcc89ad8d84f,Madhya Pradesh,Sheopur,Sheopurkalan(F&V) APMC,8
+current,Madhya Pradesh,Shivpuri,Karera(F&V) APMC,Dusheri,local_fa00875a52bc5f3a,Madhya Pradesh,Shivpuri,Karera(F&V) APMC,1
+current,Madhya Pradesh,Ujjain,Ujjain(F&V) APMC,Badami,local_1570520ddee8211d,Madhya Pradesh,Ujjain,Ujjain(F&V) APMC,3
+current,Maharashtra,Ahilyanagar,Ahilyanagar APMC,Totapuri,local_72e2788e94eee666,Maharashtra,Ahilyanagar,Ahilyanagar APMC,7
+current,Maharashtra,Ahilyanagar,Rahata APMC,Other,local_bb57c54a4b645cab,Maharashtra,Ahilyanagar,Rahata APMC,1
+current,Maharashtra,Ahilyanagar,Shrirampur APMC,Other,local_5878d7375287cfe9,Maharashtra,Ahilyanagar,Shrirampur APMC,17
+current,Maharashtra,Amarawati,Amrawati(Frui & Veg. Market) APMC,Totapuri,local_94c27375fd430e6e,Maharashtra,Amarawati,Amrawati(Frui & Veg. Market) APMC,16
+current,Maharashtra,Chandrapur,Chandrapur(Ganjwad) APMC,Other,local_39b4533134b9a50b,Maharashtra,Chandrapur,Chandrapur(Ganjwad) APMC,10
+current,Maharashtra,Chattrapati Sambhajinagar,Chattrapati Sambhajinagar APMC,Other,local_748d917fb0e9914d,Maharashtra,Chattrapati Sambhajinagar,Chattrapati Sambhajinagar APMC,18
+current,Maharashtra,Jalgaon,Bhusaval APMC,Other,local_5ee813da75661fa3,Maharashtra,Jalgaon,Bhusaval APMC,4
+current,Maharashtra,Jalgaon,Jalgaon APMC,Other,local_3f056fddeb23064e,Maharashtra,Jalgaon,Jalgaon APMC,7
+current,Maharashtra,Mumbai,Mumbai- Fruit Market APMC,Other,local_cd7dbdd8a8d161c6,Maharashtra,Mumbai,Mumbai- Fruit Market APMC,15
+current,Maharashtra,Nagpur,HINGNA - APMC,Other,local_dd828a98bd856536,Maharashtra,Nagpur,HINGNA - APMC,3
+current,Maharashtra,Nagpur,Kamthi APMC,Other,local_40e01ce558c9414a,Maharashtra,Nagpur,Kamthi APMC,1
+current,Maharashtra,Nagpur,Nagpur APMC,Other,local_685c9906054cad27,Maharashtra,Nagpur,Nagpur APMC,21
+current,Maharashtra,Nagpur,Nagpur APMC,Totapuri,local_685c9906054cad27,Maharashtra,Nagpur,Nagpur APMC,9
+current,Maharashtra,Nashik,Nasik APMC,Other,local_b6cffc8a7b446824,Maharashtra,Nashik,Nasik APMC,12
+current,Maharashtra,Nashik,Nasik APMC,Totapuri,local_b6cffc8a7b446824,Maharashtra,Nashik,Nasik APMC,4
+current,Maharashtra,Palghar,Kalyan APMC,Totapuri,local_118e7c1b8ef34051,Maharashtra,Palghar,Kalyan APMC,4
+current,Maharashtra,Pune,Pune(Moshi) APMC,Other,local_310c068bb839e427,Maharashtra,Pune,Pune(Moshi) APMC,18
+current,Maharashtra,Sangli,"Sangli(Phale, Bhajipala Market) APMC",Totapuri,local_38c3679b9996dfd1,Maharashtra,Sangli,"Sangli(Phale, Bhajipala Market) APMC",18
+current,Maharashtra,Solapur,Akluj APMC,Other,local_69d364b3348fa33a,Maharashtra,Solapur,Akluj APMC,13
+current,Maharashtra,Solapur,SHRI.SIDDHESHWAR  APMC,Other,local_dc3fd58e0838f846,Maharashtra,Solapur,SHRI.SIDDHESHWAR APMC,16
+current,NCT of Delhi,Delhi,APMC Azadpur,Chausa,local_fc954f6ee77fece4,Delhi (NCT),Delhi,APMC Azadpur,3
+current,NCT of Delhi,Delhi,APMC Azadpur,Dinga,local_fc954f6ee77fece4,Delhi (NCT),Delhi,APMC Azadpur,18
+current,NCT of Delhi,Delhi,APMC Azadpur,Dusheri,local_fc954f6ee77fece4,Delhi (NCT),Delhi,APMC Azadpur,18
+current,NCT of Delhi,Delhi,APMC Azadpur,Fazli,local_fc954f6ee77fece4,Delhi (NCT),Delhi,APMC Azadpur,18
+current,NCT of Delhi,Delhi,APMC Azadpur,Hapus(Alphaso),local_fc954f6ee77fece4,Delhi (NCT),Delhi,APMC Azadpur,17
+current,NCT of Delhi,Delhi,APMC Azadpur,Keshar,local_fc954f6ee77fece4,Delhi (NCT),Delhi,APMC Azadpur,17
+current,NCT of Delhi,Delhi,APMC Azadpur,Langra,local_fc954f6ee77fece4,Delhi (NCT),Delhi,APMC Azadpur,18
+current,NCT of Delhi,Delhi,APMC Azadpur,Safeda,local_fc954f6ee77fece4,Delhi (NCT),Delhi,APMC Azadpur,18
+current,NCT of Delhi,Delhi,APMC Azadpur,Saroli,local_fc954f6ee77fece4,Delhi (NCT),Delhi,APMC Azadpur,18
+current,NCT of Delhi,Delhi,APMC Azadpur,Surkha,local_fc954f6ee77fece4,Delhi (NCT),Delhi,APMC Azadpur,18
+current,NCT of Delhi,Delhi,APMC Azadpur,Totapuri,local_fc954f6ee77fece4,Delhi (NCT),Delhi,APMC Azadpur,18
+current,NCT of Delhi,Delhi,APMC Keshopur,Other,local_f272b863eb79ca5a,Delhi (NCT),Delhi,APMC Keshopur,14
+current,Odisha,Angul,Pallahara APMC,Other,local_cbfd3bcf2267bb36,Odisha,Angul,Pallahara APMC,1
+current,Odisha,Angul,Talcher APMC,Other,local_294809fa2c851881,Odisha,Angul,Talcher APMC,1
+current,Odisha,Gajapati,Kasinagar APMC,Badami,local_506e36b4c7df43d9,Odisha,Gajapati,Kasinagar APMC,16
+current,Odisha,Gajapati,Parlakhemundi APMC,Badami,local_41b64fd0f4027b5b,Odisha,Gajapati,Parlakhemundi APMC,1
+current,Odisha,Mayurbhanja,Narasinghpur APMC,Amrapali,local_46cc942d35bb3f28,Odisha,Mayurbhanja,Narasinghpur APMC,22
+current,Odisha,Mayurbhanja,Narasinghpur APMC,Langra,local_46cc942d35bb3f28,Odisha,Mayurbhanja,Narasinghpur APMC,22
+current,Odisha,Sundergarh,Bonai APMC,Other,local_e6d3edbc79072336,Odisha,Sundergarh,Bonai APMC,2
+current,Punjab,Bhatinda,Bathinda APMC,Other,local_cc7a52f15c718b69,Punjab,Bhatinda,Bathinda APMC,13
+current,Punjab,Bhatinda,Bhagta Bhai Ka APMC,Other,local_cb99198e9d4d5bf4,Punjab,Bhatinda,Bhagta Bhai Ka APMC,11
+current,Punjab,Bhatinda,Raman APMC,Other,local_4205f6ba36de2fd6,Punjab,Bhatinda,Raman APMC,3
+current,Punjab,Bhatinda,Rampuraphul(Nabha Mandi) APMC,Other,local_cdd8bba3ccc1e590,Punjab,Bhatinda,Rampuraphul(Nabha Mandi) APMC,9
+current,Punjab,Bhatinda,Talwandi Sabo APMC,Other,local_a53021de5ce296e7,Punjab,Bhatinda,Talwandi Sabo APMC,3
+current,Punjab,Fatehgarh,Bassi Pathana APMC,Chausa,local_ba90e43d31fb1323,Punjab,Fatehgarh,Bassi Pathana APMC,2
+current,Punjab,Fatehgarh,Bassi Pathana APMC,Other,local_ba90e43d31fb1323,Punjab,Fatehgarh,Bassi Pathana APMC,2
+current,Punjab,Fatehgarh,Bassi Pathana APMC,Safeda,local_ba90e43d31fb1323,Punjab,Fatehgarh,Bassi Pathana APMC,1
+current,Punjab,Fatehgarh,Sirhind APMC,Dusheri,local_2239ed23645b5efb,Punjab,Fatehgarh,Sirhind APMC,2
+current,Punjab,Fatehgarh,Sirhind APMC,Langra,local_2239ed23645b5efb,Punjab,Fatehgarh,Sirhind APMC,1
+current,Punjab,Fatehgarh,Sirhind APMC,Safeda,local_2239ed23645b5efb,Punjab,Fatehgarh,Sirhind APMC,1
+current,Punjab,Fazilka,Fazilka APMC,Other,local_0999dbc1b6f13616,Punjab,Fazilka,Fazilka APMC,16
+current,Punjab,Fazilka,Jalalabad APMC,Other,local_50d76152249280dd,Punjab,Fazilka,Jalalabad APMC,16
+current,Punjab,Ferozpur,Ferozepur Cantt. APMC,Other,local_d448c0a0a8e85d21,Punjab,Ferozpur,Ferozepur Cantt. APMC,4
+current,Punjab,Ferozpur,Firozepur City APMC,Dusheri,local_8919019cb7db9ad6,Punjab,Ferozpur,Firozepur City APMC,1
+current,Punjab,Ferozpur,Firozepur City APMC,Other,local_8919019cb7db9ad6,Punjab,Ferozpur,Firozepur City APMC,1
+current,Punjab,Ferozpur,Zira APMC,Chausa,local_6b6955514f1876ca,Punjab,Ferozpur,Zira APMC,13
+current,Punjab,Gurdaspur,Dinanagar APMC,Dusheri,local_1d6631fd43dbbc31,Punjab,Gurdaspur,Dinanagar APMC,6
+current,Punjab,Gurdaspur,Dinanagar APMC,Other,local_1d6631fd43dbbc31,Punjab,Gurdaspur,Dinanagar APMC,3
+current,Punjab,Gurdaspur,Gurdaspur APMC,Other,local_d3e493745974aa2e,Punjab,Gurdaspur,Gurdaspur APMC,12
+current,Punjab,Gurdaspur,Quadian APMC,Other,local_037ee73e41ed86ab,Punjab,Gurdaspur,Quadian APMC,15
+current,Punjab,Gurdaspur,Quadian APMC,Safeda,local_037ee73e41ed86ab,Punjab,Gurdaspur,Quadian APMC,2
+current,Punjab,Hoshiarpur,Dasuya APMC,Other,local_2ed860943df91e7a,Punjab,Hoshiarpur,Dasuya APMC,1
+current,Punjab,Hoshiarpur,Garh Shankar APMC,Dusheri,local_20b781eefb048e42,Punjab,Hoshiarpur,Garh Shankar APMC,1
+current,Punjab,Hoshiarpur,Garh Shankar APMC,Other,local_20b781eefb048e42,Punjab,Hoshiarpur,Garh Shankar APMC,15
+current,Punjab,Hoshiarpur,Garh Shankar(Mahalpur) APMC,Dusheri,local_0c86e1f75edf5880,Punjab,Hoshiarpur,Garh Shankar(Mahalpur) APMC,11
+current,Punjab,Hoshiarpur,Mukerian APMC,Dusheri,local_2a96e55b6e04b9a1,Punjab,Hoshiarpur,Mukerian APMC,9
+current,Punjab,Hoshiarpur,Mukerian(Talwara) APMC,Dusheri,local_af7894db62298b64,Punjab,Hoshiarpur,Mukerian(Talwara) APMC,4
+current,Punjab,Hoshiarpur,Tanda Urmur APMC,Other,local_920252d536de5aba,Punjab,Hoshiarpur,Tanda Urmur APMC,12
+current,Punjab,Hoshiarpur,Tanda Urmur APMC,Safeda,local_920252d536de5aba,Punjab,Hoshiarpur,Tanda Urmur APMC,3
+current,Punjab,Hoshiarpur,Tanda Urmur APMC,Totapuri,local_920252d536de5aba,Punjab,Hoshiarpur,Tanda Urmur APMC,18
+current,Punjab,Jalandhar,Adampur APMC,Dusheri,local_c3bf328094497fc2,Punjab,Jalandhar,Adampur APMC,2
+current,Punjab,Jalandhar,Jalandhar City(Jalandhar) APMC,Other,local_ea1596bed8d00307,Punjab,Jalandhar,Jalandhar City(Jalandhar) APMC,17
+current,Punjab,Ludhiana,Doraha APMC,Badami,local_840eb7bbd0eed89b,Punjab,Ludhiana,Doraha APMC,7
+current,Punjab,Ludhiana,Jagraon APMC,Dusheri,local_e8dff89ce18e0ae4,Punjab,Ludhiana,Jagraon APMC,1
+current,Punjab,Ludhiana,Khanna APMC,Dusheri,local_05ffc94d4557702b,Punjab,Ludhiana,Khanna APMC,7
+current,Punjab,Ludhiana,Khanna APMC,Other,local_05ffc94d4557702b,Punjab,Ludhiana,Khanna APMC,1
+current,Punjab,Ludhiana,Khanna APMC,Safeda,local_05ffc94d4557702b,Punjab,Ludhiana,Khanna APMC,12
+current,Punjab,Ludhiana,Ludhiana APMC,Other,local_1acaadf95ab575ff,Punjab,Ludhiana,Ludhiana APMC,21
+current,Punjab,Ludhiana,Raikot APMC,Chausa,local_c2a3dc1723cb4f7a,Punjab,Ludhiana,Raikot APMC,11
+current,Punjab,Ludhiana,Raikot APMC,Dusheri,local_c2a3dc1723cb4f7a,Punjab,Ludhiana,Raikot APMC,1
+current,Punjab,Mansa,Budalada APMC,Other,local_b3ea2400d3e17ee4,Punjab,Mansa,Budalada APMC,1
+current,Punjab,Mansa,Mansa APMC,Other,local_99a4e48021c23187,Punjab,Mansa,Mansa APMC,8
+current,Punjab,Moga,Baghapurana APMC,Dusheri,local_2bc64f8dbbd008f9,Punjab,Moga,Baghapurana APMC,8
+current,Punjab,Mohali,Banur APMC,Other,local_1e9a29f44b02eb55,Punjab,Mohali,Banur APMC,6
+current,Punjab,Mohali,Kharar APMC,Other,local_da335caa202b6162,Punjab,Mohali,Kharar APMC,14
+current,Punjab,Muktsar,Muktsar APMC,Other,local_8981f0a680d3900a,Punjab,Muktsar,Muktsar APMC,4
+current,Punjab,Nawanshahr,Banga APMC,Other,local_1acbf6af5ff4a2ae,Punjab,Nawanshahr,Banga APMC,1
+current,Punjab,Nawanshahr,Nawan Shahar(Subzi Mandi) APMC,Dusheri,local_2e39812e395e7aed,Punjab,Nawanshahr,Nawan Shahar(Subzi Mandi) APMC,6
+current,Punjab,Nawanshahr,Nawan Shahar(Subzi Mandi) APMC,Other,local_2e39812e395e7aed,Punjab,Nawanshahr,Nawan Shahar(Subzi Mandi) APMC,12
+current,Punjab,Patiala,Dudhansadhan APMC,Other,local_abe7c2bb236fdf6d,Punjab,Patiala,Dudhansadhan APMC,1
+current,Punjab,Patiala,Nabha APMC,Other,local_8a6f26f289ea4b5e,Punjab,Patiala,Nabha APMC,14
+current,Punjab,Patiala,Patiala APMC,Other,local_f48a581cdcb0976d,Punjab,Patiala,Patiala APMC,12
+current,Punjab,Patiala,Patran APMC,Other,local_c629f8a11bb590dd,Punjab,Patiala,Patran APMC,14
+current,Punjab,Patiala,Rajpura APMC,Chausa,local_d470bb4b863b2dfe,Punjab,Patiala,Rajpura APMC,4
+current,Punjab,Patiala,Rajpura APMC,Dusheri,local_d470bb4b863b2dfe,Punjab,Patiala,Rajpura APMC,13
+current,Punjab,Patiala,Rajpura APMC,Langra,local_d470bb4b863b2dfe,Punjab,Patiala,Rajpura APMC,3
+current,Punjab,Patiala,Rajpura APMC,Safeda,local_d470bb4b863b2dfe,Punjab,Patiala,Rajpura APMC,7
+current,Punjab,Ropar (Rupnagar),Chamkaur Sahib APMC,Other,local_a75cae4df91d2b72,Punjab,Ropar (Rupnagar),Chamkaur Sahib APMC,7
+current,Punjab,Ropar (Rupnagar),Morinda APMC,Dusheri,local_b1553b5a9f738852,Punjab,Ropar (Rupnagar),Morinda APMC,2
+current,Punjab,Ropar (Rupnagar),Morinda APMC,Other,local_b1553b5a9f738852,Punjab,Ropar (Rupnagar),Morinda APMC,3
+current,Punjab,Ropar (Rupnagar),Ropar APMC,Dusheri,local_06a48e4717606c7d,Punjab,Ropar (Rupnagar),Ropar APMC,13
+current,Punjab,Ropar (Rupnagar),Ropar APMC,Langra,local_06a48e4717606c7d,Punjab,Ropar (Rupnagar),Ropar APMC,13
+current,Punjab,Ropar (Rupnagar),Ropar APMC,Safeda,local_06a48e4717606c7d,Punjab,Ropar (Rupnagar),Ropar APMC,13
+current,Punjab,Ropar (Rupnagar),Ropar APMC,Totapuri,local_06a48e4717606c7d,Punjab,Ropar (Rupnagar),Ropar APMC,9
+current,Punjab,Sangrur,Ahmedgarh APMC,Badami,local_9490dd19a8e35ee8,Punjab,Sangrur,Ahmedgarh APMC,2
+current,Punjab,Sangrur,Bhawanigarh APMC,Other,local_f4a04210a4f539f5,Punjab,Sangrur,Bhawanigarh APMC,9
+current,Punjab,Sangrur,Dhuri APMC,Dusheri,local_1253fb023c23c85e,Punjab,Sangrur,Dhuri APMC,11
+current,Punjab,Sangrur,Dhuri APMC,Safeda,local_1253fb023c23c85e,Punjab,Sangrur,Dhuri APMC,3
+current,Punjab,Sangrur,Lehra Gaga APMC,Other,local_18d62a017d45b196,Punjab,Sangrur,Lehra Gaga APMC,5
+current,Punjab,Sangrur,Malerkotla APMC,Other,local_c6a4ef51b56f5f8e,Punjab,Sangrur,Malerkotla APMC,1
+current,Punjab,Sangrur,Sangrur APMC,Dusheri,local_ae55e984ea07c3c7,Punjab,Sangrur,Sangrur APMC,2
+current,Punjab,Sangrur,Sunam APMC,Other,local_3b4c0f8e38dd624d,Punjab,Sangrur,Sunam APMC,2
+current,Punjab,Tarntaran,Patti APMC,Other,local_2698e7848856a810,Punjab,Tarntaran,Patti APMC,15
+current,Rajasthan,Ajmer,Ajmer(F&V) APMC,Other,local_230481d1cc1736c1,Rajasthan,Ajmer,Ajmer(F&V) APMC,7
+current,Rajasthan,Bikaner,Bikaner (F&V) APMC,Other,local_a930bb29838d3772,Rajasthan,Bikaner,Bikaner (F&V) APMC,1
+current,Rajasthan,Chittorgarh,Chittorgarh APMC,Other,local_18780885e916b884,Rajasthan,Chittorgarh,Chittorgarh APMC,1
+current,Rajasthan,Ganganagar,Sriganganagar (F&V) APMC,Amrapali,local_413f2aa96443c198,Rajasthan,Ganganagar,Sriganganagar (F&V) APMC,16
+current,Rajasthan,Ganganagar,Sriganganagar (F&V) APMC,Dusheri,local_413f2aa96443c198,Rajasthan,Ganganagar,Sriganganagar (F&V) APMC,5
+current,Rajasthan,Jaipur,Jaipur (F&V) APMC,Other,local_8977fa90018092ad,Rajasthan,Jaipur,Jaipur (F&V) APMC,12
+current,Rajasthan,Jodhpur,Jodhpur (F&V) APMC,Badami,local_658c6efd035f2704,Rajasthan,Jodhpur,Jodhpur (F&V) APMC,13
+current,Rajasthan,Jodhpur,Jodhpur (F&V) APMC,Langra,local_658c6efd035f2704,Rajasthan,Jodhpur,Jodhpur (F&V) APMC,12
+current,Rajasthan,Jodhpur,Jodhpur (F&V) APMC,Other,local_658c6efd035f2704,Rajasthan,Jodhpur,Jodhpur (F&V) APMC,1
+current,Rajasthan,Kota,Kota (F&V) APMC,Other,local_905f66ae46b5074f,Rajasthan,Kota,Kota (F&V) APMC,6
+current,Rajasthan,Udaipur,Udaipur (F&V) APMC,Other,local_919f544a3d01fd4e,Rajasthan,Udaipur,Udaipur (F&V) APMC,14
+current,Tamil Nadu,Chengalpattu,Guduvancheri(Uzhavar Sandhai ),Neelam,local_f5f2720187fd2a09,Tamil Nadu,Chengalpattu,Guduvancheri(Uzhavar Sandhai ),6
+current,Tamil Nadu,Chengalpattu,Guduvancheri(Uzhavar Sandhai ),Other,local_f5f2720187fd2a09,Tamil Nadu,Chengalpattu,Guduvancheri(Uzhavar Sandhai ),12
+current,Tamil Nadu,Chengalpattu,Jameenrayapettai(Uzhavar Sandhai ),Neelam,local_329ba425ac9e843a,Tamil Nadu,Chengalpattu,Jameenrayapettai(Uzhavar Sandhai ),9
+current,Tamil Nadu,Chengalpattu,Jameenrayapettai(Uzhavar Sandhai ),Other,local_329ba425ac9e843a,Tamil Nadu,Chengalpattu,Jameenrayapettai(Uzhavar Sandhai ),13
+current,Tamil Nadu,Chengalpattu,Medavakkam(Uzhavar Sandhai ),Safeda,local_d191e391da17cfc4,Tamil Nadu,Chengalpattu,Medavakkam(Uzhavar Sandhai ),20
+current,Tamil Nadu,Chengalpattu,Nanganallur(Uzhavar Sandhai ),Neelam,local_403d0af5344602e6,Tamil Nadu,Chengalpattu,Nanganallur(Uzhavar Sandhai ),19
+current,Tamil Nadu,Chengalpattu,Nanganallur(Uzhavar Sandhai ),Other,local_403d0af5344602e6,Tamil Nadu,Chengalpattu,Nanganallur(Uzhavar Sandhai ),2
+current,Tamil Nadu,Chengalpattu,Nanganallur(Uzhavar Sandhai ),Safeda,local_403d0af5344602e6,Tamil Nadu,Chengalpattu,Nanganallur(Uzhavar Sandhai ),2
+current,Tamil Nadu,Chengalpattu,Pallavaram(Uzhavar Sandhai ),Neelam,local_2fe0276445273f28,Tamil Nadu,Chengalpattu,Pallavaram(Uzhavar Sandhai ),4
+current,Tamil Nadu,Chengalpattu,Pallavaram(Uzhavar Sandhai ),Other,local_2fe0276445273f28,Tamil Nadu,Chengalpattu,Pallavaram(Uzhavar Sandhai ),12
+current,Tamil Nadu,Coimbatore,Kurichi(Uzhavar Sandhai ),Neelam,local_d9fd1ca1f1105c5d,Tamil Nadu,Coimbatore,Kurichi(Uzhavar Sandhai ),20
+current,Tamil Nadu,Coimbatore,Kurichi(Uzhavar Sandhai ),Other,local_d9fd1ca1f1105c5d,Tamil Nadu,Coimbatore,Kurichi(Uzhavar Sandhai ),5
+current,Tamil Nadu,Coimbatore,Mettupalayam(Uzhavar Sandhai ),Safeda,local_90c6f97615102517,Tamil Nadu,Coimbatore,Mettupalayam(Uzhavar Sandhai ),25
+current,Tamil Nadu,Coimbatore,Pollachi(Uzhavar Sandhai ),Safeda,local_50ae68f7c208fd18,Tamil Nadu,Coimbatore,Pollachi(Uzhavar Sandhai ),13
+current,Tamil Nadu,Coimbatore,RSPuram(Uzhavar Sandhai ),Neelam,local_fcede221ac2e92e4,Tamil Nadu,Coimbatore,RSPuram(Uzhavar Sandhai ),25
+current,Tamil Nadu,Coimbatore,Singanallur(Uzhavar Sandhai ),Other,local_cc5a2a242b8e5166,Tamil Nadu,Coimbatore,Singanallur(Uzhavar Sandhai ),1
+current,Tamil Nadu,Coimbatore,Singanallur(Uzhavar Sandhai ),Safeda,local_cc5a2a242b8e5166,Tamil Nadu,Coimbatore,Singanallur(Uzhavar Sandhai ),22
+current,Tamil Nadu,Coimbatore,Sundarapuram(Uzhavar Sandhai ),Neelam,local_fbdbda6d5aa79f3f,Tamil Nadu,Coimbatore,Sundarapuram(Uzhavar Sandhai ),20
+current,Tamil Nadu,Coimbatore,Sundarapuram(Uzhavar Sandhai ),Other,local_fbdbda6d5aa79f3f,Tamil Nadu,Coimbatore,Sundarapuram(Uzhavar Sandhai ),5
+current,Tamil Nadu,Coimbatore,Udumalpet APMC,Neelam,local_59c7a2815b95bdc1,Tamil Nadu,Coimbatore,Udumalpet APMC,1
+current,Tamil Nadu,Coimbatore,Udumalpet APMC,Other,local_59c7a2815b95bdc1,Tamil Nadu,Coimbatore,Udumalpet APMC,1
+current,Tamil Nadu,Coimbatore,Vadavalli(Uzhavar Sandhai ),Safeda,local_3169011dc7de54ab,Tamil Nadu,Coimbatore,Vadavalli(Uzhavar Sandhai ),25
+current,Tamil Nadu,Cuddalore,Cuddalore(Uzhavar Sandhai ),Safeda,local_7220ac30615d4849,Tamil Nadu,Cuddalore,Cuddalore(Uzhavar Sandhai ),24
+current,Tamil Nadu,Cuddalore,Panruti(Uzhavar Sandhai ),Safeda,local_97f0a236a63f9039,Tamil Nadu,Cuddalore,Panruti(Uzhavar Sandhai ),5
+current,Tamil Nadu,Cuddalore,Vadalur(Uzhavar Sandhai ),Neelam,local_8dbfe63843a96cfc,Tamil Nadu,Cuddalore,Vadalur(Uzhavar Sandhai ),11
+current,Tamil Nadu,Dharmapuri,AJattihalli(Uzhavar Sandhai ),Neelam,local_6185f801778e1a68,Tamil Nadu,Dharmapuri,AJattihalli(Uzhavar Sandhai ),14
+current,Tamil Nadu,Dharmapuri,AJattihalli(Uzhavar Sandhai ),Safeda,local_6185f801778e1a68,Tamil Nadu,Dharmapuri,AJattihalli(Uzhavar Sandhai ),5
+current,Tamil Nadu,Dharmapuri,Dharmapuri(Uzhavar Sandhai ),Safeda,local_dfd77ee60b55fa51,Tamil Nadu,Dharmapuri,Dharmapuri(Uzhavar Sandhai ),25
+current,Tamil Nadu,Dharmapuri,Harur(Uzhavar Sandhai ),Other,local_b5e6af61119a3477,Tamil Nadu,Dharmapuri,Harur(Uzhavar Sandhai ),18
+current,Tamil Nadu,Dharmapuri,Karimangalam(Uzhavar Sandhai),Safeda,local_7e7cfd5918230b89,Tamil Nadu,Dharmapuri,Karimangalam(Uzhavar Sandhai),22
+current,Tamil Nadu,Dharmapuri,Palacode(Uzhavar Sandhai ),Neelam,local_1bd3472a5759e45a,Tamil Nadu,Dharmapuri,Palacode(Uzhavar Sandhai ),13
+current,Tamil Nadu,Dharmapuri,Palacode(Uzhavar Sandhai ),Safeda,local_1bd3472a5759e45a,Tamil Nadu,Dharmapuri,Palacode(Uzhavar Sandhai ),8
+current,Tamil Nadu,Dharmapuri,Pennagaram(Uzhavar Sandhai ),Safeda,local_c204fa233c4798c7,Tamil Nadu,Dharmapuri,Pennagaram(Uzhavar Sandhai ),25
+current,Tamil Nadu,Dindigul,Chinnalapatti(Uzhavar Sandhai ),Malgoa,local_b5d009847ca9a112,Tamil Nadu,Dindigul,Chinnalapatti(Uzhavar Sandhai ),1
+current,Tamil Nadu,Dindigul,Chinnalapatti(Uzhavar Sandhai ),Neelam,local_b5d009847ca9a112,Tamil Nadu,Dindigul,Chinnalapatti(Uzhavar Sandhai ),11
+current,Tamil Nadu,Dindigul,Chinnalapatti(Uzhavar Sandhai ),Safeda,local_b5d009847ca9a112,Tamil Nadu,Dindigul,Chinnalapatti(Uzhavar Sandhai ),13
+current,Tamil Nadu,Dindigul,Dindigul(Uzhavar Sandhai ),Safeda,local_1ff1fec5c8a4dd99,Tamil Nadu,Dindigul,Dindigul(Uzhavar Sandhai ),24
+current,Tamil Nadu,Dindigul,Palani(Uzhavar Sandhai ),Neelam,local_85ca3b0587f38170,Tamil Nadu,Dindigul,Palani(Uzhavar Sandhai ),19
+current,Tamil Nadu,Dindigul,Palani(Uzhavar Sandhai ),Other,local_85ca3b0587f38170,Tamil Nadu,Dindigul,Palani(Uzhavar Sandhai ),1
+current,Tamil Nadu,Erode,Periyar Nagar(Uzhavar Sandhai ),Neelam,local_10c92bf2940a6497,Tamil Nadu,Erode,Periyar Nagar(Uzhavar Sandhai ),15
+current,Tamil Nadu,Erode,Periyar Nagar(Uzhavar Sandhai ),Other,local_10c92bf2940a6497,Tamil Nadu,Erode,Periyar Nagar(Uzhavar Sandhai ),1
+current,Tamil Nadu,Erode,Periyar Nagar(Uzhavar Sandhai ),Safeda,local_10c92bf2940a6497,Tamil Nadu,Erode,Periyar Nagar(Uzhavar Sandhai ),9
+current,Tamil Nadu,Erode,Perundurai(Uzhavar Sandhai ),Neelam,local_9d7bf0c39fa87b14,Tamil Nadu,Erode,Perundurai(Uzhavar Sandhai ),1
+current,Tamil Nadu,Erode,Perundurai(Uzhavar Sandhai ),Other,local_9d7bf0c39fa87b14,Tamil Nadu,Erode,Perundurai(Uzhavar Sandhai ),1
+current,Tamil Nadu,Erode,Perundurai(Uzhavar Sandhai ),Safeda,local_9d7bf0c39fa87b14,Tamil Nadu,Erode,Perundurai(Uzhavar Sandhai ),19
+current,Tamil Nadu,Erode,Sampath Nagar(Uzhavar Sandhai ),Safeda,local_b184ce34289bd103,Tamil Nadu,Erode,Sampath Nagar(Uzhavar Sandhai ),24
+current,Tamil Nadu,Kallakuruchi,Kallakurichi(Uzhavar Sandhai ),Neelam,local_7d66585215927f3a,Tamil Nadu,Kallakuruchi,Kallakurichi(Uzhavar Sandhai ),2
+current,Tamil Nadu,Kallakuruchi,Kallakurichi(Uzhavar Sandhai ),Other,local_7d66585215927f3a,Tamil Nadu,Kallakuruchi,Kallakurichi(Uzhavar Sandhai ),23
+current,Tamil Nadu,Kallakuruchi,Sankarapuram(Uzhavar Sandhai ),Neelam,local_b3aea5a60832c7d3,Tamil Nadu,Kallakuruchi,Sankarapuram(Uzhavar Sandhai ),19
+current,Tamil Nadu,Kallakuruchi,Sankarapuram(Uzhavar Sandhai ),Safeda,local_b3aea5a60832c7d3,Tamil Nadu,Kallakuruchi,Sankarapuram(Uzhavar Sandhai ),6
+current,Tamil Nadu,Kancheepuram,Kancheepuram(Uzhavar Sandhai ),Safeda,local_ddaeffdee39d53fb,Tamil Nadu,Kancheepuram,Kancheepuram(Uzhavar Sandhai ),18
+current,Tamil Nadu,Kancheepuram,Kundrathur(Uzhavar Sandhai ),Safeda,local_3120136b5616fb0c,Tamil Nadu,Kancheepuram,Kundrathur(Uzhavar Sandhai ),1
+current,Tamil Nadu,Kancheepuram,Padappai(Uzhavar Sandhai ),Safeda,local_82e846383afcaf4a,Tamil Nadu,Kancheepuram,Padappai(Uzhavar Sandhai ),17
+current,Tamil Nadu,Kancheepuram,Sunguvarchatram(Uzhavar Sandhai ),Safeda,local_191eadbe42390ad9,Tamil Nadu,Kancheepuram,Sunguvarchatram(Uzhavar Sandhai ),2
+current,Tamil Nadu,Karur,Gandhigramam(Uzhavar Sandhai),Neelam,local_2d49035f627bdf17,Tamil Nadu,Karur,Gandhigramam(Uzhavar Sandhai),20
+current,Tamil Nadu,Karur,Gandhigramam(Uzhavar Sandhai),Other,local_2d49035f627bdf17,Tamil Nadu,Karur,Gandhigramam(Uzhavar Sandhai),4
+current,Tamil Nadu,Karur,Karur(Uzhavar Sandhai ),Neelam,local_713a32be45e80261,Tamil Nadu,Karur,Karur(Uzhavar Sandhai ),23
+current,Tamil Nadu,Karur,Kulithalai(Uzhavar Sandhai ),Neelam,local_b2003ea65f4c9509,Tamil Nadu,Karur,Kulithalai(Uzhavar Sandhai ),21
+current,Tamil Nadu,Karur,Kulithalai(Uzhavar Sandhai ),Other,local_b2003ea65f4c9509,Tamil Nadu,Karur,Kulithalai(Uzhavar Sandhai ),2
+current,Tamil Nadu,Karur,Pallapatti (Uzhavar Sandhai ),Other,local_86163c35b009aa40,Tamil Nadu,Karur,Pallapatti (Uzhavar Sandhai ),18
+current,Tamil Nadu,Karur,Pallapatti (Uzhavar Sandhai ),Safeda,local_86163c35b009aa40,Tamil Nadu,Karur,Pallapatti (Uzhavar Sandhai ),6
+current,Tamil Nadu,Krishnagiri,Hosur(Uzhavar Sandhai ),Other,local_e94186bb58f742a5,Tamil Nadu,Krishnagiri,Hosur(Uzhavar Sandhai ),3
+current,Tamil Nadu,Krishnagiri,Krishnagiri(Uzhavar Sandhai ),Neelam,local_8513216741d81aa5,Tamil Nadu,Krishnagiri,Krishnagiri(Uzhavar Sandhai ),12
+current,Tamil Nadu,Krishnagiri,Krishnagiri(Uzhavar Sandhai ),Safeda,local_8513216741d81aa5,Tamil Nadu,Krishnagiri,Krishnagiri(Uzhavar Sandhai ),12
+current,Tamil Nadu,Madurai,Anaiyur(Uzhavar Sandhai ),Other,local_00935ca540ede04a,Tamil Nadu,Madurai,Anaiyur(Uzhavar Sandhai ),1
+current,Tamil Nadu,Madurai,Anaiyur(Uzhavar Sandhai ),Safeda,local_00935ca540ede04a,Tamil Nadu,Madurai,Anaiyur(Uzhavar Sandhai ),23
+current,Tamil Nadu,Madurai,Anna nagar(Uzhavar Sandhai ),Neelam,local_80ead35308e812c8,Tamil Nadu,Madurai,Anna nagar(Uzhavar Sandhai ),3
+current,Tamil Nadu,Madurai,Anna nagar(Uzhavar Sandhai ),Other,local_80ead35308e812c8,Tamil Nadu,Madurai,Anna nagar(Uzhavar Sandhai ),20
+current,Tamil Nadu,Madurai,Anna nagar(Uzhavar Sandhai ),Safeda,local_80ead35308e812c8,Tamil Nadu,Madurai,Anna nagar(Uzhavar Sandhai ),9
+current,Tamil Nadu,Madurai,Chokkikulam(Uzhavar Sandhai ),Safeda,local_c3e1d883b25b972f,Tamil Nadu,Madurai,Chokkikulam(Uzhavar Sandhai ),24
+current,Tamil Nadu,Madurai,Melur(Uzhavar Sandhai ),Safeda,local_e7a9c8bd0df25d30,Tamil Nadu,Madurai,Melur(Uzhavar Sandhai ),22
+current,Tamil Nadu,Madurai,Thirumangalam(Uzhavar Sandhai ),Safeda,local_da836f3db79ebc97,Tamil Nadu,Madurai,Thirumangalam(Uzhavar Sandhai ),23
+current,Tamil Nadu,Nagapattinam,Nagapattinam(Uzhavar Sandhai ),Other,local_eed117fc9ceaf85c,Tamil Nadu,Nagapattinam,Nagapattinam(Uzhavar Sandhai ),24
+current,Tamil Nadu,Nagercoil (Kannyiakumari),Myladi(Uzhavar Sandhai ),Safeda,local_1e77c794289d210e,Tamil Nadu,Nagercoil (Kannyiakumari),Myladi(Uzhavar Sandhai ),20
+current,Tamil Nadu,Nagercoil (Kannyiakumari),Vadaseri APMC,Safeda,local_58a37853ab790a5b,Tamil Nadu,Nagercoil (Kannyiakumari),Vadaseri APMC,24
+current,Tamil Nadu,Namakkal,Kumarapalayam(Uzhavar Sandhai ),Other,local_75f72562e5c71276,Tamil Nadu,Namakkal,Kumarapalayam(Uzhavar Sandhai ),3
+current,Tamil Nadu,Namakkal,Kumarapalayam(Uzhavar Sandhai ),Safeda,local_75f72562e5c71276,Tamil Nadu,Namakkal,Kumarapalayam(Uzhavar Sandhai ),16
+current,Tamil Nadu,Namakkal,Mohanur(Uzhavar Sandhai ),Neelam,local_d15705a72b078310,Tamil Nadu,Namakkal,Mohanur(Uzhavar Sandhai ),3
+current,Tamil Nadu,Namakkal,Mohanur(Uzhavar Sandhai ),Other,local_d15705a72b078310,Tamil Nadu,Namakkal,Mohanur(Uzhavar Sandhai ),5
+current,Tamil Nadu,Namakkal,Namakkal(Uzhavar Sandhai ),Neelam,local_f64b01914a526752,Tamil Nadu,Namakkal,Namakkal(Uzhavar Sandhai ),21
+current,Tamil Nadu,Namakkal,Namakkal(Uzhavar Sandhai ),Other,local_f64b01914a526752,Tamil Nadu,Namakkal,Namakkal(Uzhavar Sandhai ),3
+current,Tamil Nadu,Namakkal,Paramathivelur(Uzhavar Sandhai ),Neelam,local_f36a8f09ac01b0d7,Tamil Nadu,Namakkal,Paramathivelur(Uzhavar Sandhai ),1
+current,Tamil Nadu,Namakkal,Rasipuram(Uzhavar Sandhai ),Other,local_ea5da194d70eb16a,Tamil Nadu,Namakkal,Rasipuram(Uzhavar Sandhai ),24
+current,Tamil Nadu,Namakkal,Tiruchengode APMC,Other,local_e71845632d9844ba,Tamil Nadu,Namakkal,Tiruchengode APMC,7
+current,Tamil Nadu,Perambalur,Perambalur(Uzhavar Sandhai ),Neelam,local_4ccef62ce8ffe06a,Tamil Nadu,Perambalur,Perambalur(Uzhavar Sandhai ),2
+current,Tamil Nadu,Perambalur,Perambalur(Uzhavar Sandhai ),Other,local_4ccef62ce8ffe06a,Tamil Nadu,Perambalur,Perambalur(Uzhavar Sandhai ),22
+current,Tamil Nadu,Perambalur,Perambalur(Uzhavar Sandhai ),Safeda,local_4ccef62ce8ffe06a,Tamil Nadu,Perambalur,Perambalur(Uzhavar Sandhai ),1
+current,Tamil Nadu,Pudukkottai,Aranthangi(Uzhavar Sandhai ),Safeda,local_68180b3d88417b2a,Tamil Nadu,Pudukkottai,Aranthangi(Uzhavar Sandhai ),1
+current,Tamil Nadu,Pudukkottai,Gandarvakottai(Uzhavar Sandhai ),Other,local_9f9ede00d97c61e2,Tamil Nadu,Pudukkottai,Gandarvakottai(Uzhavar Sandhai ),9
+current,Tamil Nadu,Pudukkottai,Gandarvakottai(Uzhavar Sandhai ),Safeda,local_9f9ede00d97c61e2,Tamil Nadu,Pudukkottai,Gandarvakottai(Uzhavar Sandhai ),4
+current,Tamil Nadu,Pudukkottai,Pudukottai(Uzhavar Sandhai ),Neelam,local_d60c8b04c94bbd0f,Tamil Nadu,Pudukkottai,Pudukottai(Uzhavar Sandhai ),6
+current,Tamil Nadu,Pudukkottai,Pudukottai(Uzhavar Sandhai ),Other,local_d60c8b04c94bbd0f,Tamil Nadu,Pudukkottai,Pudukottai(Uzhavar Sandhai ),17
+current,Tamil Nadu,Pudukkottai,Pudukottai(Uzhavar Sandhai ),Safeda,local_d60c8b04c94bbd0f,Tamil Nadu,Pudukkottai,Pudukottai(Uzhavar Sandhai ),1
+current,Tamil Nadu,Ranipet,Arcot(Uzhavar Sandhai ),Malgoa,local_b8d90f156345362b,Tamil Nadu,Ranipet,Arcot(Uzhavar Sandhai ),2
+current,Tamil Nadu,Ranipet,Arcot(Uzhavar Sandhai ),Neelam,local_b8d90f156345362b,Tamil Nadu,Ranipet,Arcot(Uzhavar Sandhai ),22
+current,Tamil Nadu,Ranipet,Arcot(Uzhavar Sandhai ),Other,local_b8d90f156345362b,Tamil Nadu,Ranipet,Arcot(Uzhavar Sandhai ),1
+current,Tamil Nadu,Ranipet,Ranipettai(Uzhavar Sandhai ),Neelam,local_7a93f48ddd2b6485,Tamil Nadu,Ranipet,Ranipettai(Uzhavar Sandhai ),7
+current,Tamil Nadu,Ranipet,Ranipettai(Uzhavar Sandhai ),Safeda,local_7a93f48ddd2b6485,Tamil Nadu,Ranipet,Ranipettai(Uzhavar Sandhai ),14
+current,Tamil Nadu,Salem,Ammapet(Uzhavar Sandhai ),Neelam,local_d1fc60e035c3fc31,Tamil Nadu,Salem,Ammapet(Uzhavar Sandhai ),22
+current,Tamil Nadu,Salem,Ammapet(Uzhavar Sandhai ),Other,local_d1fc60e035c3fc31,Tamil Nadu,Salem,Ammapet(Uzhavar Sandhai ),2
+current,Tamil Nadu,Salem,Athur(Uzhavar Sandhai ),Safeda,local_e99c198952b104d0,Tamil Nadu,Salem,Athur(Uzhavar Sandhai ),24
+current,Tamil Nadu,Salem,Edapadi (Uzhavar Sandhai ),Neelam,local_39595640e31416c5,Tamil Nadu,Salem,Edapadi (Uzhavar Sandhai ),15
+current,Tamil Nadu,Salem,Elampillai(Uzhavar Sandhai ),Neelam,local_1c4cb664827c6450,Tamil Nadu,Salem,Elampillai(Uzhavar Sandhai ),15
+current,Tamil Nadu,Salem,Elampillai(Uzhavar Sandhai ),Safeda,local_1c4cb664827c6450,Tamil Nadu,Salem,Elampillai(Uzhavar Sandhai ),1
+current,Tamil Nadu,Salem,Hasthampatti(Uzhavar Sandhai ),Neelam,local_0ecf02417b22da14,Tamil Nadu,Salem,Hasthampatti(Uzhavar Sandhai ),18
+current,Tamil Nadu,Salem,Hasthampatti(Uzhavar Sandhai ),Other,local_0ecf02417b22da14,Tamil Nadu,Salem,Hasthampatti(Uzhavar Sandhai ),6
+current,Tamil Nadu,Salem,Mettur(Uzhavar Sandhai ),Neelam,local_f49bf15a9c731eef,Tamil Nadu,Salem,Mettur(Uzhavar Sandhai ),16
+current,Tamil Nadu,Salem,Sooramangalam(Uzhavar Sandhai ),Neelam,local_ea47177ec3b7a788,Tamil Nadu,Salem,Sooramangalam(Uzhavar Sandhai ),22
+current,Tamil Nadu,Salem,Sooramangalam(Uzhavar Sandhai ),Other,local_ea47177ec3b7a788,Tamil Nadu,Salem,Sooramangalam(Uzhavar Sandhai ),1
+current,Tamil Nadu,Salem,Thammampatti (Uzhavar Sandhai ),Safeda,local_6ca2da9fd1597b5c,Tamil Nadu,Salem,Thammampatti (Uzhavar Sandhai ),25
+current,Tamil Nadu,Salem,Thathakapatti(Uzhavar Sandhai ),Neelam,local_f43689ce0bc9962c,Tamil Nadu,Salem,Thathakapatti(Uzhavar Sandhai ),6
+current,Tamil Nadu,Salem,Thathakapatti(Uzhavar Sandhai ),Other,local_f43689ce0bc9962c,Tamil Nadu,Salem,Thathakapatti(Uzhavar Sandhai ),2
+current,Tamil Nadu,Salem,Thathakapatti(Uzhavar Sandhai ),Safeda,local_f43689ce0bc9962c,Tamil Nadu,Salem,Thathakapatti(Uzhavar Sandhai ),16
+current,Tamil Nadu,Salem,Vazhapadi(Uzhavar Sandhai),Neelam,local_26008df6b96282df,Tamil Nadu,Salem,Vazhapadi(Uzhavar Sandhai),16
+current,Tamil Nadu,Salem,Vazhapadi(Uzhavar Sandhai),Other,local_26008df6b96282df,Tamil Nadu,Salem,Vazhapadi(Uzhavar Sandhai),7
+current,Tamil Nadu,Sivaganga,Singampunari(Uzhavar Sandhai ),Other,local_76adf1c7c994e7d4,Tamil Nadu,Sivaganga,Singampunari(Uzhavar Sandhai ),24
+current,Tamil Nadu,Sivaganga,Sivagangai (Uzhavar Sandhai ),Safeda,local_8e099d75905e30b0,Tamil Nadu,Sivaganga,Sivagangai (Uzhavar Sandhai ),24
+current,Tamil Nadu,Tenkasi,Sankarankoil(Uzhavar Sandhai ),Safeda,local_e534d1173af72ed7,Tamil Nadu,Tenkasi,Sankarankoil(Uzhavar Sandhai ),23
+current,Tamil Nadu,Tenkasi,Tenkasi(Uzhavar Sandhai ),Neelam,local_4a64902ead4c2cec,Tamil Nadu,Tenkasi,Tenkasi(Uzhavar Sandhai ),22
+current,Tamil Nadu,Tenkasi,Tenkasi(Uzhavar Sandhai ),Other,local_4a64902ead4c2cec,Tamil Nadu,Tenkasi,Tenkasi(Uzhavar Sandhai ),2
+current,Tamil Nadu,Thanjavur,Kumbakonam (Uzhavar Sandhai ),Safeda,local_79a457b9446a1f9a,Tamil Nadu,Thanjavur,Kumbakonam (Uzhavar Sandhai ),25
+current,Tamil Nadu,Thanjavur,Papanasam(Uzhavar Sandhai ),Safeda,local_19ca42357f48559f,Tamil Nadu,Thanjavur,Papanasam(Uzhavar Sandhai ),1
+current,Tamil Nadu,Thanjavur,Thanjavur(Uzhavar Sandhai ),Other,local_409cccd29bbfdf49,Tamil Nadu,Thanjavur,Thanjavur(Uzhavar Sandhai ),11
+current,Tamil Nadu,Thanjavur,Thanjavur(Uzhavar Sandhai ),Safeda,local_409cccd29bbfdf49,Tamil Nadu,Thanjavur,Thanjavur(Uzhavar Sandhai ),12
+current,Tamil Nadu,The Nilgiris,Udhagamandalam(Uzhavar Sandhai ),Safeda,local_962492aacda1de0e,Tamil Nadu,The Nilgiris,Udhagamandalam(Uzhavar Sandhai ),25
+current,Tamil Nadu,Theni,Bodinayakanur(Uzhavar Sandhai ),Safeda,local_971eec209ef716e3,Tamil Nadu,Theni,Bodinayakanur(Uzhavar Sandhai ),23
+current,Tamil Nadu,Theni,Chinnamanur(Uzhavar Sandhai ),Other,local_b52d36e6c948a944,Tamil Nadu,Theni,Chinnamanur(Uzhavar Sandhai ),7
+current,Tamil Nadu,Theni,Chinnamanur(Uzhavar Sandhai ),Safeda,local_b52d36e6c948a944,Tamil Nadu,Theni,Chinnamanur(Uzhavar Sandhai ),2
+current,Tamil Nadu,Theni,Devaram(Uzhavar Sandhai ),Safeda,local_96010a4f534ec7eb,Tamil Nadu,Theni,Devaram(Uzhavar Sandhai ),25
+current,Tamil Nadu,Theni,Kambam(Uzhavar Sandhai ),Neelam,local_f0beb79202442829,Tamil Nadu,Theni,Kambam(Uzhavar Sandhai ),2
+current,Tamil Nadu,Theni,Kambam(Uzhavar Sandhai ),Other,local_f0beb79202442829,Tamil Nadu,Theni,Kambam(Uzhavar Sandhai ),7
+current,Tamil Nadu,Theni,Kambam(Uzhavar Sandhai ),Safeda,local_f0beb79202442829,Tamil Nadu,Theni,Kambam(Uzhavar Sandhai ),15
+current,Tamil Nadu,Theni,Theni(Uzhavar Sandhai ),Neelam,local_91f4c04cf76a8da4,Tamil Nadu,Theni,Theni(Uzhavar Sandhai ),25
+current,Tamil Nadu,Thiruchirappalli,KKNagar(Uzhavar Sandhai ),Neelam,local_c123b9755c2ca60f,Tamil Nadu,Thiruchirappalli,KKNagar(Uzhavar Sandhai ),4
+current,Tamil Nadu,Thiruchirappalli,KKNagar(Uzhavar Sandhai ),Other,local_c123b9755c2ca60f,Tamil Nadu,Thiruchirappalli,KKNagar(Uzhavar Sandhai ),9
+current,Tamil Nadu,Thiruchirappalli,KKNagar(Uzhavar Sandhai ),Safeda,local_c123b9755c2ca60f,Tamil Nadu,Thiruchirappalli,KKNagar(Uzhavar Sandhai ),11
+current,Tamil Nadu,Thiruchirappalli,Lalgudi(Uzhavar Sandhai ),Safeda,local_bab296d275f0daf0,Tamil Nadu,Thiruchirappalli,Lalgudi(Uzhavar Sandhai ),8
+current,Tamil Nadu,Thiruchirappalli,Musiri(Uzhavar Sandhai ),Safeda,local_10db23bcecfe6ea0,Tamil Nadu,Thiruchirappalli,Musiri(Uzhavar Sandhai ),25
+current,Tamil Nadu,Thiruchirappalli,Thuraiyur APMC,Other,local_b688a944f7b93f40,Tamil Nadu,Thiruchirappalli,Thuraiyur APMC,2
+current,Tamil Nadu,Thiruchirappalli,Thuraiyur APMC,Safeda,local_b688a944f7b93f40,Tamil Nadu,Thiruchirappalli,Thuraiyur APMC,20
+current,Tamil Nadu,Thirunelveli,NGO Colony(Uzhavar Sandhai ),Safeda,local_5aa50ef9a166c1d4,Tamil Nadu,Thirunelveli,NGO Colony(Uzhavar Sandhai ),5
+current,Tamil Nadu,Thirunelveli,Palayamkottai(Uzhavar Sandhai ),Safeda,local_0adbbd0a2dbf4d7e,Tamil Nadu,Thirunelveli,Palayamkottai(Uzhavar Sandhai ),23
+current,Tamil Nadu,Thirupathur,Natrampalli(Uzhavar Sandhai ),Safeda,local_423033b0ee288078,Tamil Nadu,Thirupathur,Natrampalli(Uzhavar Sandhai ),24
+current,Tamil Nadu,Thirupathur,Vaniyampadi(Uzhavar Sandhai ),Safeda,local_262b5e39a52e3f72,Tamil Nadu,Thirupathur,Vaniyampadi(Uzhavar Sandhai ),19
+current,Tamil Nadu,Thirupur,Dharapuram(Uzhavar Sandhai ),Safeda,local_3921a89d5868a847,Tamil Nadu,Thirupur,Dharapuram(Uzhavar Sandhai ),23
+current,Tamil Nadu,Thirupur,Tiruppur (North) (Uzhavar Sandhai ),Other,local_fbdeeea4226d5642,Tamil Nadu,Thirupur,Tiruppur (North) (Uzhavar Sandhai ),13
+current,Tamil Nadu,Thirupur,Tiruppur (South) (Uzhavar Sandhai ),Neelam,local_44cde3358963c07d,Tamil Nadu,Thirupur,Tiruppur (South) (Uzhavar Sandhai ),3
+current,Tamil Nadu,Thirupur,Tiruppur (South) (Uzhavar Sandhai ),Other,local_44cde3358963c07d,Tamil Nadu,Thirupur,Tiruppur (South) (Uzhavar Sandhai ),11
+current,Tamil Nadu,Thirupur,Tiruppur (South) (Uzhavar Sandhai ),Safeda,local_44cde3358963c07d,Tamil Nadu,Thirupur,Tiruppur (South) (Uzhavar Sandhai ),8
+current,Tamil Nadu,Thiruvannamalai,Arani(Uzhavar Sandhai ),Safeda,local_f1cbd1e61290a115,Tamil Nadu,Thiruvannamalai,Arani(Uzhavar Sandhai ),24
+current,Tamil Nadu,Thiruvannamalai,Chengam(Uzhavar Sandhai ),Safeda,local_24ea07df4d660a0d,Tamil Nadu,Thiruvannamalai,Chengam(Uzhavar Sandhai ),23
+current,Tamil Nadu,Thiruvannamalai,Keelpennathur(Uzhavar Sandhai ),Other,local_14e1662a0c9763ee,Tamil Nadu,Thiruvannamalai,Keelpennathur(Uzhavar Sandhai ),17
+current,Tamil Nadu,Thiruvannamalai,Polur(Uzhavar Sandhai ),Safeda,local_490a8a10d4c9e62e,Tamil Nadu,Thiruvannamalai,Polur(Uzhavar Sandhai ),24
+current,Tamil Nadu,Thiruvannamalai,Tamarainagar(Uzhavar Sandhai ),Safeda,local_56f432afdde3edd8,Tamil Nadu,Thiruvannamalai,Tamarainagar(Uzhavar Sandhai ),25
+current,Tamil Nadu,Thiruvannamalai,Tiruvannamalai(Uzhavar Sandhai ),Other,local_cfa44a5d79aafa0a,Tamil Nadu,Thiruvannamalai,Tiruvannamalai(Uzhavar Sandhai ),2
+current,Tamil Nadu,Thiruvannamalai,Tiruvannamalai(Uzhavar Sandhai ),Safeda,local_cfa44a5d79aafa0a,Tamil Nadu,Thiruvannamalai,Tiruvannamalai(Uzhavar Sandhai ),23
+current,Tamil Nadu,Thiruvarur,Mannargudi I(Uzhavar Sandhai ),Safeda,local_a9f330328df06649,Tamil Nadu,Thiruvarur,Mannargudi I(Uzhavar Sandhai ),24
+current,Tamil Nadu,Thiruvarur,Mannargudi II(Uzhavar Sandhai ),Safeda,local_d7e7c99b3614b10e,Tamil Nadu,Thiruvarur,Mannargudi II(Uzhavar Sandhai ),24
+current,Tamil Nadu,Thiruvarur,Tiruthuraipoondi(Uzhavar Sandhai ),Safeda,local_b5dee8829ab5f076,Tamil Nadu,Thiruvarur,Tiruthuraipoondi(Uzhavar Sandhai ),24
+current,Tamil Nadu,Thiruvellore,Naravarikuppam(Uzhavar Sandhai ),Other,local_b6fa1ab7e208d3ac,Tamil Nadu,Thiruvellore,Naravarikuppam(Uzhavar Sandhai ),1
+current,Tamil Nadu,Thiruvellore,Tiruthani(Uzhavar Sandhai ),Other,local_83dfd8828994b16f,Tamil Nadu,Thiruvellore,Tiruthani(Uzhavar Sandhai ),1
+current,Tamil Nadu,Tuticorin,Tuticorin(Uzhavar Sandhai ),Safeda,local_260fbd10d3075553,Tamil Nadu,Tuticorin,Tuticorin(Uzhavar Sandhai ),22
+current,Tamil Nadu,Vellore,Gudiyatham(Uzhavar Sandhai ),Neelam,local_0869e74c46f94404,Tamil Nadu,Vellore,Gudiyatham(Uzhavar Sandhai ),22
+current,Tamil Nadu,Vellore,Gudiyatham(Uzhavar Sandhai ),Other,local_0869e74c46f94404,Tamil Nadu,Vellore,Gudiyatham(Uzhavar Sandhai ),2
+current,Tamil Nadu,Vellore,Kahithapattarai(Uzhavar Sandhai ),Neelam,local_0c4a0729cefc92c2,Tamil Nadu,Vellore,Kahithapattarai(Uzhavar Sandhai ),7
+current,Tamil Nadu,Vellore,Kahithapattarai(Uzhavar Sandhai ),Other,local_0c4a0729cefc92c2,Tamil Nadu,Vellore,Kahithapattarai(Uzhavar Sandhai ),3
+current,Tamil Nadu,Vellore,Kahithapattarai(Uzhavar Sandhai ),Safeda,local_0c4a0729cefc92c2,Tamil Nadu,Vellore,Kahithapattarai(Uzhavar Sandhai ),15
+current,Tamil Nadu,Vellore,Katpadi (Uzhavar Sandhai ),Other,local_643e880545fc9b9b,Tamil Nadu,Vellore,Katpadi (Uzhavar Sandhai ),1
+current,Tamil Nadu,Vellore,Katpadi (Uzhavar Sandhai ),Safeda,local_643e880545fc9b9b,Tamil Nadu,Vellore,Katpadi (Uzhavar Sandhai ),23
+current,Tamil Nadu,Vellore,Pallikonda(Uzhavar Sandhai),Neelam,local_4af691e65050426d,Tamil Nadu,Vellore,Pallikonda(Uzhavar Sandhai),4
+current,Tamil Nadu,Vellore,Pallikonda(Uzhavar Sandhai),Other,local_4af691e65050426d,Tamil Nadu,Vellore,Pallikonda(Uzhavar Sandhai),8
+current,Tamil Nadu,Vellore,Pallikonda(Uzhavar Sandhai),Safeda,local_4af691e65050426d,Tamil Nadu,Vellore,Pallikonda(Uzhavar Sandhai),12
+current,Tamil Nadu,Vellore,Perampet(Uzhavar Sandhai),Neelam,local_cab5d1c68dad77fc,Tamil Nadu,Vellore,Perampet(Uzhavar Sandhai),19
+current,Tamil Nadu,Vellore,Perampet(Uzhavar Sandhai),Safeda,local_cab5d1c68dad77fc,Tamil Nadu,Vellore,Perampet(Uzhavar Sandhai),5
+current,Tamil Nadu,Vellore,Thirupathur APMC,Safeda,local_6cb048015c33a6cb,Tamil Nadu,Vellore,Thirupathur APMC,24
+current,Tamil Nadu,Vellore,Vellore APMC,Neelam,local_319549e63f111f46,Tamil Nadu,Vellore,Vellore APMC,14
+current,Tamil Nadu,Vellore,Vellore APMC,Other,local_319549e63f111f46,Tamil Nadu,Vellore,Vellore APMC,3
+current,Tamil Nadu,Vellore,Vellore APMC,Safeda,local_319549e63f111f46,Tamil Nadu,Vellore,Vellore APMC,6
+current,Tamil Nadu,Villupuram,Tindivanam APMC,Neelam,local_b33228cc4d6119ec,Tamil Nadu,Villupuram,Tindivanam APMC,2
+current,Tamil Nadu,Villupuram,Tindivanam APMC,Other,local_b33228cc4d6119ec,Tamil Nadu,Villupuram,Tindivanam APMC,7
+current,Tamil Nadu,Villupuram,Tindivanam APMC,Safeda,local_b33228cc4d6119ec,Tamil Nadu,Villupuram,Tindivanam APMC,14
+current,Tamil Nadu,Villupuram,Villupuram(Uzhavar Sandhai ),Safeda,local_116f61dc254fad0d,Tamil Nadu,Villupuram,Villupuram(Uzhavar Sandhai ),24
+current,Tamil Nadu,Virudhunagar,Aruppukottai(Uzhavar Sandhai ),Safeda,local_f7280befbedeb43b,Tamil Nadu,Virudhunagar,Aruppukottai(Uzhavar Sandhai ),24
+current,Tamil Nadu,Virudhunagar,Srivilliputhur(Uzhavar Sandhai ),Safeda,local_03375a3e2633d95c,Tamil Nadu,Virudhunagar,Srivilliputhur(Uzhavar Sandhai ),15
+current,Telangana,Ranga Reddy,Gaddiannaram APMC,Badami,local_11c9b908549131fd,Telangana,Ranga Reddy,Gaddiannaram APMC,13
+current,Telangana,Ranga Reddy,Gaddiannaram APMC,Dusheri,local_11c9b908549131fd,Telangana,Ranga Reddy,Gaddiannaram APMC,1
+current,Telangana,Ranga Reddy,Gaddiannaram APMC,Langra,local_11c9b908549131fd,Telangana,Ranga Reddy,Gaddiannaram APMC,15
+current,Telangana,Ranga Reddy,Gaddiannaram APMC,Neelam,local_11c9b908549131fd,Telangana,Ranga Reddy,Gaddiannaram APMC,16
+current,Telangana,Ranga Reddy,Gaddiannaram APMC,Other,local_11c9b908549131fd,Telangana,Ranga Reddy,Gaddiannaram APMC,13
+current,Telangana,Ranga Reddy,Gaddiannaram APMC,Raspuri,local_11c9b908549131fd,Telangana,Ranga Reddy,Gaddiannaram APMC,10
+current,Telangana,Ranga Reddy,Gaddiannaram APMC,Totapuri,local_11c9b908549131fd,Telangana,Ranga Reddy,Gaddiannaram APMC,16
+current,Telangana,Warangal,Warangal APMC,Badami,local_3c12fb44a9e74c4c,Telangana,Warangal,Warangal APMC,1
+current,Telangana,Warangal,Warangal APMC,Totapuri,local_3c12fb44a9e74c4c,Telangana,Warangal,Warangal APMC,3
+current,Uttar Pradesh,Aligarh,Atrauli APMC,Dusheri,local_c244f51a84a831a7,Uttar Pradesh,Aligarh,Atrauli APMC,10
+current,Uttar Pradesh,Aligarh,Atrauli APMC,Other,local_c244f51a84a831a7,Uttar Pradesh,Aligarh,Atrauli APMC,3
+current,Uttar Pradesh,Amroha,Dhanaura APMC,Badami,local_72a8100342eaf0f7,Uttar Pradesh,Amroha,Dhanaura APMC,1
+current,Uttar Pradesh,Amroha,Hasanpur APMC,Chausa,local_e8bcbca45f8421d8,Uttar Pradesh,Amroha,Hasanpur APMC,1
+current,Uttar Pradesh,Amroha,Hasanpur APMC,Dusheri,local_e8bcbca45f8421d8,Uttar Pradesh,Amroha,Hasanpur APMC,5
+current,Uttar Pradesh,Amroha,Hasanpur APMC,Langra,local_e8bcbca45f8421d8,Uttar Pradesh,Amroha,Hasanpur APMC,1
+current,Uttar Pradesh,Badaun,Shahaswan APMC,Other,local_b3ef2fb554fc8fc5,Uttar Pradesh,Badaun,Shahaswan APMC,19
+current,Uttar Pradesh,Baghpat,Khekda APMC,Dusheri,local_553d66a6b7a7cace,Uttar Pradesh,Baghpat,Khekda APMC,1
+current,Uttar Pradesh,Farukhabad,Kayamganj APMC,Chausa,local_979ef24fda0a70f5,Uttar Pradesh,Farukhabad,Kayamganj APMC,2
+current,Uttar Pradesh,Farukhabad,Kayamganj APMC,Dusheri,local_979ef24fda0a70f5,Uttar Pradesh,Farukhabad,Kayamganj APMC,1
+current,Uttar Pradesh,Kanpur,Baripaal APMC,Langra,local_8b34a780a9459538,Uttar Pradesh,Kanpur,Baripaal APMC,1
+current,Uttar Pradesh,Kanpur,Baripaal APMC,Other,local_8b34a780a9459538,Uttar Pradesh,Kanpur,Baripaal APMC,1
+current,Uttar Pradesh,Mau(Maunathbhanjan),Kopaganj APMC,Dusheri,local_15a1c05948b0e889,Uttar Pradesh,Mau(Maunathbhanjan),Kopaganj APMC,17
+current,Uttar Pradesh,Rampur,Bilaspur APMC,Dusheri,local_a859b3c8c574e2d6,Uttar Pradesh,Rampur,Bilaspur APMC,14
+current,Uttar Pradesh,Rampur,Bilaspur APMC,Langra,local_a859b3c8c574e2d6,Uttar Pradesh,Rampur,Bilaspur APMC,3
+current,Uttar Pradesh,Saharanpur,Rampurmaniharan APMC,Langra,local_36adb568820047b1,Uttar Pradesh,Saharanpur,Rampurmaniharan APMC,2
+current,Uttar Pradesh,Shamli,Kairana APMC,Dusheri,local_5c60e82b5a135524,Uttar Pradesh,Shamli,Kairana APMC,16
+current,Uttar Pradesh,Shamli,Khandhla APMC,Chausa,local_626578fff73c9741,Uttar Pradesh,Shamli,Khandhla APMC,2
+current,Uttar Pradesh,Shamli,Khandhla APMC,Dusheri,local_626578fff73c9741,Uttar Pradesh,Shamli,Khandhla APMC,10
+current,Uttar Pradesh,Siddharth Nagar,Naugarh APMC,Dusheri,local_f519e8a7b0a77948,Uttar Pradesh,Siddharth Nagar,Naugarh APMC,1
+current,Uttar Pradesh,Sitapur,Hargaon (Laharpur) APMC,Dusheri,local_6d0b191f574e1364,Uttar Pradesh,Sitapur,Hargaon (Laharpur) APMC,2
+current,Uttarakhand,Dehradoon,Dehradoon APMC,Other,local_545d141b39e3ee5e,Uttarakhand,Dehradoon,Dehradoon APMC,20
+current,Uttarakhand,Dehradoon,Rishikesh APMC,Chausa,local_9621f13b5910f979,Uttarakhand,Dehradoon,Rishikesh APMC,14
+current,Uttarakhand,Dehradoon,Rishikesh APMC,Dusheri,local_9621f13b5910f979,Uttarakhand,Dehradoon,Rishikesh APMC,16
+current,Uttarakhand,Dehradoon,Rishikesh APMC,Fazli,local_9621f13b5910f979,Uttarakhand,Dehradoon,Rishikesh APMC,3
+current,Uttarakhand,Dehradoon,Rishikesh APMC,Langra,local_9621f13b5910f979,Uttarakhand,Dehradoon,Rishikesh APMC,19
+current,Uttarakhand,Dehradoon,Rishikesh APMC,Other,local_9621f13b5910f979,Uttarakhand,Dehradoon,Rishikesh APMC,14
+current,Uttarakhand,Dehradoon,Vikasnagar APMC,Other,local_242762239be95717,Uttarakhand,Dehradoon,Vikasnagar APMC,13
+current,Uttarakhand,Garhwal (Pauri),Kotadwara APMC,Other,local_94cf9c76c7ada9d8,Uttarakhand,Garhwal (Pauri),Kotadwara APMC,21
+current,Uttarakhand,Haridwar,Bhagwanpur(Naveen Mandi Sthal) APMC,Other,local_91b6f6fd955e6abd,Uttarakhand,Haridwar,Bhagwanpur(Naveen Mandi Sthal) APMC,14
+current,Uttarakhand,Haridwar,Haridwar Union APMC,Chausa,local_3c73eaf977243abc,Uttarakhand,Haridwar,Haridwar Union APMC,6
+current,Uttarakhand,Haridwar,Haridwar Union APMC,Dusheri,local_3c73eaf977243abc,Uttarakhand,Haridwar,Haridwar Union APMC,10
+current,Uttarakhand,Haridwar,Haridwar Union APMC,Other,local_3c73eaf977243abc,Uttarakhand,Haridwar,Haridwar Union APMC,15
+current,Uttarakhand,Haridwar,Manglaur APMC,Langra,local_75ca68dc09ae5bf6,Uttarakhand,Haridwar,Manglaur APMC,3
+current,Uttarakhand,Haridwar,Manglaur APMC,Other,local_75ca68dc09ae5bf6,Uttarakhand,Haridwar,Manglaur APMC,18
+current,Uttarakhand,Haridwar,Roorkee APMC,Other,local_6f6ec633ff0f18ac,Uttarakhand,Haridwar,Roorkee APMC,24
+current,Uttarakhand,Nanital,Haldwani APMC,Other,local_d96820eb56754ee7,Uttarakhand,Nanital,Haldwani APMC,14
+current,Uttarakhand,Nanital,Ramnagar APMC,Other,local_b8762b8a3d1c6809,Uttarakhand,Nanital,Ramnagar APMC,9
+current,Uttarakhand,Udhamsinghnagar,Bazpur APMC,Other,local_689fab180d31c60b,Uttarakhand,Udhamsinghnagar,Bazpur APMC,2
+current,Uttarakhand,Udhamsinghnagar,Jaspur(UC) APMC,Other,local_1d8d28839f1905f2,Uttarakhand,Udhamsinghnagar,Jaspur(UC) APMC,10
+current,Uttarakhand,Udhamsinghnagar,Kashipur APMC,Other,local_1e2a92615421c6e1,Uttarakhand,Udhamsinghnagar,Kashipur APMC,12
+current,Uttarakhand,Udhamsinghnagar,Khateema APMC,Other,local_d9b09986f7327d64,Uttarakhand,Udhamsinghnagar,Khateema APMC,3
+current,Uttarakhand,Udhamsinghnagar,Kicchha APMC,Chausa,local_d53e1cc3e7b8326a,Uttarakhand,Udhamsinghnagar,Kicchha APMC,11
+current,Uttarakhand,Udhamsinghnagar,Kicchha APMC,Langra,local_d53e1cc3e7b8326a,Uttarakhand,Udhamsinghnagar,Kicchha APMC,5
+current,Uttarakhand,Udhamsinghnagar,Rudrapur APMC,Other,local_f2fe17cf4e7fa6b1,Uttarakhand,Udhamsinghnagar,Rudrapur APMC,14
+current,Uttarakhand,Udhamsinghnagar,Sitarganj APMC,Chausa,local_5b802648c7508906,Uttarakhand,Udhamsinghnagar,Sitarganj APMC,7
+current,Uttarakhand,Udhamsinghnagar,Sitarganj APMC,Dusheri,local_5b802648c7508906,Uttarakhand,Udhamsinghnagar,Sitarganj APMC,10
+current,West Bengal,Kolkata,Mechua APMC,Other,local_f9aa861ebb48e90c,West Bengal,Kolkata,Mechua APMC,14

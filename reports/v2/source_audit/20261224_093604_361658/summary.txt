@@ -1,0 +1,15 @@
+Mango market source audit
+Labels only. No records merged or changed.
+historical: 15002 rows, 236 locations, 365 dates from 2024-08-15 through 2025-08-14.
+  Raw CSV files read: 1/1. Exact raw label combinations found: 364/364.
+  All processed label combinations occur in the raw archive.
+current: 5450 rows, 358 locations, 25 dates from 2026-07-02 through 2026-07-29.
+  Raw CSV files read: 25/25. Exact raw label combinations found: 543/543.
+  All processed label combinations occur in the raw archive.
+Exact location matches: 0.
+Candidate location pairs in the same district: 75.
+District conflicts: 1. Ambiguous pairs: 0.
+Shared variety labels across candidate pairs: 77, including 47 generic labels.
+Review only. A matching label cannot confirm the same physical market.
+Raw counts precede cleaning. Each archive is checked as a whole, without date or price matching.
+Reports saved in reports/v2/source_audit/20261224_093604_361658
