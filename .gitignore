@@ -16,3 +16,5 @@ __pycache__/
 
 # Streamlit secrets
 .streamlit/secrets.toml
+*.bak
+*.bak2

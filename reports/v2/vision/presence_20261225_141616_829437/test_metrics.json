@@ -1,0 +1,46 @@
+{
+  "accuracy": 1.0,
+  "balanced_accuracy": 1.0,
+  "macro_f1": 1.0,
+  "roc_auc": 1.0,
+  "threshold": 0.95,
+  "non_mango_false_accept_rate": 0.0,
+  "mango_false_reject_rate": 0.0,
+  "confusion_matrix": [
+    [
+      28,
+      0
+    ],
+    [
+      0,
+      367
+    ]
+  ],
+  "class_report": {
+    "Non-mango": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 28.0
+    },
+    "Mango": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 367.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 395.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 395.0
+    }
+  }
+}

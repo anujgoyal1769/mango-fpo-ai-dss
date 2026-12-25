@@ -1,0 +1,6 @@
+actual / predicted,Unripe,Semi Ripe,Fully Ripe,Over Ripe,Rotten
+Unripe,135,13,0,0,0
+Semi Ripe,20,68,6,0,0
+Fully Ripe,0,6,61,0,0
+Over Ripe,0,0,0,44,1
+Rotten,0,0,0,0,13

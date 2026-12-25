@@ -1,6 +1,6 @@
 from pathlib import Path
 
-import joblib
+import numpy as np
 import pandas as pd
 import streamlit as st
 import plotly.express as px
@@ -38,9 +38,10 @@ CURRENT_DATA_FILE = Path(
     "data/processed/mango_combined_market_data.csv"
 )
 
-MODEL_FILE = Path(
-    "models/mango_xgboost_model.joblib"
-)
+SNAPSHOT_DIR = Path("reports/v2/forecast_snapshots")
+V2_FEATURES_FILE = Path("data/processed/v2/mango_features_v2.csv")
+MARKET_KEYS = ["state", "district", "market", "variety"]
+HORIZONS = (1, 3, 5, 7)
 
 
 # ============================================================
@@ -68,10 +69,52 @@ def load_market_data():
     return df.sort_values("date")
 
 
-@st.cache_resource
-def load_model():
-    bundle = joblib.load(MODEL_FILE)
-    return bundle["pipeline"]
+@st.cache_data
+def load_snapshot(path, modified_ns):
+    """Read only a complete, internally consistent forecast snapshot."""
+    df = pd.read_csv(path, keep_default_na=False)
+    required = set(MARKET_KEYS + ["date", "target_date", "days",
+        "observed_Rs_per_quintal", "forecast_Rs_per_quintal", "method", "model_folder"])
+    if df.empty or not required.issubset(df.columns):
+        raise ValueError("Snapshot is empty or missing required columns.")
+    for col in MARKET_KEYS:
+        if df[col].astype(str).str.strip().eq("").any():
+            raise ValueError("Snapshot contains an empty market identifier.")
+    for col in ("date", "target_date"):
+        df[col] = pd.to_datetime(df[col], errors="raise")
+    if df[["date", "target_date"]].isna().any().any() or df.date.nunique() != 1:
+        raise ValueError("Snapshot must have one valid observation date.")
+    for col in ("days", "observed_Rs_per_quintal", "forecast_Rs_per_quintal"):
+        df[col] = pd.to_numeric(df[col], errors="raise")
+        if not np.isfinite(df[col]).all() or (df[col] <= 0).any():
+            raise ValueError(f"Invalid snapshot values in {col}.")
+    if not df.days.isin(HORIZONS).all():
+        raise ValueError("Unexpected forecast horizon.")
+    if df.duplicated(MARKET_KEYS + ["days"]).any():
+        raise ValueError("Duplicate forecast rows.")
+    groups = df.groupby(MARKET_KEYS, dropna=False)
+    if not groups.days.size().eq(len(HORIZONS)).all():
+        raise ValueError("Incomplete forecast horizons.")
+    if not groups.observed_Rs_per_quintal.nunique().eq(1).all():
+        raise ValueError("Inconsistent observed prices across horizons.")
+    if not (df.target_date - df.date).eq(pd.to_timedelta(df.days, unit="D")).all():
+        raise ValueError("Forecast target dates do not match horizons.")
+    if df.model_folder.nunique() != 1 or df.model_folder.astype(str).str.strip().eq("").any():
+        raise ValueError("Inconsistent model run.")
+    if not df.method.isin(["Linear", "Persistence"]).all():
+        raise ValueError("Unknown method.")
+    persisted = df[df.method.eq("Persistence")]
+    if not np.allclose(persisted.forecast_Rs_per_quintal, persisted.observed_Rs_per_quintal):
+        raise ValueError("Persistence prediction differs from observed price.")
+    return df.rename(columns={"observed_Rs_per_quintal": "modal_price",
+        "forecast_Rs_per_quintal": "predicted_next_price"})
+
+
+@st.cache_data
+def load_v2_history(path, modified_ns):
+    df = pd.read_csv(path, usecols=MARKET_KEYS + ["date", "modal_price"])
+    df["date"] = pd.to_datetime(df["date"], errors="coerce")
+    return df.sort_values("date")
 
 
 # ============================================================
@@ -82,7 +125,6 @@ required_files = [
     CURRENT_PREDICTIONS_FILE,
     CURRENT_FEATURES_FILE,
     CURRENT_DATA_FILE,
-    MODEL_FILE,
 ]
 
 for file in required_files:
@@ -95,10 +137,24 @@ for file in required_files:
 # LOAD EVERYTHING
 # ============================================================
 
-predictions = load_predictions()
+legacy_predictions = load_predictions()
 current_features = load_current_features()
 market_data = load_market_data()
-pipeline = load_model()
+# The dashboard reads saved predictions and does not need to load the old
+# XGBoost joblib model into the Streamlit process.
+snapshot = None
+snapshot_path = None
+snapshot_error = None
+try:
+    snapshots = sorted(SNAPSHOT_DIR.glob("snapshot_*.csv"))
+    if snapshots:
+        snapshot_path = snapshots[-1]
+        snapshot = load_snapshot(str(snapshot_path), snapshot_path.stat().st_mtime_ns)
+    else:
+        snapshot_error = "No V2 forecast snapshot is available."
+except (OSError, ValueError, TypeError, OverflowError) as exc:
+    snapshot_error = f"V2 snapshot could not be loaded: {exc}"
+
 
 # Current market observations are used for the selection lists so the
 # dashboard exposes all currently observed states, districts, markets,
@@ -126,7 +182,7 @@ required_prediction_columns = {
 }
 
 missing_prediction_columns = (
-    required_prediction_columns - set(predictions.columns)
+    required_prediction_columns - set(legacy_predictions.columns)
 )
 
 if missing_prediction_columns:
@@ -173,8 +229,7 @@ latest_data_date = market_data["date"].max()
 
 st.info(
     f"Latest available market dataset date: {latest_data_date.date()}. "
-    "Selection lists use current market observations; model predictions "
-    "are shown where prediction coverage is available."
+    "Historical observations, not live prices. Predictions are shown where exact coverage is available."
 )
 
 
@@ -183,6 +238,33 @@ st.info(
 # ============================================================
 
 st.sidebar.header("FPO Prediction Inputs")
+
+modes = ["V2 — Hybrid forecasting", "V1 — Legacy XGBoost"] if snapshot is not None else ["V1 — Legacy XGBoost"]
+forecast_mode = st.sidebar.selectbox("Forecast model", modes)
+use_v2 = forecast_mode.startswith("V2")
+if use_v2:
+    horizon = st.sidebar.selectbox("Forecast horizon (days)", HORIZONS)
+    predictions = snapshot.loc[snapshot.days.eq(horizon)].copy()
+    origin = snapshot.date.iloc[0]
+    forecast_name = f"{horizon}-day"
+    forecast_price_label = f"Predicted {horizon}-Day Price"
+    # Keep all original observations and add exact canonical combinations
+    # from the verified V2 snapshot (including alternate source labels).
+    # Never infer a join between unmatched market spellings.
+    additions = predictions[MARKET_KEYS + ["date", "modal_price"]]
+    known_keys = current_market_data[MARKET_KEYS].drop_duplicates()
+    missing_keys = additions.merge(known_keys, on=MARKET_KEYS, how="left", indicator=True)
+    missing_keys = missing_keys.loc[missing_keys["_merge"].eq("left_only")].drop(columns="_merge")
+    current_market_data = pd.concat([current_market_data, missing_keys], ignore_index=True)
+    st.sidebar.caption(f"V2 forecast origin: {origin.date()} · {len(predictions)} market-variety combinations")
+else:
+    horizon = None
+    predictions = legacy_predictions
+    forecast_name = "next reporting"
+    forecast_price_label = "Predicted Next Price"
+    if snapshot_error:
+        st.sidebar.warning(snapshot_error + " Legacy view remains available.")
+
 
 
 # ------------------------------------------------------------
@@ -368,6 +450,24 @@ prediction_available = not selected.empty
 if prediction_available:
     latest = selected.sort_values("date").iloc[-1]
     predicted_price = float(latest["predicted_next_price"])
+    if use_v2:
+        # Compare like with like: use the baseline from the same V2 forecast
+        # origin, not a newer observation from the legacy market data.
+        current_price = float(latest["modal_price"])
+        st.caption(f"V2 historical forecast: observed {latest['date'].date()} → "
+                   f"target {latest['target_date'].date()} · {latest['method']} branch.")
+        if latest_current["date"] != latest["date"] or not np.isclose(
+                float(latest_current["modal_price"]), current_price):
+            st.info("Scenario baseline follows the V2 snapshot observation, "
+                    "not a differently dated or priced legacy record.")
+    else:
+        # Legacy predictions also use their own recorded observation.
+        current_price = float(latest["modal_price"])
+        st.caption(f"Legacy next-reporting forecast based on {latest['date'].date()}.")
+        if latest_current["date"] != latest["date"] or not np.isclose(
+                float(latest_current["modal_price"]), current_price):
+            st.info("The scenario uses the legacy prediction's own observed price, "
+                    "rather than a newer market observation.")
 else:
     predicted_price = None
 
@@ -409,12 +509,12 @@ if prediction_available:
     c1, c2, c3, c4 = st.columns(4)
 
     c1.metric(
-        "Latest Market Price",
+        "Forecast Base Price" if use_v2 or latest["date"] != latest_current["date"] or not np.isclose(float(latest_current["modal_price"]), current_price) else "Latest Market Price",
         f"₹{current_price:,.0f}/quintal",
     )
 
     c2.metric(
-        "Predicted Next Price",
+        forecast_price_label,
         f"₹{predicted_price:,.0f}/quintal",
     )
 
@@ -457,9 +557,9 @@ if prediction_available:
 
     st.write(
         "The system compares the latest observed market price with the "
-        "model's predicted next observed price and calculates transparent "
+        f"model's predicted {forecast_name} price from the same observation and calculates transparent "
         "revenue scenarios using the quantity, transport cost and storage "
-        "cost entered by the FPO."
+        "cost entered by the FPO. Enter total storage cost for the selected horizon."
     )
 
     d1, d2, d3 = st.columns(3)
@@ -527,15 +627,15 @@ else:
     )
 
     c2.metric(
-        "Predicted Next Price",
+        forecast_price_label,
         "Not available",
     )
 
     st.info(
         "This market-variety combination is present in the current market "
         "data, but a model prediction is not currently available for this "
-        "exact combination. The dashboard selection lists intentionally "
-        "show the full current-data coverage."
+        "exact combination in the selected model. The dashboard retains observed "
+        "market choices; it does not substitute a different market or variety."
     )
 
     st.caption(
@@ -548,6 +648,47 @@ else:
 # HISTORICAL PRICE TREND
 # ============================================================
 
+# ============================================================
+# V2 MULTI-HORIZON FORECAST (uses the same selection and snapshot)
+# ============================================================
+if use_v2:
+    st.subheader("📅 Multi-Horizon Price Forecast")
+    forecast_rows = snapshot[
+        (snapshot["state"] == state) & (snapshot["district"] == district)
+        & (snapshot["market"] == market) & (snapshot["variety"] == variety)
+    ].sort_values("days").copy()
+    if forecast_rows.empty:
+        st.info("No verified V2 forecast for this exact market-variety combination. "
+                "Choose another observed combination or explicitly select V1 in the sidebar.")
+    else:
+        baseline = float(forecast_rows["modal_price"].iloc[0])
+        table = pd.DataFrame({
+            "Days": forecast_rows["days"],
+            "Target date": forecast_rows["target_date"].dt.strftime("%d %b %Y"),
+            "Forecast (₹/quintal)": forecast_rows["predicted_next_price"].round(2),
+            "Change (%)": ((forecast_rows["predicted_next_price"] / baseline - 1) * 100).round(2),
+            "Hybrid branch": forecast_rows["method"],
+        })
+        st.dataframe(table, hide_index=True, width="stretch")
+        chart = pd.concat([
+            pd.DataFrame({"Days": [0], "Price (₹/quintal)": [baseline]}),
+            pd.DataFrame({"Days": forecast_rows.days,
+                          "Price (₹/quintal)": forecast_rows.predicted_next_price}),
+        ], ignore_index=True)
+        forecast_chart = px.line(chart, x="Days", y="Price (₹/quintal)", markers=True)
+        forecast_chart.update_xaxes(tickmode="array", tickvals=[0, 1, 3, 5, 7])
+        forecast_chart.update_traces(line_dash="dash")
+        st.plotly_chart(forecast_chart, width="stretch")
+        st.caption("Day 0 is observed; days 1, 3, 5 and 7 are forecasts. "
+                   "Persistence repeats the observation; the Hybrid gate uses Linear only "
+                   "when its direction and threshold conditions agree. No live prices or "
+                   "forecast intervals are implied.")
+        st.download_button("Download selected V2 forecasts",
+                           forecast_rows.rename(columns={"modal_price": "observed_Rs_per_quintal",
+                               "predicted_next_price": "forecast_Rs_per_quintal"})
+                           .to_csv(index=False).encode("utf-8-sig"),
+                           "mango_v2_forecasts.csv", "text/csv")
+
 st.subheader("📈 Historical Mango Price Trend")
 
 trend = market_data[
@@ -556,6 +697,18 @@ trend = market_data[
     & (market_data["market"] == market)
     & (market_data["variety"] == variety)
 ].sort_values("date")
+
+if trend.empty and use_v2 and V2_FEATURES_FILE.is_file():
+    try:
+        canonical_history = load_v2_history(str(V2_FEATURES_FILE), V2_FEATURES_FILE.stat().st_mtime_ns)
+        trend = canonical_history[
+            (canonical_history["state"] == state) & (canonical_history["district"] == district)
+            & (canonical_history["market"] == market) & (canonical_history["variety"] == variety)
+        ].sort_values("date")
+        if not trend.empty:
+            st.caption("Historical trend uses exact canonical V2 feature records for this market.")
+    except (OSError, ValueError, TypeError):
+        pass
 
 if not trend.empty:
     fig = px.line(
@@ -590,7 +743,7 @@ else:
 st.subheader("🏪 Market Scenario Analysis")
 
 st.write(
-    f"Recent predicted market scenarios for "
+    f"{forecast_name.title()} forecast scenarios for "
     f"**{variety_label(variety)}** across **{state}**, "
     f"using the FPO-entered quantity, transport and storage assumptions."
 )
@@ -679,6 +832,13 @@ else:
     # PREPARE DISPLAY TABLE
     # --------------------------------------------------------
 
+    # Calculate percentage change for V1 and V2 forecasts.
+    base_price = pd.to_numeric(market_latest["modal_price"], errors="coerce")
+    next_price = pd.to_numeric(market_latest["predicted_next_price"], errors="coerce")
+    market_latest["predicted_change_percent"] = (
+        (next_price - base_price) / base_price.where(base_price > 0) * 100
+    )
+
     display_table = market_latest[
         [
             "Selected",
@@ -731,11 +891,11 @@ else:
 
     display_table.columns = [
         "Selected",
-        "Latest Date",
+        "Forecast Origin" if use_v2 else "Latest Date",
         "District",
         "Market",
         "Current Price (₹/quintal)",
-        "Predicted Next Price (₹/quintal)",
+        f"{forecast_price_label} (₹/quintal)",
         "Predicted Change (%)",
         "Gross Revenue (₹)",
         "After Transport (₹)",
@@ -771,7 +931,7 @@ else:
             **District:** {district}  
             **State:** {state}  
             **Current Price:** ₹{selected_market_row["modal_price"]:,.0f}/quintal  
-            **Predicted Next Price:** ₹{selected_market_row["predicted_next_price"]:,.0f}/quintal  
+            **{forecast_price_label}:** ₹{selected_market_row["predicted_next_price"]:,.0f}/quintal  
             **Estimated Gross Revenue:** ₹{selected_market_row["gross_revenue"]:,.0f}  
             **After Transport:** ₹{selected_market_row["after_transport"]:,.0f}  
             **Estimated Net Revenue:** ₹{selected_market_row["after_transport_storage"]:,.0f}
@@ -842,7 +1002,7 @@ else:
     st.caption(
         "Transport and storage values are FPO-entered scenario "
         "assumptions applied uniformly to the displayed markets. "
-        "They are not observed market-specific logistics tariffs."
+        "They are not observed market-specific logistics tariffs, and exclude production, commission and spoilage costs. Estimated net revenue is not profit."
     )
 
 
@@ -854,31 +1014,29 @@ st.subheader("📚 Data Coverage")
 
 coverage1, coverage2, coverage3, coverage4 = st.columns(4)
 
+coverage_data = predictions if use_v2 else current_features
 coverage1.metric(
-    "Current Feature Records",
-    f"{len(current_features):,}",
+    "V2 Covered Combinations" if use_v2 else "Current Feature Records",
+    f"{len(coverage_data):,}",
 )
-
 coverage2.metric(
-    "Feature Markets",
-    f"{current_features['market'].nunique():,}",
+    "Covered Markets" if use_v2 else "Feature Markets",
+    f"{coverage_data[['state', 'district', 'market']].drop_duplicates().shape[0]:,}",
 )
-
 coverage3.metric(
-    "Feature Varieties",
-    f"{current_features['variety'].nunique():,}",
+    "Covered Varieties" if use_v2 else "Feature Varieties",
+    f"{coverage_data['variety'].nunique():,}",
 )
-
 coverage4.metric(
-    "Feature States",
-    f"{current_features['state'].nunique():,}",
+    "Covered States" if use_v2 else "Feature States",
+    f"{coverage_data['state'].nunique():,}",
 )
 
 st.caption(
     f"Selection lists use the current market-data window ({current_data_start.date()} "
     f"to {latest_market_data_date.date()}) so the dashboard exposes the full "
-    f"currently observed location and variety coverage. Model prediction "
-    "coverage can be narrower because lag/rolling features are required."
+    f"observed location and variety coverage. V2 mode also includes exact snapshot-only "
+    "market identifiers. Prediction coverage is narrower because lag/rolling features are required."
 )
 
 
@@ -895,10 +1053,17 @@ with st.expander("ℹ️ Methodology & Data Note"):
     )
 
     st.write(
-        "The XGBoost model predicts the next observed market-reporting "
-        "price for the selected market and Mango variety when the required "
-        "prediction features are available."
+        "Legacy V1 uses saved XGBoost predictions for the next observed market-reporting "
+        "price. V2 uses a directional gate to select persistence or linear regression "
+        "at exact 1, 3, 5 and 7 calendar-day horizons. The dashboard reads the saved "
+        "forecast snapshot; it does not retrain models. The July 2026 holdout favored "
+        "Hybrid by MAE and Linear by RMSE. Independent live forecasting has not been evaluated."
     )
+    if use_v2:
+        st.caption(f"Snapshot: {snapshot_path.name} · Model run: {snapshot['model_folder'].iloc[0]}")
+        st.write("All V2 scenario comparisons use a common forecast origin and selected "
+                 "horizon. Ripeness assessment remains independent; no quality-based price "
+                 "adjustment or realized profit improvement has been validated.")
 
     st.write(
         "Selection lists use current market observations and are filtered "
